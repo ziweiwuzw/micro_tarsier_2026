@@ -18,9 +18,7 @@ bash downstream/run_figures.sh
 
 The command writes figures under `downstream/Figure1-Map/` through `downstream/Figure5/`. It recalculates the published diet-only limma contrasts, the two Fisher analyses, and the four-distance PERMANOVA and PCo1 PGLS results before plotting. Figure 4's resampled microbiome trees are supplied in a derived plotting cache; the raw read and MAG-level files needed to regenerate them from the beginning are not distributed.
 
-The `upstream/` scripts document processing from reads to SGBs, but require the original reads, host references, annotation databases and a Slurm environment. The public `downstream/data/` directory contains the processed inputs needed for the figures. Nonfocal sample IDs are pseudonymized consistently; the private sample-to-study crosswalk and raw annotation records are not included.
-
-The figure package follows the final manuscript analyses: SGB and KO Aitchison/Jaccard distances; five diet groups and the four-group analysis excluding western tarsier; limma models without project or platform covariates; and functional traits scored from representative MAG annotations. See [software and parameters](upstream/SOFTWARE_AND_PARAMETERS.md) for the upstream tool versions.
+The `upstream/` scripts document processing from reads to SGBs, but require the original reads, host references, annotation databases and a Slurm environment. The public `downstream/data/` directory contains the processed inputs needed for the figures. See [software and parameters](upstream/SOFTWARE_AND_PARAMETERS.md) for the upstream tool versions.
 
 ## Current figures
 
@@ -45,5 +43,3 @@ The PNGs below are previews of the final assembled figures. Run `downstream/run_
 ### Figure 5
 
 ![Figure 5 dietary functional potential](figures/Figure5.png)
-
-Additional previews: [four-distance diet analysis (Supplementary Figure 6)](figures/FigureS6_four_distances.png) and [representative-MAG trait analysis](figures/FigureS_traits.png).
