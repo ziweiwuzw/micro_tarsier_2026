@@ -10,5 +10,3 @@ These scripts cover the read-to-SGB workflow described in the Materials and Meth
 | 4. Gene and function annotation | [`04_sgb_annotation/submit.sh`](04_sgb_annotation/submit.sh) | Prodigal, DRAM2/KOfam, dbCAN, VFDB and FeGenie outputs |
 
 The two binning paths meet at refinement. KMA profiling and annotation begin after SGB construction. Software versions and main settings are in [SOFTWARE_AND_PARAMETERS.md](SOFTWARE_AND_PARAMETERS.md). The processed abundance and annotation matrices used for manuscript figures are in [`../downstream/data/`](../downstream/data/).
-
-The public scripts do not include sequencing reads, assemblies, MAG FASTA files, host references, reference databases, Slurm job logs or the private sample-to-study ID crosswalk.
