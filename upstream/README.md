@@ -2,6 +2,7 @@
 
 These scripts cover the read-to-SGB workflow described in the Materials and Methods. They were developed for Slurm; set the input, reference database, Conda and output paths before running them. `/path/to/` entries are placeholders.
 
+
 | Stage | Entry point | Main output |
 | --- | --- | --- |
 | 1. Read quality control and host removal | [`01_reads_qc_host/process_reads_fastp.sh`](01_reads_qc_host/process_reads_fastp.sh), then [`remove_host_reads.slurm`](01_reads_qc_host/remove_host_reads.slurm) | Filtered paired reads|
