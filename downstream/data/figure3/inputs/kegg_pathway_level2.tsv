@@ -1,0 +1,233 @@
+annotation_id	Level2
+map00010	Carbohydrate metabolism
+map00020	Carbohydrate metabolism
+map00030	Carbohydrate metabolism
+map00040	Carbohydrate metabolism
+map00051	Carbohydrate metabolism
+map00052	Carbohydrate metabolism
+map00053	Carbohydrate metabolism
+map00061	Lipid metabolism
+map00071	Lipid metabolism
+map00074	Lipid metabolism
+map00121	Lipid metabolism
+map00130	Metabolism of cofactors and vitamins
+map00190	Energy metabolism
+map00195	Energy metabolism
+map00220	Amino acid metabolism
+map00230	Nucleotide metabolism
+map00240	Nucleotide metabolism
+map00250	Amino acid metabolism
+map00260	Amino acid metabolism
+map00261	Biosynthesis of other secondary metabolites
+map00270	Amino acid metabolism
+map00280	Amino acid metabolism
+map00290	Amino acid metabolism
+map00300	Amino acid metabolism
+map00310	Amino acid metabolism
+map00311	Biosynthesis of other secondary metabolites
+map00330	Amino acid metabolism
+map00333	Biosynthesis of other secondary metabolites
+map00340	Amino acid metabolism
+map00350	Amino acid metabolism
+map00360	Amino acid metabolism
+map00361	Xenobiotics biodegradation and metabolism
+map00362	Xenobiotics biodegradation and metabolism
+map00380	Amino acid metabolism
+map00400	Amino acid metabolism
+map00401	Biosynthesis of other secondary metabolites
+map00405	Biosynthesis of other secondary metabolites
+map00410	Metabolism of other amino acids
+map00430	Metabolism of other amino acids
+map00440	Metabolism of other amino acids
+map00450	Metabolism of other amino acids
+map00460	Metabolism of other amino acids
+map00470	Metabolism of other amino acids
+map00480	Metabolism of other amino acids
+map00500	Carbohydrate metabolism
+map00511	Glycan biosynthesis and metabolism
+map00512	Glycan biosynthesis and metabolism
+map00513	Glycan biosynthesis and metabolism
+map00514	Glycan biosynthesis and metabolism
+map00520	Glycan biosynthesis and metabolism
+map00521	Biosynthesis of other secondary metabolites
+map00523	Metabolism of terpenoids and polyketides
+map00525	Biosynthesis of other secondary metabolites
+map00531	Glycan biosynthesis and metabolism
+map00540	Glycan biosynthesis and metabolism
+map00541	Glycan biosynthesis and metabolism
+map00543	Glycan biosynthesis and metabolism
+map00550	Glycan biosynthesis and metabolism
+map00552	Glycan biosynthesis and metabolism
+map00561	Lipid metabolism
+map00562	Carbohydrate metabolism
+map00564	Lipid metabolism
+map00565	Lipid metabolism
+map00566	Carbohydrate metabolism
+map00572	Glycan biosynthesis and metabolism
+map00590	Lipid metabolism
+map00591	Lipid metabolism
+map00592	Lipid metabolism
+map00600	Lipid metabolism
+map00603	Glycan biosynthesis and metabolism
+map00604	Glycan biosynthesis and metabolism
+map00620	Carbohydrate metabolism
+map00621	Xenobiotics biodegradation and metabolism
+map00622	Xenobiotics biodegradation and metabolism
+map00627	Xenobiotics biodegradation and metabolism
+map00630	Carbohydrate metabolism
+map00633	Xenobiotics biodegradation and metabolism
+map00640	Carbohydrate metabolism
+map00643	Xenobiotics biodegradation and metabolism
+map00650	Carbohydrate metabolism
+map00660	Carbohydrate metabolism
+map00670	Metabolism of cofactors and vitamins
+map00680	Energy metabolism
+map00710	Energy metabolism
+map00720	Energy metabolism
+map00730	Metabolism of cofactors and vitamins
+map00740	Metabolism of cofactors and vitamins
+map00750	Metabolism of cofactors and vitamins
+map00760	Metabolism of cofactors and vitamins
+map00770	Metabolism of cofactors and vitamins
+map00780	Metabolism of cofactors and vitamins
+map00785	Metabolism of cofactors and vitamins
+map00790	Metabolism of cofactors and vitamins
+map00860	Metabolism of cofactors and vitamins
+map00900	Metabolism of terpenoids and polyketides
+map00901	Biosynthesis of other secondary metabolites
+map00906	Metabolism of terpenoids and polyketides
+map00907	Metabolism of terpenoids and polyketides
+map00908	Metabolism of terpenoids and polyketides
+map00910	Energy metabolism
+map00920	Energy metabolism
+map00930	Xenobiotics biodegradation and metabolism
+map00940	Biosynthesis of other secondary metabolites
+map00941	Biosynthesis of other secondary metabolites
+map00945	Biosynthesis of other secondary metabolites
+map00950	Biosynthesis of other secondary metabolites
+map00960	Biosynthesis of other secondary metabolites
+map00965	Biosynthesis of other secondary metabolites
+map00966	Biosynthesis of other secondary metabolites
+map00970	Translation
+map00980	Xenobiotics biodegradation and metabolism
+map00983	Xenobiotics biodegradation and metabolism
+map00984	Xenobiotics biodegradation and metabolism
+map00997	Biosynthesis of other secondary metabolites
+map00999	Biosynthesis of other secondary metabolites
+map01040	Lipid metabolism
+map01053	Metabolism of terpenoids and polyketides
+map01055	Metabolism of terpenoids and polyketides
+map01100	Global and overview maps
+map01110	Global and overview maps
+map01120	Global and overview maps
+map01200	Global and overview maps
+map01210	Global and overview maps
+map01212	Global and overview maps
+map01220	Global and overview maps
+map01230	Global and overview maps
+map01232	Global and overview maps
+map01240	Global and overview maps
+map01250	Global and overview maps
+map01310	Global and overview maps
+map01320	Global and overview maps
+map01501	Drug resistance: antimicrobial
+map01502	Drug resistance: antimicrobial
+map01503	Drug resistance: antimicrobial
+map01523	Drug resistance: antineoplastic
+map01524	Drug resistance: antineoplastic
+map02010	Membrane transport
+map02020	Signal transduction
+map02024	Cellular community - prokaryotes
+map02025	Cellular community - prokaryotes
+map02026	Cellular community - prokaryotes
+map02030	Cell motility
+map02040	Cell motility
+map02060	Membrane transport
+map03008	Translation
+map03010	Translation
+map03018	Folding, sorting and degradation
+map03030	Replication and repair
+map03060	Folding, sorting and degradation
+map03070	Membrane transport
+map03240	Information processing in viruses
+map03272	Information processing in viruses
+map03320	Endocrine system
+map03410	Replication and repair
+map03430	Replication and repair
+map03440	Replication and repair
+map04011	Signal transduction
+map04013	Signal transduction
+map04014	Signal transduction
+map04016	Signal transduction
+map04066	Signal transduction
+map04068	Signal transduction
+map04070	Signal transduction
+map04075	Signal transduction
+map04112	Cell growth and death
+map04122	Folding, sorting and degradation
+map04137	Transport and catabolism
+map04138	Transport and catabolism
+map04142	Transport and catabolism
+map04145	Transport and catabolism
+map04146	Transport and catabolism
+map04149	Transport and catabolism
+map04152	Signal transduction
+map04211	Aging
+map04212	Aging
+map04213	Aging
+map04214	Cell growth and death
+map04217	Cell growth and death
+map04270	Circulatory system
+map04361	Development and regeneration
+map04382	Development and regeneration
+map04621	Immune system
+map04626	Environmental adaptation
+map04714	Environmental adaptation
+map04723	Nervous system
+map04724	Nervous system
+map04726	Nervous system
+map04727	Nervous system
+map04728	Nervous system
+map04820	Cell motility
+map04910	Endocrine system
+map04918	Endocrine system
+map04919	Endocrine system
+map04922	Endocrine system
+map04930	Endocrine and metabolic disease
+map04940	Endocrine and metabolic disease
+map04964	Excretory system
+map04972	Digestive system
+map04974	Digestive system
+map04975	Digestive system
+map04978	Digestive system
+map04980	Digestive system
+map04981	Digestive system
+map05010	Neurodegenerative disease
+map05012	Neurodegenerative disease
+map05014	Neurodegenerative disease
+map05016	Neurodegenerative disease
+map05017	Neurodegenerative disease
+map05020	Neurodegenerative disease
+map05022	Neurodegenerative disease
+map05030	Substance dependence
+map05031	Substance dependence
+map05034	Substance dependence
+map05100	Infectious disease: bacterial
+map05111	Cellular community - prokaryotes
+map05132	Infectious disease: bacterial
+map05133	Infectious disease: bacterial
+map05134	Infectious disease: bacterial
+map05135	Infectious disease: bacterial
+map05150	Infectious disease: bacterial
+map05165	Infectious disease: viral
+map05200	Cancer: overview
+map05203	Cancer: overview
+map05205	Cancer: overview
+map05206	Cancer: overview
+map05208	Cancer: overview
+map05219	Cancer: specific types
+map05225	Cancer: specific types
+map05230	Cancer: overview
+map05415	Cardiovascular disease
+map05417	Cardiovascular disease
+map05418	Cardiovascular disease

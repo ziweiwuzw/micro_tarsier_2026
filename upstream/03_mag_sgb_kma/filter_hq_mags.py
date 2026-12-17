@@ -50,7 +50,6 @@ def main() -> None:
         f"min_completeness={args.min_completeness}\n"
         f"max_contamination={args.max_contamination}\n"
         "quality_tool=CheckM2\n"
-        "gunc=NOT_RUN\n"
     )
     if manifest.is_file() and manifest.stat().st_size > 0:
         if done.is_file() and done.read_text(encoding="utf-8") == expected_config:
@@ -98,7 +97,6 @@ def main() -> None:
         row.update({
             "completeness": f"{completeness:.6g}",
             "contamination": f"{contamination:.6g}",
-            "gunc_pass": "NOT_RUN",
             "selected_hq": str(selected),
             "filter_reason": reason,
         })

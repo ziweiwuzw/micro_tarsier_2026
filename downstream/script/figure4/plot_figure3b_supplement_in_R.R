@@ -1,24 +1,14 @@
-# Figure 3b supplementary comparisons. Source in R/RStudio from any directory.
-# The four-row figure contains community distances; the six-row figure also
-# contains the two KO distances retained as supplementary context.
+# Four-distance SGB/KO supplement. Source in R/RStudio from downstream/.
 
 figure3b_supp_settings <- list(
   project_root = Sys.getenv('FIGURE3_PROJECT_ROOT',
     '.'),
-  four_width_in = 24.77,
-  four_height_in = 32,
-  six_width_in = 32.71,
-  six_height_in = 52,
-  pair_width_in = 24.77,
-  pair_height_in = 16,
   sgb_ko_four_width_in = 24.77,
   sgb_ko_four_height_in = 32,
   diet_stats_text_pt = 15,
   row_title_text_pt = 20,
   distance_title_text_pt = 15,
   four_column_widths = c(1.65, 2.25, 0.95),
-  six_column_widths = c(2.4, 3.0, 1.50),
-  pair_column_widths = c(1.65, 2.25, 0.95),
   tree_x_limits = c(-0.02, 1.02),
   tree_gap_shift = 0.05,
   min_support_percent = 75,
@@ -57,13 +47,12 @@ local({
   diet_tests <- fread(file.path(derived, 'Figure3b_diet_tests_5_4.csv'))
   stopifnot(nrow(diet_tests) == 8L)
 
-  four <- c("weighted_UniFrac", "unweighted_UniFrac",
-            "SGB_Aitchison", "SGB_Jaccard")
-  six <- c(four, "KO_abundance_Aitchison", "KO_presence_Jaccard")
-  stopifnot(all(six %in% names(cache$ord)),
-            all(six %in% names(cache$micro_trees)),
-            all(six %in% cache$rf$metric),
-            all(six %in% cache$rf_repeats$metric))
+  metrics <- c('SGB_Aitchison', 'SGB_Jaccard',
+               'KO_abundance_Aitchison', 'KO_presence_Jaccard')
+  stopifnot(all(metrics %in% names(cache$ord)),
+            all(metrics %in% names(cache$micro_trees)),
+            all(metrics %in% cache$rf$metric),
+            all(metrics %in% cache$rf_repeats$metric))
   env <- new.env(parent = globalenv())
   env$meta <- cache$meta
   env$host_tree <- cache$host_tree
@@ -105,15 +94,11 @@ local({
     figure.plot.bieti_lower_left = c(0.12, 0.12))
   on.exit(options(old_options), add = TRUE)
 
-  labels <- c(weighted_UniFrac = "Weighted UniFrac",
-              unweighted_UniFrac = "Unweighted UniFrac",
-              SGB_Aitchison = "SGB Aitchison", SGB_Jaccard = "SGB Jaccard",
+  labels <- c(SGB_Aitchison = "SGB Aitchison", SGB_Jaccard = "SGB Jaccard",
               KO_abundance_Aitchison = "KO Aitchison",
               KO_presence_Jaccard = "KO Jaccard")
   diet_test_subtitle <- function(metric) {
-    key <- switch(metric, weighted_UniFrac = 'SGB_Weighted_UniFrac',
-                  unweighted_UniFrac = 'SGB_Unweighted_UniFrac',
-                  KO_abundance_Aitchison = 'KO_Aitchison',
+    key <- switch(metric, KO_abundance_Aitchison = 'KO_Aitchison',
                   KO_presence_Jaccard = 'KO_Jaccard', metric)
     z <- diet_tests[diet_tests$metric == key][match(c('five', 'four_without_tarsier'), scheme)]
     stopifnot(nrow(z) == 2L, !anyNA(z$PERMANOVA_R2),
@@ -230,48 +215,9 @@ local({
     message("Wrote ", base)
   }
 
-  four_sgb_ko <- c('SGB_Aitchison', 'SGB_Jaccard',
-                   'KO_abundance_Aitchison', 'KO_presence_Jaccard')
-  if (identical(Sys.getenv('FIGURE3B_SUPP_ONLY_FOUR_SGB_KO'), '1')) {
-    save_figure(make_figure(four_sgb_ko,
-                            figure3b_supp_settings$four_column_widths),
-                'Figure4b_four_SGB_KO_distances_diet',
-                figure3b_supp_settings$sgb_ko_four_width_in,
-                figure3b_supp_settings$sgb_ko_four_height_in)
-  } else if (identical(Sys.getenv("FIGURE3B_SUPP_ONLY_PAIR"), "1")) {
-    save_figure(make_figure(c("SGB_Aitchison", "SGB_Jaccard"),
-                            figure3b_supp_settings$pair_column_widths),
-                "Figure4b_SGB_Aitchison_Jaccard_pair_diet",
-                figure3b_supp_settings$pair_width_in,
-                figure3b_supp_settings$pair_height_in)
-  } else {
-  save_figure(make_figure(four, figure3b_supp_settings$four_column_widths),
-              "Figure4b_four_community_distances_diet",
-              figure3b_supp_settings$four_width_in,
-              figure3b_supp_settings$four_height_in)
-  save_figure(make_figure(six, figure3b_supp_settings$six_column_widths),
-              "Figure4b_six_distances_diet",
-              figure3b_supp_settings$six_width_in,
-              figure3b_supp_settings$six_height_in)
-  save_figure(make_figure(c("weighted_UniFrac", "SGB_Aitchison"),
-                          figure3b_supp_settings$pair_column_widths),
-              "Figure4b_abundance_pair_diet",
-              figure3b_supp_settings$pair_width_in,
-              figure3b_supp_settings$pair_height_in)
-  save_figure(make_figure(c("unweighted_UniFrac", "SGB_Jaccard"),
-                          figure3b_supp_settings$pair_column_widths),
-              "Figure4b_presence_pair_diet",
-              figure3b_supp_settings$pair_width_in,
-              figure3b_supp_settings$pair_height_in)
-  save_figure(make_figure(c("SGB_Aitchison", "SGB_Jaccard"),
-                          figure3b_supp_settings$pair_column_widths),
-              "Figure4b_SGB_Aitchison_Jaccard_pair_diet",
-              figure3b_supp_settings$pair_width_in,
-              figure3b_supp_settings$pair_height_in)
-  save_figure(make_figure(four_sgb_ko,
+  save_figure(make_figure(metrics,
                           figure3b_supp_settings$four_column_widths),
               'Figure4b_four_SGB_KO_distances_diet',
               figure3b_supp_settings$sgb_ko_four_width_in,
               figure3b_supp_settings$sgb_ko_four_height_in)
-  }
 })

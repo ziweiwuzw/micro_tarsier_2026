@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate VFDB/Toxinome references and retain source-specific protein hits."""
+"""Validate VFDB references and retain source-specific protein hits."""
 
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ HIT_FIELDS = ("qseqid", "sseqid", "pident", "length", "qlen", "slen", "qstart", 
               "sstart", "send", "evalue", "bitscore")
 OUT_FIELDS = ("mag_id", "orf_id", "source", "reference_id", "class", "description", "reference_source",
               "pident", "query_coverage", "subject_coverage", "evalue", "bitscore")
-SOURCES = ("vfdb_A", "vfdb_B", "toxinome")
+SOURCES = ("vfdb_A", "vfdb_B")
 
 
 def fasta_headers(path: Path):
@@ -36,17 +36,8 @@ def fasta_headers(path: Path):
                 yield protein_id, header
 
 
-def toxicity(value: str) -> str:
-    normalized = value.strip().casefold().replace("_", "").replace("-", "").replace(" ", "")
-    if normalized in ("tox", "toxin", "toxic"):
-        return "toxin"
-    if normalized in ("antitox", "antitoxin", "antitoxic", "immunity", "immune"):
-        return "immunity"
-    return "unclassified"
-
-
 def prepare(args: argparse.Namespace) -> None:
-    for path in (args.vfdb_a, args.vfdb_b, args.toxin_fasta, args.toxin_csv):
+    for path in (args.vfdb_a, args.vfdb_b):
         if not path.is_file() or path.stat().st_size == 0:
             raise ValueError(f"Missing reference file: {path}")
     args.out.mkdir(parents=True, exist_ok=True)
@@ -64,32 +55,6 @@ def prepare(args: argparse.Namespace) -> None:
                     connection.execute("INSERT INTO refs VALUES (?, ?, ?, ?, ?)",
                                        (source, protein_id, "virulence_candidate", header, "VFDB"))
                     counts[source] += 1
-        toxin_ids = set()
-        with connection:
-            for protein_id, header in fasta_headers(args.toxin_fasta):
-                if protein_id in toxin_ids:
-                    raise ValueError(f"Duplicate Toxinome FASTA ID: {protein_id}")
-                toxin_ids.add(protein_id)
-        metadata_ids = set()
-        with args.toxin_csv.open(newline="", encoding="utf-8-sig") as handle, connection:
-            reader = csv.DictReader(handle)
-            required = {"proteinID", "protein_toxicity", "product_name", "Data Base name"}
-            if not required <= set(reader.fieldnames or []):
-                raise ValueError(f"Unexpected Toxinome columns: {reader.fieldnames}")
-            for row in reader:
-                protein_id = row["proteinID"].strip()
-                if protein_id not in toxin_ids:
-                    continue
-                if protein_id in metadata_ids:
-                    raise ValueError(f"Duplicate Toxinome proteinID: {protein_id}")
-                metadata_ids.add(protein_id)
-                category = toxicity(row["protein_toxicity"])
-                connection.execute("INSERT INTO refs VALUES (?, ?, ?, ?, ?)",
-                                   ("toxinome", protein_id, category, row["product_name"].strip(),
-                                    row["Data Base name"].strip()))
-                counts["toxinome_" + category] += 1
-        if not toxin_ids or len(metadata_ids) != len(toxin_ids):
-            raise ValueError(f"Toxinome FASTA/CSV ID mismatch: fasta={len(toxin_ids)} matched={len(metadata_ids)}")
         if not counts["vfdb_A"] or not counts["vfdb_B"]:
             raise ValueError("Empty VFDB FASTA")
         connection.execute("CREATE INDEX refs_class_idx ON refs(source, class)")
@@ -154,10 +119,6 @@ def parse(args: argparse.Namespace) -> None:
     for group in best.values():
         group.sort(key=lambda r: (-float(r["bitscore"]), float(r["evalue"]), r["reference_id"]))
         top = dict(group[0])
-        if top["source"] == "toxinome":
-            rival = next((r for r in group[1:] if r["class"] != top["class"]), None)
-            if rival and float(rival["bitscore"]) >= 0.9 * float(top["bitscore"]):
-                top["class"] = "ambiguous"
         selected.append(top)
     selected.sort(key=lambda r: (r["mag_id"], r["orf_id"], r["source"]))
     write("best_hits.tsv", selected)
@@ -172,8 +133,6 @@ def main() -> None:
     p = sub.add_parser("prepare")
     p.add_argument("--vfdb-a", type=Path, required=True)
     p.add_argument("--vfdb-b", type=Path, required=True)
-    p.add_argument("--toxin-fasta", type=Path, required=True)
-    p.add_argument("--toxin-csv", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
     p = sub.add_parser("parse")
     p.add_argument("--mag", required=True)

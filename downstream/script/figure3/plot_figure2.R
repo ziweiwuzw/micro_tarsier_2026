@@ -160,8 +160,7 @@ p_a <- ggplot(tested,aes(other,selected)) +
 suppressPackageStartupMessages(library(data.table))
 input_dir <- file.path(root,"data/figure3/inputs")
 pathway_map <- readRDS(file.path(input_dir,"kegg_pathway_mapping_20261019.rds"))
-term_counts <- unique(fread(file=file.path(input_dir,
-  "all_KEGG_term_counts_four_KO_sets.tsv"))[,.(annotation_id,Level2)])
+term_counts <- fread(file=file.path(input_dir,"kegg_pathway_level2.tsv"))
 ## A single KEGG pathway hierarchy prevents module-only labels (for example
 ## "Glycan metabolism") from duplicating pathway Level 2 categories.
 links <- unique(as.data.table(pathway_map$links)[

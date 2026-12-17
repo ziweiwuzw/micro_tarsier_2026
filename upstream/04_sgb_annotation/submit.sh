@@ -123,8 +123,6 @@ case "${1:-}" in
         submit "$SCRIPT_DIR/export_trait_tables.slurm" ;;
     summarize)
         submit --job-name=sgb_traits --cpus-per-task=1 --mem=16G --time=08:00:00 "$SCRIPT_DIR/summary_job.slurm" summarize ;;
-    integrate)
-        submit --job-name=sgb_integrate --cpus-per-task=1 --mem=32G --time=08:00:00 "$SCRIPT_DIR/summary_job.slurm" integrate ;;
     modules|all)
         genes_job=$(submit_array_chunks "$n" "${MAX_CONCURRENT:-10}" "$SCRIPT_DIR/run_prodigal.slurm")
         dram_job=$(submit --dependency="afterok:$genes_job" "$SCRIPT_DIR/run_dram2.slurm")
@@ -138,5 +136,5 @@ case "${1:-}" in
                 "$SCRIPT_DIR/export_trait_tables.slurm")
             printf 'source_tables=%s\n' "$tables_job"
         fi ;;
-    *) die 'Usage: bash submit.sh genes|dram2|dbcan|homology-index|homology|tables|summarize|integrate|modules|all|fegenie' ;;
+    *) die 'Usage: bash submit.sh genes|dram2|dbcan|homology-index|homology|tables|summarize|modules|all|fegenie' ;;
 esac
