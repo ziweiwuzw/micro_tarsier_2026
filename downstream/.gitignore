@@ -18,12 +18,9 @@ data/figure4/derived/Figure3_selected_15_taxa.tsv
 data/figure4/derived/Figure3b_branch_support.tsv
 data/figure4/derived/nearest_to_Cephalopachus_a.tsv
 data/figure5/derived/supplement_sgb_traits/sgb_binary_fisher_all_744.tsv
-data/figure5/derived/supplement_sgb_traits/figure5_supplement_44_traits.tsv
 data/figure5/derived/KO_three_pair_limma_all_7592_annotated.csv
 data/figure5/derived/KO_animal_food_vs_herbivores_all_7592.csv
 data/figure5/derived/Figure5_unadjusted_7592_KO_model_source.csv
-data/figure5/derived/Figure5b_12_KEGG_Level2_five_sets_unadjusted.csv
-data/figure5/derived/Figure5a_7592_KO_unadjusted_plot_source.csv
 data/figure5/derived/Figure4c_species_label_key.csv
 data/statiscal/PCoA_PGLS_SGB_KO/PCoA_axis_variance.csv
 data/statiscal/PCoA_PGLS_SGB_KO/individual_PCoA_axes_PGLS_results.csv
