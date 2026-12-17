@@ -1,6 +1,6 @@
 # Primate gut metagenome analysis
 
-Code and processed inputs accompanying the western tarsier comparative metagenome study. The repository follows the final Materials and Methods: 547 metagenomes from 32 primate species, 2,978 species-level genome bins (SGBs), and 7,592 KEGG Orthologues (KOs).
+Code and processed inputs accompanying the western tarsier comparative metagenome study. 
 
 | Directory | Contents | Start here |
 | --- | --- | --- |
