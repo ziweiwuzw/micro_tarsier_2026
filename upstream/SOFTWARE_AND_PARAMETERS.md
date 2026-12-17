@@ -27,4 +27,3 @@ This table lets readers find the main settings without opening the scripts. Thre
 | Virulence factor screening | DIAMOND (2.2.8) | Search VFDB | `blastp --very-sensitive`, identity and both coverages ≥70%, E ≤10⁻¹⁰; ≤25 targets and 8 threads per MAG. |
 | Iron metabolism | FeGenie| Find iron uptake, regulation, oxidation, reduction and storage genes | Metagenome mode (`--meta`); 4 threads per MAG job. |
 
-The FeGenie version number was not recorded in the supplied parameter list.
