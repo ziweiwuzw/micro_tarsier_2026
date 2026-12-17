@@ -8,6 +8,7 @@ Rscript -e 'options(figure2_add_family_donut=TRUE); source("script/figure2/assem
 Rscript script/figure3/run_fisher_ko_carriage.R
 Rscript script/figure3/plot_figure2.R
 Rscript script/figure4/plot_figure3_schemeA_in_R.R
+Rscript script/figure5/analysis_recompute/08_PCoA_PGLS_SGB_KO.R
 Rscript script/figure4/prepare_figure3b_diet_tests_in_R.R
 FIGURE3B_SUPP_ONLY_FOUR_SGB_KO=1 Rscript script/figure4/plot_figure3b_supplement_in_R.R
 Rscript script/figure5/recompute_limma.R

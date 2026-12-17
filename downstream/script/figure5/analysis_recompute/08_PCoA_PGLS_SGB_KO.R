@@ -1,11 +1,10 @@
 # Distance-based species-level diet models for full-depth SGB and KO matrices.
-# Run from any working directory: Rscript run_PCoA_PGLS_SGB_KO.R
+# Run from downstream/: Rscript script/figure5/analysis_recompute/08_PCoA_PGLS_SGB_KO.R
 # Optional: options(pcoa.project_root = "...", pcoa.output_dir = "...")
 suppressPackageStartupMessages({
   library(data.table)
   library(ape)
   library(vegan)
-  library(RRPP)
 })
 
 project <- getOption("pcoa.project_root",
@@ -79,15 +78,37 @@ ordination <- function(d) {
        negative_eigenvalues_before_correction = sum(fit$eig < -1e-8))
 }
 
-fit_rrpp <- function(Y, diet, cov, iter = 9999L) {
-  df <- rrpp.data.frame(Y = Y, diet = factor(diet))
-  fit <- lm.rrpp(Y ~ diet, data = df, Cov = cov, iter = iter,
-                 turbo = TRUE, SS.type = "I", RRPP = TRUE,
-                 seed = 20261212L, print.progress = FALSE,
-                 verbose = FALSE, Parallel = NULL)
-  a <- anova(fit, print.progress = FALSE)$table["diet", ]
-  c(R2 = unname(a[["Rsq"]]), F = unname(a[["F"]]),
-    P = unname(a[["Pr(>F)"]]))
+fit_pgls <- function(Y, diet, cov, iter = 9999L) {
+  diet <- factor(diet)
+  n <- nrow(Y)
+  X0 <- matrix(1, nrow = n, ncol = 1L)
+  X1 <- model.matrix(~ diet)
+  L <- t(chol(cov))
+  z <- forwardsolve(L, Y)
+  X0 <- forwardsolve(L, X0)
+  X1 <- forwardsolve(L, X1)
+  q0 <- qr.Q(qr(X0))
+  q1 <- qr.Q(qr(X1))
+  fitted_null <- q0 %*% crossprod(q0, z)
+  residual_null <- z - fitted_null
+  residual_full <- z - q1 %*% crossprod(q1, z)
+  ss0 <- sum(residual_null^2)
+  ss1 <- sum(residual_full^2)
+  df_effect <- ncol(X1) - ncol(X0)
+  df_residual <- n - ncol(X1)
+  stopifnot(ss0 > ss1, ss1 > 0, df_residual > 0)
+  f_observed <- ((ss0 - ss1) / df_effect) / (ss1 / df_residual)
+  set.seed(20261212L)
+  f_random <- replicate(iter, {
+    z_star <- fitted_null + residual_null[sample.int(n), , drop = FALSE]
+    r0 <- z_star - q0 %*% crossprod(q0, z_star)
+    r1 <- z_star - q1 %*% crossprod(q1, z_star)
+    s0 <- sum(r0^2)
+    s1 <- sum(r1^2)
+    ((s0 - s1) / df_effect) / (s1 / df_residual)
+  })
+  c(R2 = (ss0 - ss1) / ss0, F = f_observed,
+    P = (1 + sum(f_random >= f_observed - 1e-12)) / (iter + 1L))
 }
 
 rows <- list(); single_axis_rows <- list(); axes_rows <- list(); dist_rows <- list()
@@ -126,7 +147,7 @@ for (kind in c("SGB", "KO")) {
         for (axis_set in "PCo1") {
           Y <- coords[, if (axis_set == "PCo1") 1L else 1:5,
                       drop = FALSE]
-          stats <- fit_rrpp(Y, diet, cov)
+          stats <- fit_pgls(Y, diet, cov)
           rows[[length(rows) + 1L]] <- data.table(
             matrix = kind, distance = metric, dataset = dataset,
             n_species = length(tips), diet_scheme = scheme,
@@ -134,7 +155,7 @@ for (kind in c("SGB", "KO")) {
             n_axes = ncol(Y), explained_fraction = sum(ord$variance[1:ncol(Y)]),
             R2 = stats[["R2"]], F = stats[["F"]],
             permutation_P = stats[["P"]], permutations = 9999L,
-            covariance = "Brownian", method = "RRPP PGLS")
+            covariance = "Brownian", method = "PGLS with residual permutations")
           if (axis_set == "PCo1") {
             single_axis_rows[[length(single_axis_rows) + 1L]] <- data.table(
               matrix = kind, distance = metric, dataset = dataset,
