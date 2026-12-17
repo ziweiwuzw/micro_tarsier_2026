@@ -1,0 +1,174 @@
+Feature ID	species	genus	family	limma adjusted P	One-way ANOVA P-value	Mean abundance rank	Highest mean abundance
+SGB_000585	s__	g__Protoclostridium	f__Pumilibacteraceae	3.10780929174651e-277	0	1/32	Yes
+SGB_002450	s__	g__Slackia	f__Eggerthellaceae	2.50704363100605e-199	3.38116938359074e-226	1/32	Yes
+SGB_000968	s__	g__	f__Eggerthellaceae	1.34809490902601e-167	5.93426003484037e-178	1/32	Yes
+SGB_002440	s__	g__	f__Erysipelotrichaceae	4.77360025675093e-140	4.59747399028535e-246	1/32	Yes
+SGB_002105	s__	g__Amedibacterium	f__Erysipelotrichaceae	2.34165114347005e-134	7.65904291131782e-199	1/32	Yes
+SGB_000583	s__	g__MGBC120929	f__UBA3700	1.69322355584105e-132	7.81906346536026e-173	1/32	Yes
+SGB_001042	s__	g__Anaerotardibacter	f__Eggerthellaceae	1.11006746844624e-125	2.51612761712545e-163	1/32	Yes
+SGB_001275	s__	g__Lentihominibacter	f__Anaerovoracaceae	1.25064260029845e-117	9.76109907069479e-159	1/32	Yes
+SGB_001182	s__	g__	f__Oscillospiraceae	2.7230435023961e-117	3.0022214445348e-138	1/32	Yes
+SGB_002731	s__	g__Alectryocaccobium	f__Lachnospiraceae	2.82260571734454e-115	0	1/32	Yes
+SGB_000584	s__	g__Limadaptatus	f__CAG-917	9.75148989437533e-99	9.51570999910244e-229	1/32	Yes
+SGB_002429	s__	g__Emergencia	f__Anaerovoracaceae	1.01216522646058e-96	9.15454457424312e-119	1/32	Yes
+SGB_002414	s__	g__Emergencia	f__Anaerovoracaceae	6.7867404298009e-86	1.02429576721528e-159	1/32	Yes
+SGB_002168	s__Odoribacter massiliensis	g__Odoribacter	f__Marinifilaceae	2.05107668079933e-85	3.87437076040534e-142	1/32	Yes
+SGB_000582	s__	g__MGBC100798	f__UBA3700	9.13930312726631e-82	2.78276135958911e-95	1/32	Yes
+SGB_000736	s__Phascolarctobacterium sp900551745	g__Phascolarctobacterium	f__Acidaminococcaceae	1.90109680952007e-80	3.24096252277535e-281	1/32	Yes
+SGB_000605	s__	g__CABQAC01	f__Acutalibacteraceae	2.06312381434606e-79	3.19678293261565e-136	1/32	Yes
+SGB_001811	s__	g__Fusobacterium_A	f__Fusobacteriaceae	8.37002131493203e-75	0	1/32	Yes
+SGB_001809	s__	g__Fusobacterium_B	f__Fusobacteriaceae	1.43907253268995e-70	7.7906432020697e-199	1/32	Yes
+SGB_002189	s__	g__Alistipes	f__Rikenellaceae	9.55717376719906e-70	1.5390947660006e-244	1/32	Yes
+SGB_000078	s__	g__Fimenecus	f__Acutalibacteraceae	2.43562435655784e-68	3.11357164237887e-159	1/32	Yes
+SGB_000013	s__	g__	f__Erysipelotrichaceae	4.56128863881497e-67	3.84706382164127e-114	1/32	Yes
+SGB_002411	s__Lentihominibacter sp902495595	g__Lentihominibacter	f__Anaerovoracaceae	5.71633193955719e-64	1.81223205987329e-125	1/32	Yes
+SGB_000792	s__	g__Limenecus	f__Gastranaerophilaceae	6.44219309144009e-64	8.66999231313373e-154	1/32	Yes
+SGB_002428	s__	g__Gallibacter	f__Anaerovoracaceae	6.29822537834814e-59	8.94307629343298e-168	1/32	Yes
+SGB_002198	s__Tidjanibacter inops	g__Tidjanibacter	f__Rikenellaceae	1.44627882000554e-56	2.23846919366033e-115	1/32	Yes
+SGB_002539	s__	g__Choladousia	f__Lachnospiraceae	4.64465611366676e-56	1.26032118008515e-127	1/32	Yes
+SGB_001850	s__	g__UBA7185	f__Peptococcaceae	1.66862853137999e-55	2.58224102157973e-159	1/32	Yes
+SGB_002746	s__	g__Mediterraneibacter	f__Lachnospiraceae	3.1255944470955e-55	3.71148846873387e-94	1/32	Yes
+SGB_000012	s__	g__CAG-449	f__CAG-449	2.8183917011174e-53	2.3114982514502e-117	1/32	Yes
+SGB_002470	s__	g__	f__CAG-239	7.02718575648504e-53	5.06401677619131e-152	1/32	Yes
+SGB_002012	s__	g__Enterousia	f__Rs-D84	7.10154491365494e-52	5.87600528554715e-97	1/32	Yes
+SGB_002066	s__	g__Nanoperiomorbus	f__Nanoperiomorbaceae	5.42133067638764e-51	1.87641350561601e-80	1/32	Yes
+SGB_002314	s__Rikenella microfusus	g__Rikenella	f__Rikenellaceae	7.45508950190848e-51	1.90054441128461e-153	1/32	Yes
+SGB_000079	s__	g__CAMMKL01	f__Acutalibacteraceae	8.57747407108681e-51	2.64507773078541e-79	1/32	Yes
+SGB_001492	s__	g__	f__CAG-826	3.30481745062614e-50	2.09591450855215e-112	1/32	Yes
+SGB_001810	s__	g__Fusobacterium_B	f__Fusobacteriaceae	1.19922422869345e-48	5.23939700240651e-218	3/32	No
+SGB_002258	s__Parabacteroides timonensis	g__Parabacteroides	f__Tannerellaceae	1.46961373957381e-47	3.53923317978432e-195	2/32	No
+SGB_002196	s__	g__Tidjanibacter	f__Rikenellaceae	3.85236704370953e-47	5.99214767302861e-99	1/32	Yes
+SGB_002743	s__Avimicrobium sp900761965	g__Avimicrobium	f__Ruminococcaceae	3.9266882400116e-47	9.96839142792571e-155	1/32	Yes
+SGB_002834	s__	g__Pullibacteroides	f__P3	1.1799785968557e-44	6.93383898857428e-114	1/32	Yes
+SGB_001417	s__	g__Faecalitalea	f__Erysipelotrichaceae	5.47510347999636e-44	9.56106613582923e-104	1/32	Yes
+SGB_002545	s__	g__Ventrisoma	f__Lachnospiraceae	1.74414102485411e-43	6.38643623055884e-160	1/32	Yes
+SGB_001331	s__	g__Scatousia	f__Gastranaerophilaceae	2.72763081811532e-43	5.91179707498742e-145	1/32	Yes
+SGB_002260	s__Parabacteroides segnis	g__Parabacteroides	f__Tannerellaceae	1.27115624234604e-42	5.94763134481985e-139	1/32	Yes
+SGB_002550	s__	g__Limivivens	f__Lachnospiraceae	1.40703637527702e-41	2.56900353127623e-89	1/32	Yes
+SGB_002178	s__	g__CAZU01	f__CAG-239	1.8004267458266e-41	1.49330672988142e-206	1/32	Yes
+SGB_002311	s__Parabacteroides sp019417325	g__Parabacteroides	f__Tannerellaceae	1.89165852372802e-40	7.49487783908798e-150	1/32	Yes
+SGB_001298	s__Akkermansia biwaensis	g__Akkermansia	f__Akkermansiaceae	2.65956154194871e-40	9.50776996335428e-81	1/32	Yes
+SGB_002558	s__	g__Marvinbryantia	f__Lachnospiraceae	3.14652227460212e-40	5.55220438005425e-120	1/32	Yes
+SGB_002821	s__	g__An181	f__Lachnospiraceae	2.44172474823795e-39	1.46447207130575e-106	1/32	Yes
+SGB_002735	s__	g__Brotonthovivens	f__Lachnospiraceae	5.03956722123994e-39	4.30216839275299e-108	1/32	Yes
+SGB_001419	s__	g__Faecalitalea	f__Erysipelotrichaceae	1.85866801006214e-38	1.03297873066654e-74	1/32	Yes
+SGB_002079	s__	g__Gemella	f__Gemellaceae	6.23054121143359e-38	9.7332340322681e-101	1/32	Yes
+SGB_001332	s__Scatenecus sp003150395	g__Scatenecus	f__Gastranaerophilaceae	9.45186342171091e-38	2.69447793373947e-185	1/32	Yes
+SGB_002355	s__	g__Egerieousia	f__UBA932	1.6865286731157e-36	1.45897512676746e-122	1/32	Yes
+SGB_002657	s__UMGS775 sp900545325	g__UMGS775	f__Borkfalkiaceae	2.09083719461254e-36	3.20980209467347e-88	1/32	Yes
+SGB_002197	s__	g__Tidjanibacter	f__Rikenellaceae	2.37098609420579e-36	5.30326857451645e-100	1/32	Yes
+SGB_001403	s__	g__CALDMQ01	f__Coprobacillaceae	6.57015728873161e-36	3.08434309540449e-131	1/32	Yes
+SGB_002167	s__	g__Odoribacter	f__Marinifilaceae	1.96476840108928e-35	3.94474088716477e-111	1/32	Yes
+SGB_002741	s__	g__Merdiplasma	f__Lachnospiraceae	4.4886058841057e-35	2.88863884364627e-93	1/32	Yes
+SGB_001333	s__	g__CALUVH01	f__Gastranaerophilaceae	4.90213479505212e-35	7.8052570171891e-143	1/32	Yes
+SGB_002235	s__	g__CAZU01	f__CAG-239	6.23525537343721e-35	3.50186521346026e-164	1/32	Yes
+SGB_001433	s__CAG-313 sp000433035	g__CAG-313	f__CAG-313	8.4075114783469e-35	9.13492657013364e-94	1/32	Yes
+SGB_001091	s__	g__Aphodousia	f__Burkholderiaceae	1.45294262156396e-33	1.95616099742386e-47	1/32	Yes
+SGB_001818	s__	g__Sarcina	f__Clostridiaceae	1.6084905020698e-33	2.83912323372406e-53	1/32	Yes
+SGB_002734	s__	g__Blautia	f__Lachnospiraceae	5.63538295475305e-33	7.38952569967154e-137	1/32	Yes
+SGB_002176	s__	g__JAJDJB01	f__Synergistaceae	3.9503213813591e-32	7.19897444360803e-73	1/32	Yes
+SGB_002809	s__	g__MD308	f__Lachnospiraceae	4.40296393814626e-32	1.80325291564949e-99	1/32	Yes
+SGB_002169	s__Odoribacter sp900762515	g__Odoribacter	f__Marinifilaceae	1.92446365073206e-31	3.95791104298363e-148	1/32	Yes
+SGB_002672	s__	g__Ruminococcus_G	f__Lachnospiraceae	3.62730685511405e-31	6.64892681911255e-71	1/32	Yes
+SGB_002309	s__	g__Parabacteroides	f__Tannerellaceae	3.75869796875675e-31	1.09216346295529e-143	1/32	Yes
+SGB_002370	s__Alloprevotella sp902477365	g__Alloprevotella	f__Bacteroidaceae	7.72697151753018e-31	1.48204843977507e-134	1/32	Yes
+SGB_002441	s__	g__Fimisoma	f__Anaerovoracaceae	7.76740272859132e-31	2.40411236561901e-86	1/32	Yes
+SGB_002748	s__	g__CHH4-2	f__Lachnospiraceae	3.99212461955665e-30	9.87829863651534e-104	1/32	Yes
+SGB_002219	s__CAZU01 sp000432275	g__CAZU01	f__CAG-239	4.69493659865847e-30	2.04043815741509e-250	2/32	No
+SGB_001138	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae	7.96749082746885e-30	5.28224190600076e-144	2/32	No
+SGB_002166	s__	g__CAZU01	f__CAG-239	1.38707808031273e-29	2.37413735011905e-173	2/32	No
+SGB_002195	s__Alistipes onderdonkii	g__Alistipes	f__Rikenellaceae	1.58546018401867e-29	7.11339661250219e-111	1/32	Yes
+SGB_002373	s__	g__Aphodosoma	f__Paludibacteraceae	2.40736554404926e-29	3.17524689789864e-107	2/32	No
+SGB_002181	s__Bacteroides caccae	g__Bacteroides	f__Bacteroidaceae	2.57758732413321e-29	1.52198287981015e-155	2/32	No
+SGB_001953	s__	g__Mediterraneibacter	f__Lachnospiraceae	4.57888056099305e-29	9.96584883037261e-75	1/32	Yes
+SGB_000983	s__	g__	f__Coriobacteriaceae	8.49094900017398e-29	5.52045453542073e-88	1/32	Yes
+SGB_002540	s__	g__Avilachnospira	f__Lachnospiraceae	9.3937628634103e-29	9.66249702042256e-146	2/32	No
+SGB_002468	s__Fimivicinus sp900544375	g__Fimivicinus	f__Acutalibacteraceae	1.12962086240938e-28	1.34152142551151e-42	1/32	Yes
+SGB_002800	s__	g__Faecalimonas	f__Lachnospiraceae	4.65146596823568e-28	5.82824812766136e-104	1/32	Yes
+SGB_002750	s__Sellimonas intestinalis	g__Sellimonas	f__Lachnospiraceae	2.43377295931536e-27	2.60991675641649e-127	1/32	Yes
+SGB_002190	s__CAJLXD01 sp905210515	g__CAJLXD01	f__CAG-239	9.72007831933824e-27	8.55175131452057e-99	2/32	No
+SGB_001137	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae	1.2266266589348e-26	2.08087166058205e-65	1/32	Yes
+SGB_002437	s__	g__	f__Sphaerochaetaceae	1.65597951744598e-26	1.62760906172997e-100	1/32	Yes
+SGB_001115	s__	g__Methanoplasma	f__Methanomethylophilaceae	3.3905530808611e-25	2.11966731823252e-59	1/32	Yes
+SGB_002747	s__	g__Mediterraneibacter	f__Lachnospiraceae	4.80444107810073e-24	2.13293352530319e-139	1/32	Yes
+SGB_002547	s__	g__Blautia_A	f__Lachnospiraceae	1.09321759008858e-23	3.28992035501346e-105	1/32	Yes
+SGB_002194	s__Alistipes sp021204515	g__Alistipes	f__Rikenellaceae	1.79092515300053e-23	6.71809569428123e-130	2/32	No
+SGB_001813	s__	g__	f__Fusobacteriaceae	7.46867712815251e-23	2.82007954836239e-118	2/32	No
+SGB_002365	s__Bacteroides cutis	g__Bacteroides	f__Bacteroidaceae	1.21569382806431e-22	1.31964453865248e-124	4/32	No
+SGB_002182	s__Bacteroides faecis	g__Bacteroides	f__Bacteroidaceae	1.22578512448824e-22	1.92729961644449e-134	2/32	No
+SGB_002802	s__	g__Ruminococcus_B	f__Lachnospiraceae	1.62224600382724e-21	1.29338606092063e-88	1/32	Yes
+SGB_001335	s__	g__SIG32	f__Gastranaerophilaceae	2.6238914254692e-21	4.30607824182035e-88	2/32	No
+SGB_002329	s__	g__WRDF01	f__Rikenellaceae	7.66514985704287e-21	3.90116917332881e-71	1/32	Yes
+SGB_001499	s__	g__Gallintestinimicrobium	f__Lachnospiraceae	2.67083350699012e-20	6.53183226154763e-77	1/32	Yes
+SGB_002449	s__	g__Thermophilibacter	f__Atopobiaceae	6.36737568732625e-20	2.78198542101116e-46	1/32	Yes
+SGB_002742	s__	g__	f__Lachnospiraceae	2.65941143655714e-19	2.92018350477695e-109	1/32	Yes
+SGB_000791	s__	g__CALUPY01	f__Gastranaerophilaceae	2.74828489406868e-19	1.71105784063234e-119	1/32	Yes
+SGB_002362	s__Bacteroides laotingensis	g__Bacteroides	f__Bacteroidaceae	3.35852842754041e-19	3.20135926045301e-143	2/32	No
+SGB_002188	s__	g__Phocaeicola	f__Bacteroidaceae	3.38766988703232e-19	9.03737003860934e-140	1/32	Yes
+SGB_001812	s__	g__Fusobacterium_A	f__Fusobacteriaceae	3.52369852837465e-19	1.28018773605661e-165	3/32	No
+SGB_001474	s__	g__Caccosoma	f__CAG-631	4.50863444042008e-19	2.85429612968761e-93	1/32	Yes
+SGB_000903	s__Bilophila wadsworthia	g__Bilophila	f__Desulfovibrionaceae	6.33037304207904e-19	2.01277417144069e-84	1/32	Yes
+SGB_002546	s__	g__Alitiscatomonas	f__Lachnospiraceae	7.43796555238808e-19	1.3968310853938e-147	1/32	Yes
+SGB_002186	s__Phocaeicola faecalis	g__Phocaeicola	f__Bacteroidaceae	8.94037978856147e-19	2.93086717691677e-188	3/32	No
+SGB_001407	s__	g__Thomasclavelia	f__Coprobacillaceae	1.08850937680994e-18	2.75309452739968e-110	2/32	No
+SGB_001572	s__Phocaeicola_A sp900765575	g__Phocaeicola_A	f__Bacteroidaceae	1.71177889556758e-18	4.56429943898606e-114	4/32	No
+SGB_002364	s__Bacteroides eggerthii	g__Bacteroides	f__Bacteroidaceae	2.73633020737763e-18	5.35478031368411e-116	3/32	No
+SGB_000587	s__Hominenteromicrobium sp900549945	g__Hominenteromicrobium	f__Acutalibacteraceae	6.91242186815694e-18	3.29622108398704e-41	1/32	Yes
+SGB_002259	s__Parabacteroides gordonii	g__Parabacteroides	f__Tannerellaceae	8.1236683000487e-18	1.04326565394128e-72	1/32	Yes
+SGB_002310	s__Parabacteroides johnsonii	g__Parabacteroides	f__Tannerellaceae	8.91723076680701e-18	1.1284486263144e-114	1/32	Yes
+SGB_002439	s__	g__	f__Erysipelotrichaceae	1.13634034195787e-17	9.39842897098177e-86	1/32	Yes
+SGB_002363	s__Bacteroides clarus	g__Bacteroides	f__Bacteroidaceae	1.33993022365265e-17	2.33750198684493e-135	3/32	No
+SGB_002559	s__	g__Blautia_A	f__Lachnospiraceae	4.26893330402347e-17	2.22380553438591e-100	1/32	Yes
+SGB_002367	s__Bacteroides fluxus	g__Bacteroides	f__Bacteroidaceae	7.12164653665999e-17	2.03067147818025e-125	4/32	No
+SGB_002369	s__Bacteroides sp900557355	g__Bacteroides	f__Bacteroidaceae	1.00283841756999e-16	4.28459833916511e-109	4/32	No
+SGB_000777	s__Paraprevotella clara	g__Paraprevotella	f__Bacteroidaceae	1.00928270016395e-16	6.22554628254887e-157	2/32	No
+SGB_002255	s__Dysgonomonas sp002482385	g__Dysgonomonas	f__Dysgonomonadaceae	3.61381106991073e-16	2.01223945725026e-160	2/32	No
+SGB_002175	s__	g__UBA5399	f__Christensenellaceae	6.04660134463332e-16	3.11633460617424e-49	1/32	Yes
+SGB_001498	s__CAG-267 sp017939155	g__CAG-267	f__CAG-239	6.04730992970599e-15	8.16947465121103e-55	4/32	No
+SGB_002192	s__Alistipes sp001941065	g__Alistipes	f__Rikenellaceae	3.31820831519475e-14	1.7655234017932e-75	1/32	Yes
+SGB_002893	s__	g__Enterocloster	f__Lachnospiraceae	4.86265693380604e-14	1.52037883473112e-97	2/32	No
+SGB_002257	s__Parabacteroides distasonis	g__Parabacteroides	f__Tannerellaceae	4.89053237437947e-14	6.79940937777886e-95	2/32	No
+SGB_001313	s__	g__UBA1221	f__Gastranaerophilaceae	5.34341516097172e-14	1.1706522383665e-108	3/32	No
+SGB_002193	s__Alistipes shahii	g__Alistipes	f__Rikenellaceae	1.05580046507684e-13	1.40179479668793e-77	3/32	No
+SGB_002183	s__	g__Bacteroides	f__Bacteroidaceae	1.91151244170768e-13	4.30870564168289e-189	4/32	No
+SGB_002438	s__	g__Dielma	f__Erysipelotrichaceae	5.20929196193255e-13	7.06401241693358e-68	1/32	Yes
+SGB_000904	s__Desulfovibrio porci	g__Desulfovibrio	f__Desulfovibrionaceae	1.39553520591608e-12	1.23739397761906e-112	2/32	No
+SGB_000415	s__	g__Pseudoflavonifractor_A	f__Oscillospiraceae	2.50603095738822e-12	1.58189537272871e-61	1/32	Yes
+SGB_002372	s__	g__QVMH01	f__Paludibacteraceae	8.06092451721201e-12	4.51934480637731e-61	1/32	Yes
+SGB_002356	s__Cryptobacteroides sp900760425	g__Cryptobacteroides	f__UBA932	1.40691887370459e-11	1.96208473167483e-173	2/32	No
+SGB_002583	s__	g__Acetatifactor	f__Lachnospiraceae	1.86797002648438e-11	1.7804215182569e-104	1/32	Yes
+SGB_002368	s__Bacteroides helcogenes	g__Bacteroides	f__Bacteroidaceae	3.17218420099249e-11	8.2833042234724e-87	6/32	No
+SGB_002816	s__	g__Fimimorpha	f__Lachnospiraceae	4.08900550303068e-10	7.28121473709477e-74	1/32	Yes
+SGB_002161	s__Bacteroides fragilis	g__Bacteroides	f__Bacteroidaceae	1.78109697633259e-09	3.802128737544e-69	3/32	No
+SGB_001629	s__	g__Phocaeicola_A	f__Bacteroidaceae	2.50680966835617e-09	7.48062611473304e-135	3/32	No
+SGB_002801	s__	g__Faecalimonas	f__Lachnospiraceae	3.82859168611395e-09	3.70204509714749e-99	1/32	Yes
+SGB_001658	s__	g__JAEDES01	f__UBA660	7.12536626848069e-09	1.81474957828803e-56	2/32	No
+SGB_001895	s__Sebaldella termitidis	g__Sebaldella	f__Leptotrichiaceae	7.96108372133573e-09	1.25586390177981e-79	2/32	No
+SGB_002469	s__	g__	f__Desulfosudaceae	2.13539969770062e-08	8.9142455015192e-29	2/32	No
+SGB_002203	s__	g__CAJLXD01	f__CAG-239	4.54785372538846e-08	1.33711629811283e-110	4/32	No
+SGB_000362	s__	g__Evtepia	f__Oscillospiraceae	9.82824042932883e-08	1.60155128263013e-35	1/32	Yes
+SGB_002179	s__Bacteroides intestinigallinarum	g__Bacteroides	f__Bacteroidaceae	1.24396551946182e-07	7.00776722150534e-89	5/32	No
+SGB_002817	s__	g__An181	f__Lachnospiraceae	2.02434449680385e-07	5.23067450480627e-91	1/32	Yes
+SGB_001273	s__Luxibacter massiliensis	g__Luxibacter	f__Lachnospiraceae	2.10158431560705e-07	1.30143005199848e-86	1/32	Yes
+SGB_002366	s__Bacteroides uniformis	g__Bacteroides	f__Bacteroidaceae	3.51703322655795e-06	5.45905786300326e-100	5/32	No
+SGB_001006	s__	g__JAHZGC01	f__UMGS124	4.47260250926857e-06	1.41902987005082e-58	1/32	Yes
+SGB_002490	s__Lactococcus garvieae	g__Lactococcus	f__Streptococcaceae	1.71250389193093e-05	1.38878534456217e-95	2/32	No
+SGB_000703	s__	g__Megamonas	f__Selenomonadaceae	2.35602755075732e-05	1.42557411229211e-128	4/32	No
+SGB_000984	s__	g__	f__Coriobacteriaceae	3.26170665211594e-05	4.20775227194508e-98	1/32	Yes
+SGB_001511	s__	g__Alloprevotella	f__Bacteroidaceae	4.64049501208992e-05	4.48392675084684e-76	6/32	No
+SGB_002187	s__Phocaeicola dorei	g__Phocaeicola	f__Bacteroidaceae	4.95991432464902e-05	1.95172498971731e-67	5/32	No
+SGB_002155	s__	g__CAZU01	f__CAG-239	0.000113592654505585	2.67262026835578e-92	7/32	No
+SGB_002892	s__	g__Brotaphodocola	f__Lachnospiraceae	0.000173889556505031	2.33409198408127e-42	3/32	No
+SGB_001274	s__	g__RUG592	f__Acutalibacteraceae	0.00024675751350715	1.18123358439902e-42	2/32	No
+SGB_000416	s__Flavonifractor plautii	g__Flavonifractor	f__Oscillospiraceae	0.000346151793667464	4.4892717969638e-67	2/32	No
+SGB_002394	s__Serratia surfactantfaciens	g__Serratia	f__Enterobacteriaceae	0.000726291054554871	3.58818937481116e-71	5/32	No
+SGB_002963	s__	g__Phaeovibrio	f__Rhodospirillaceae	0.00082887591330703	2.20472365429729e-51	1/32	Yes
+SGB_002551	s__	g__Limivivens	f__Lachnospiraceae	0.000935552379906388	3.13659338399445e-195	3/32	No
+SGB_002390	s__Citrobacter_A sp019415335	g__Citrobacter_A	f__Enterobacteriaceae	0.0011688229816859	8.84714712221105e-68	4/32	No
+SGB_000666	s__	g__CAG-590	f__Lachnospiraceae	0.00120255023445422	4.57415660074654e-39	3/32	No
+SGB_002302	s__	g__Amulumruptor	f__Muribaculaceae	0.00216728852550059	4.67979259183784e-51	7/32	No
+SGB_002489	s__Lactococcus lactis	g__Lactococcus	f__Streptococcaceae	0.00949351788443305	1.74494264462112e-69	3/32	No
+SGB_002891	s__	g__Brotaphodocola	f__Lachnospiraceae	0.0103657919091697	1.06042860699536e-27	3/32	No
+SGB_002818	s__JAFBIX01 sp021531895	g__JAFBIX01	f__Lachnospiraceae	0.0166636194674646	1.0466177702904e-40	4/32	No
+SGB_000910	s__	g__Cellulomonas_A	f__Cellulomonadaceae	0.0206893029652676	3.30029809838266e-49	3/32	No
+SGB_002177	s__	g__JAJDJB01	f__Synergistaceae	0.0355713855964624	9.00903794745631e-81	2/32	No

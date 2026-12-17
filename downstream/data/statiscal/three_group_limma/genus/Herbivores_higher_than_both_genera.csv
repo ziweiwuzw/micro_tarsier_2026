@@ -1,0 +1,4 @@
+genus_id,Focal_vs_Herbivores_ln_difference,Focal_vs_Herbivores_q_bonferroni,Focal_vs_Omnivores_ln_difference,Focal_vs_Omnivores_q_bonferroni,Omnivores_vs_Herbivores_ln_difference,Omnivores_vs_Herbivores_q_bonferroni,significant_group,genus,family
+Enterosoma,-6.43644881569708,0.0060857405141118,-1.69616320209471,1,-4.74028561360238,7.38439265616791e-12,Herbivores,g__Enterosoma,f__CAG-288
+Prevotella,-4.02281929292462,1.32690270182895e-05,-1.64383536092187,1,-2.37898393200275,2.27913736619081e-12,Herbivores,g__Prevotella,f__Bacteroidaceae
+Treponema_D,-5.8556912567992,0.000498428844764078,-1.19375279847161,1,-4.66193845832759,1.91231157832258e-17,Herbivores,g__Treponema_D,f__Treponemataceae

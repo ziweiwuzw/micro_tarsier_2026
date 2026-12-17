@@ -1,0 +1,3 @@
+sgb_id,Focal_vs_Herbivores_ln_difference,Focal_vs_Herbivores_q_bonferroni,Focal_vs_Omnivores_ln_difference,Focal_vs_Omnivores_q_bonferroni,Omnivores_vs_Herbivores_ln_difference,Omnivores_vs_Herbivores_q_bonferroni,significant_group,genus,species
+SGB_001481,-4.07235319665439,0.00101472187866118,-1.67960150903327,1,-2.39275168762111,3.18335951518816e-09,Herbivores,g__Prevotella,s__Prevotella sp937895845
+SGB_002029,-3.98653662430253,0.000103927723679275,-1.75414410321768,1,-2.23239252108486,6.17237131671478e-10,Herbivores,g__Prevotella,s__

@@ -2,6 +2,8 @@
 
 These scripts accompany the Materials and Methods of our primate metagenome study. The folders follow the order of the analysis. [Table 1](Table_1_software_parameters.md) lists the software versions and main settings.
 
+The [downstream reproduction package](downstream/README.md) contains the reported analyses, minimal derived inputs and one command to regenerate the manuscript figures. The numbered folders below contain the upstream processing scripts.
+
 | Step | Analysis | Main entry point |
 | --- | --- | --- |
 | 1 | Read cleaning, host read removal and sample summaries | `01_reads_qc_host/process_reads_fastp.sh`, then `remove_host_reads.slurm` |

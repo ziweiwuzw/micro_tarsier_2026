@@ -1,0 +1,33 @@
+host_species,diet_group,n_samples,tree_order
+Pan_troglodytes,Frugivores,144,1
+Pan_paniscus,Frugivores,18,2
+Gorilla_gorilla,Other herbivores,31,3
+Gorilla_beringei,Other herbivores,14,4
+Nomascus_gabriellae,Other herbivores,1,5
+Nomascus_siki,Frugivores,1,6
+Nomascus_concolor,Other herbivores,68,7
+Papio_ursinus,Other herbivores,1,8
+Papio_cynocephalus,Frugivores,48,9
+Papio_anubis,Frugivores,3,10
+Macaca_thibetana,Frugivores,48,11
+Macaca_mulatta,Other herbivores,20,12
+Macaca_fuscata,Other herbivores,27,13
+Chlorocebus_pygerythrus,Frugivores,5,14
+Colobus_guereza,Other herbivores,4,15
+Trachypithecus_delacouri,Folivores,1,16
+Trachypithecus_hatinhensis,Folivores,1,17
+Pygathrix_nemaeus,Folivores,1,18
+Rhinopithecus_roxellanae,Folivores,25,19
+Rhinopithecus_bieti,Folivores,8,20
+Cebus_capucinus,Omnivores,19,21
+Cephalopachus_bancanus,Western tarsier,4,22
+Prolemur_simus,Folivores,2,23
+Hapalemur_aureus,Folivores,3,24
+Eulemur_rubriventer,Other herbivores,3,25
+Microcebus_murinus,Omnivores,2,26
+Propithecus_verreauxi,Other herbivores,3,27
+Propithecus_coquereli,Other herbivores,8,28
+Propithecus_edwardsi,Other herbivores,2,29
+Propithecus_diadema,Other herbivores,8,30
+Indri_indri,Folivores,21,31
+Xanthonycticebus_pygmaeus,Omnivores,3,32

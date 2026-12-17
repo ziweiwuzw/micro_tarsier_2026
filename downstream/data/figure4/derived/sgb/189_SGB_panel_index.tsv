@@ -1,0 +1,190 @@
+sgb_id	figure_set	significant_group	genus	species	facet_species	named_page	Omnivores_vs_Herbivores_ln_difference	Omnivores_vs_Herbivores_q_bonferroni	page
+SGB_001137	focal_157	Western	g__Ornithospirochaeta	s__	SGB_001137		0.342871018127372	1	1
+SGB_002558	focal_157	Western	g__Marvinbryantia	s__	SGB_002558		0.305539403282671	1	1
+SGB_001818	focal_157	Western	g__Sarcina	s__	SGB_001818		0.503438092264059	1	1
+SGB_000968	focal_157	Western	g__	s__	SGB_000968		-0.0312960211866526	1	1
+SGB_000078	focal_157	Western	g__Fimenecus	s__	SGB_000078		0.58442446499799	1	1
+SGB_000584	focal_157	Western	g__Limadaptatus	s__	SGB_000584		0.269474892332929	1	1
+SGB_000012	focal_157	Western	g__CAG-449	s__	SGB_000012		0.398585878910039	1	1
+SGB_001850	focal_157	Western	g__UBA7185	s__	SGB_001850		0.187299580931067	1	1
+SGB_001331	focal_157	Western	g__Scatousia	s__	SGB_001331		0.0848872070140955	1	1
+SGB_000583	focal_157	Western	g__MGBC120929	s__	SGB_000583		0.0333697409617371	1	1
+SGB_002196	focal_157	Western	g__Tidjanibacter	s__	SGB_002196		1.43891180582533	2.66301680979825e-06	1
+SGB_002547	focal_157	Western	g__Blautia_A	s__	SGB_002547		0.776038867588976	1	1
+SGB_002731	focal_157	Western	g__Alectryocaccobium	s__	SGB_002731		-0.0582627136868335	1	1
+SGB_001809	focal_157	Western	g__Fusobacterium_B	s__	SGB_001809		1.50615546971511	5.64611037628945e-14	1
+SGB_002450	focal_157	Western	g__Slackia	s__	SGB_002450		0.158816101140896	1	1
+SGB_001417	focal_157	Western	g__Faecalitalea	s__	SGB_001417		1.67923315056437	1.29045262998445e-08	1
+SGB_002546	focal_157	Western	g__Alitiscatomonas	s__	SGB_002546		0.747896365940729	1	2
+SGB_002189	focal_157	Western	g__Alistipes	s__	SGB_002189		0.252911179038398	1	2
+SGB_002441	focal_157	Western	g__Fimisoma	s__	SGB_002441		0.361873220059478	1	2
+SGB_000585	focal_157	Western	g__Protoclostridium	s__	SGB_000585		-0.00125354542230612	1	2
+SGB_002741	focal_157	Western	g__Merdiplasma	s__	SGB_002741		1.31517204761223	0.00139848685563462	2
+SGB_001275	focal_157	Western	g__Lentihominibacter	s__	SGB_001275		0.195213311993759	1	2
+SGB_002440	focal_157	Western	g__	s__	SGB_002440		0.133247839533108	1	2
+SGB_000736	focal_157	Western	g__Phascolarctobacterium	s__Phascolarctobacterium sp900551745	Phascolarctobacterium sp900551745	3	0.944445053028659	3.36522993008058e-07	2
+SGB_002800	focal_157	Western	g__Faecalimonas	s__	SGB_002800		0.933762221022351	1	2
+SGB_001333	focal_157	Western	g__CALUVH01	s__	SGB_001333		-0.212276662436158	1	2
+SGB_000079	focal_157	Western	g__CAMMKL01	s__	SGB_000079		0.6825039902885	0.909569498338604	2
+SGB_002167	focal_157	Western	g__Odoribacter	s__	SGB_002167		1.61416266006627	8.00125900864152e-07	2
+SGB_001433	focal_157	Western	g__CAG-313	s__CAG-313 sp000433035	CAG-313 sp000433035	2	-0.014578892520195	1	2
+SGB_002192	focal_157	Western	g__Alistipes	s__Alistipes sp001941065	Alistipes sp001941065	1	0.9900133763623	1	2
+SGB_000792	focal_157	Western	g__Limenecus	s__	SGB_000792		0.402835728547143	1	2
+SGB_002260	focal_157	Western	g__Parabacteroides	s__Parabacteroides segnis	Parabacteroides segnis	3	1.89957020975124	6.59581372130644e-13	2
+SGB_002105	focal_157	Western	g__Amedibacterium	s__	SGB_002105		-0.0537929959554154	1	3
+SGB_001182	focal_157	Western	g__	s__	SGB_001182		0.229999829633868	1	3
+SGB_002310	focal_157	Western	g__Parabacteroides	s__Parabacteroides johnsonii	Parabacteroides johnsonii	3	1.56721309595927	0.0438700301170749	3
+SGB_002468	focal_157	Western	g__Fimivicinus	s__Fimivicinus sp900544375	Fimivicinus sp900544375	3	0.0438128668860461	1	3
+SGB_002168	focal_157	Western	g__Odoribacter	s__Odoribacter massiliensis	Odoribacter massiliensis	3	0.731702799407716	9.10553088297578e-05	3
+SGB_002429	focal_157	Western	g__Emergencia	s__	SGB_002429		0.632518409738535	0.000371164084822531	3
+SGB_002539	focal_157	Western	g__Choladousia	s__	SGB_002539		1.69294581086649	9.01232674527499e-16	3
+SGB_002550	focal_157	Western	g__Limivivens	s__	SGB_002550		0.402296129326833	1	3
+SGB_002194	focal_157	Western	g__Alistipes	s__Alistipes sp021204515	Alistipes sp021204515	1	1.33357562722761	0.0310068118816887	3
+SGB_002746	focal_157	Western	g__Mediterraneibacter	s__	SGB_002746		0.634903131977356	0.627875280195699	3
+SGB_002809	focal_157	Western	g__MD308	s__	SGB_002809		2.32579154536137	5.68669097265638e-14	3
+SGB_002258	focal_157	Western	g__Parabacteroides	s__Parabacteroides timonensis	Parabacteroides timonensis	3	1.86488165357161	6.54309814645158e-16	3
+SGB_002198	focal_157	Western	g__Tidjanibacter	s__Tidjanibacter inops	Tidjanibacter inops	4	0.786328795165438	0.00863501491952755	3
+SGB_002259	focal_157	Western	g__Parabacteroides	s__Parabacteroides gordonii	Parabacteroides gordonii	3	1.11760844966445	1	3
+SGB_001042	focal_157	Western	g__Anaerotardibacter	s__	SGB_001042		1.09866209599149	7.87867829506674e-28	3
+SGB_001332	focal_157	Western	g__Scatenecus	s__Scatenecus sp003150395	Scatenecus sp003150395	4	0.760527688622906	0.841560947209893	3
+SGB_001419	focal_157	Western	g__Faecalitalea	s__	SGB_001419		0.875734505389685	0.0832211338776237	4
+SGB_002314	focal_157	Western	g__Rikenella	s__Rikenella microfusus	Rikenella microfusus	4	0.948851302633296	0.000283621465504773	4
+SGB_001658	focal_157	Western	g__JAEDES01	s__	SGB_001658		-0.609564348563655	1	4
+SGB_002219	focal_157	Western	g__CAZU01	s__CAZU01 sp000432275	CAZU01 sp000432275	2	1.08079780860092	0.0248811716267906	4
+SGB_002197	focal_157	Western	g__Tidjanibacter	s__	SGB_002197		2.12590807733839	2.64179293853328e-15	4
+SGB_002743	focal_157	Western	g__Avimicrobium	s__Avimicrobium sp900761965	Avimicrobium sp900761965	1	1.24978481279624	1.12146038309569e-07	4
+SGB_001499	focal_157	Western	g__Gallintestinimicrobium	s__	SGB_001499		0.84167543082484	1	4
+SGB_002439	focal_157	Western	g__	s__	SGB_002439		0.758787239281832	1	4
+SGB_002414	focal_157	Western	g__Emergencia	s__	SGB_002414		0.647892464682536	0.00013099500499684	4
+SGB_002834	focal_157	Western	g__Pullibacteroides	s__	SGB_002834		0.949888807143043	0.000998262191804468	4
+SGB_001138	focal_157	Western	g__Ornithospirochaeta	s__	SGB_001138		1.23819908435686	0.000801575371095772	4
+SGB_001811	focal_157	Western	g__Fusobacterium_A	s__	SGB_001811		1.43245207348094	7.33773391314884e-22	4
+SGB_001492	focal_157	Western	g__	s__	SGB_001492		0.99342151037994	2.61891321100676e-05	4
+SGB_000587	focal_157	Western	g__Hominenteromicrobium	s__Hominenteromicrobium sp900549945	Hominenteromicrobium sp900549945	3	1.13984732036824	0.697427806859344	4
+SGB_002559	focal_157	Western	g__Blautia_A	s__	SGB_002559		0.76117547199086	1	4
+SGB_002735	focal_157	Western	g__Brotonthovivens	s__	SGB_002735		0.685145045713923	1	4
+SGB_002742	focal_157	Western	g__	s__	SGB_002742		1.74965316804301	8.07526901801574e-05	5
+SGB_002190	focal_157	Western	g__CAJLXD01	s__CAJLXD01 sp905210515	CAJLXD01 sp905210515	2	0.679777461560981	1	5
+SGB_000903	focal_157	Western	g__Bilophila	s__Bilophila wadsworthia	Bilophila wadsworthia	2	0.640357566241279	1	5
+SGB_000582	focal_157	Western	g__MGBC100798	s__	SGB_000582		0.196289353317271	1	5
+SGB_002657	focal_157	Western	g__UMGS775	s__UMGS775 sp900545325	UMGS775 sp900545325	4	0.416428885375851	1	5
+SGB_002365	focal_157	Western	g__Bacteroides	s__Bacteroides cutis	Bacteroides cutis	1	1.71733008066373	3.98866737950997e-06	5
+SGB_002370	focal_157	Western	g__Alloprevotella	s__Alloprevotella sp902477365	Alloprevotella sp902477365	1	2.79597738374211	9.90795978253017e-23	5
+SGB_002816	focal_157	Western	g__Fimimorpha	s__	SGB_002816		0.474751691045969	1	5
+SGB_002012	focal_157	Western	g__Enterousia	s__	SGB_002012		0.332853691645631	1	5
+SGB_002411	focal_157	Western	g__Lentihominibacter	s__Lentihominibacter sp902495595	Lentihominibacter sp902495595	3	1.50473991406383	1.19493229017727e-20	5
+SGB_002449	focal_157	Western	g__Thermophilibacter	s__	SGB_002449		1.79363000347958	8.98362061173953e-06	5
+SGB_000362	focal_157	Western	g__Evtepia	s__	SGB_000362		0.0543022294672986	1	5
+SGB_002181	focal_157	Western	g__Bacteroides	s__Bacteroides caccae	Bacteroides caccae	1	3.02193009895436	5.47743660975332e-25	5
+SGB_001298	focal_157	Western	g__Akkermansia	s__Akkermansia biwaensis	Akkermansia biwaensis	1	0.371373180220575	1	5
+SGB_002734	focal_157	Western	g__Blautia	s__	SGB_002734		1.65741634322016	5.05094831490602e-10	5
+SGB_002355	focal_157	Western	g__Egerieousia	s__	SGB_002355		2.34587399120267	7.75850187589208e-22	5
+SGB_002309	focal_157	Western	g__Parabacteroides	s__	SGB_002309		1.96277119013269	6.87177952269405e-13	6
+SGB_002193	focal_157	Western	g__Alistipes	s__Alistipes shahii	Alistipes shahii	1	1.35513323326997	0.224954009325914	6
+SGB_002428	focal_157	Western	g__Gallibacter	s__	SGB_002428		1.6123898705695	8.1735100817383e-22	6
+SGB_002257	focal_157	Western	g__Parabacteroides	s__Parabacteroides distasonis	Parabacteroides distasonis	3	2.1543722798151	1.57034197049135e-05	6
+SGB_002545	focal_157	Western	g__Ventrisoma	s__	SGB_002545		3.58150483364496	1.83812041293709e-58	6
+SGB_000605	focal_157	Western	g__CABQAC01	s__	SGB_000605		0.480680475751958	0.0547222489629442	6
+SGB_002748	focal_157	Western	g__CHH4-2	s__	SGB_002748		2.17219773248847	1.82412405621879e-15	6
+SGB_001810	focal_157	Western	g__Fusobacterium_B	s__	SGB_001810		1.58778767236025	4.35022694306444e-17	6
+SGB_002195	focal_157	Western	g__Alistipes	s__Alistipes onderdonkii	Alistipes onderdonkii	1	2.25833069546679	6.02351425191031e-17	6
+SGB_002311	focal_157	Western	g__Parabacteroides	s__Parabacteroides sp019417325	Parabacteroides sp019417325	3	1.50640044973363	2.98500003401665e-12	6
+SGB_002372	focal_157	Western	g__QVMH01	s__	SGB_002372		1.19877448446323	1	6
+SGB_002551	focal_157	Western	g__Limivivens	s__	SGB_002551		-0.330618269599373	1	6
+SGB_001572	focal_157	Western	g__Phocaeicola_A	s__Phocaeicola_A sp900765575	Phocaeicola_A sp900765575	4	2.02334957709257	6.30263033433203e-08	6
+SGB_000415	focal_157	Western	g__Pseudoflavonifractor_A	s__	SGB_000415		2.09836437513248	2.47039410667987e-05	6
+SGB_000777	focal_157	Western	g__Paraprevotella	s__Paraprevotella clara	Paraprevotella clara	3	1.78068478208641	1.08854316029778e-05	6
+SGB_000013	focal_157	Western	g__	s__	SGB_000013		1.83114682990576	1.0381576380632e-41	6
+SGB_001403	focal_157	Western	g__CALDMQ01	s__	SGB_001403		1.44673823511135	3.96622012441394e-11	7
+SGB_002329	focal_157	Western	g__WRDF01	s__	SGB_002329		1.86424028328137	8.5551373703335e-09	7
+SGB_002801	focal_157	Western	g__Faecalimonas	s__	SGB_002801		2.13055594739833	0.000555776486849639	7
+SGB_002821	focal_157	Western	g__An181	s__	SGB_002821		1.71576761172938	5.86273639037792e-18	7
+SGB_002367	focal_157	Western	g__Bacteroides	s__Bacteroides fluxus	Bacteroides fluxus	1	2.50545829324246	7.20029401928451e-12	7
+SGB_002364	focal_157	Western	g__Bacteroides	s__Bacteroides eggerthii	Bacteroides eggerthii	1	2.93623012953273	6.88004797901075e-17	7
+SGB_002356	focal_157	Western	g__Cryptobacteroides	s__Cryptobacteroides sp900760425	Cryptobacteroides sp900760425	2	1.10506331010263	1	7
+SGB_000983	focal_157	Western	g__	s__	SGB_000983		0.374564019546998	1	7
+SGB_002369	focal_157	Western	g__Bacteroides	s__Bacteroides sp900557355	Bacteroides sp900557355	1	2.44564772914231	1.3394995890665e-11	7
+SGB_002235	focal_157	Western	g__CAZU01	s__	SGB_002235		0.846114116339242	0.00146569311517569	7
+SGB_002169	focal_157	Western	g__Odoribacter	s__Odoribacter sp900762515	Odoribacter sp900762515	3	3.00175275336514	9.02149794301788e-37	7
+SGB_002540	focal_157	Western	g__Avilachnospira	s__	SGB_002540		1.07553039818469	6.55801210047038e-05	7
+SGB_002747	focal_157	Western	g__Mediterraneibacter	s__	SGB_002747		2.08022040674252	1.14253895750249e-14	7
+SGB_000904	focal_157	Western	g__Desulfovibrio	s__Desulfovibrio porci	Desulfovibrio porci	2	0.663708798540433	1	7
+SGB_002892	focal_157	Western	g__Brotaphodocola	s__	SGB_002892		0.127652206426368	1	7
+SGB_002182	focal_157	Western	g__Bacteroides	s__Bacteroides faecis	Bacteroides faecis	1	3.41943918904677	5.04731002730178e-30	7
+SGB_002203	focal_157	Western	g__CAJLXD01	s__	SGB_002203		0.185464892488047	1	8
+SGB_002891	focal_157	Western	g__Brotaphodocola	s__	SGB_002891		-0.0614582724944996	1	8
+SGB_002186	focal_157	Western	g__Phocaeicola	s__Phocaeicola faecalis	Phocaeicola faecalis	4	3.293943427586	2.49704564858685e-23	8
+SGB_001953	focal_157	Western	g__Mediterraneibacter	s__	SGB_001953		0.99783222338148	9.48132019820073e-05	8
+SGB_002368	focal_157	Western	g__Bacteroides	s__Bacteroides helcogenes	Bacteroides helcogenes	1	2.05415147486014	3.86616622945731e-06	8
+SGB_001006	focal_157	Western	g__JAHZGC01	s__	SGB_001006		1.38320294091066	1	8
+SGB_002583	focal_157	Western	g__Acetatifactor	s__	SGB_002583		2.0920005396558	1.19700583248277e-06	8
+SGB_001313	focal_157	Western	g__UBA1221	s__	SGB_001313		0.147446204463462	1	8
+SGB_002802	focal_157	Western	g__Ruminococcus_B	s__	SGB_002802		2.46105042336291	6.25843898926756e-19	8
+SGB_001335	focal_157	Western	g__SIG32	s__	SGB_001335		0.0365081738099883	1	8
+SGB_002366	focal_157	Western	g__Bacteroides	s__Bacteroides uniformis	Bacteroides uniformis	2	1.35205049453852	1	8
+SGB_002470	focal_157	Western	g__	s__	SGB_002470		0.320430227412437	1	8
+SGB_002363	focal_157	Western	g__Bacteroides	s__Bacteroides clarus	Bacteroides clarus	1	3.71015447555043	1.58786719958137e-28	8
+SGB_001498	focal_157	Western	g__CAG-267	s__CAG-267 sp017939155	CAG-267 sp017939155	2	0.17067809668548	1	8
+SGB_001115	focal_157	Western	g__Methanoplasma	s__	SGB_001115		0.410142458936627	1	8
+SGB_002188	focal_157	Western	g__Phocaeicola	s__	SGB_002188		3.96634678218901	6.42395612740762e-35	8
+SGB_002437	focal_157	Western	g__	s__	SGB_002437		1.4582257083986	5.98305774436181e-11	9
+SGB_002178	focal_157	Western	g__CAZU01	s__	SGB_002178		0.352502125845752	1	9
+SGB_002750	focal_157	Western	g__Sellimonas	s__Sellimonas intestinalis	Sellimonas intestinalis	4	3.01772864078837	1.02374206583209e-38	9
+SGB_002166	focal_157	Western	g__CAZU01	s__	SGB_002166		-0.0561495866162451	1	9
+SGB_002893	focal_157	Western	g__Enterocloster	s__	SGB_002893		2.73387335828602	3.73938038016476e-15	9
+SGB_002183	focal_157	Western	g__Bacteroides	s__	SGB_002183		1.70940848855694	1.35614464908332e-06	9
+SGB_002373	focal_157	Western	g__Aphodosoma	s__	SGB_002373		1.53199294800604	1.22208823600315e-14	9
+SGB_002066	focal_157	Western	g__Nanoperiomorbus	s__	SGB_002066		0.301654950958734	1	9
+SGB_002079	focal_157	Western	g__Gemella	s__	SGB_002079		2.88582465199204	1.34026831683976e-60	9
+SGB_001274	focal_157	Western	g__RUG592	s__	SGB_001274		-0.641143076552522	1	9
+SGB_001629	focal_157	Western	g__Phocaeicola_A	s__	SGB_001629		1.66083698847434	0.000434574357136661	9
+SGB_002672	focal_157	Western	g__Ruminococcus_G	s__	SGB_002672		1.18477386389245	1.7757957929158e-10	9
+SGB_000416	focal_157	Western	g__Flavonifractor	s__Flavonifractor plautii	Flavonifractor plautii	3	0.580931525138599	1	9
+SGB_002817	focal_157	Western	g__An181	s__	SGB_002817		1.86923096436273	0.000312469246994483	9
+SGB_002176	focal_157	Western	g__JAJDJB01	s__	SGB_002176		0.866422091263239	5.4878155407747e-06	9
+SGB_002175	focal_157	Western	g__UBA5399	s__	SGB_002175		0.828929588461736	0.0758866601582879	9
+SGB_000791	focal_157	Western	g__CALUPY01	s__	SGB_000791		0.0542478173086009	1	10
+SGB_002438	focal_157	Western	g__Dielma	s__	SGB_002438		3.56521138160963	2.93168234987868e-25	10
+SGB_001091	focal_157	Western	g__Aphodousia	s__	SGB_001091		0.441313945622316	0.364657288654085	10
+SGB_001474	focal_157	Western	g__Caccosoma	s__	SGB_001474		-0.0598581238267135	1	10
+SGB_002255	focal_157	Western	g__Dysgonomonas	s__Dysgonomonas sp002482385	Dysgonomonas sp002482385	2	1.42448189097774	2.11291659625962e-09	10
+SGB_002362	focal_157	Western	g__Bacteroides	s__Bacteroides laotingensis	Bacteroides laotingensis	1	4.07349225468783	1.4354993369837e-52	10
+SGB_001813	focal_157	Western	g__	s__	SGB_001813		1.0434939389789	2.44913289206476e-09	10
+SGB_001407	focal_157	Western	g__Thomasclavelia	s__	SGB_001407		4.47450741155368	2.33204350621004e-63	10
+SGB_001812	focal_157	Western	g__Fusobacterium_A	s__	SGB_001812		1.89121370134483	8.47369762378836e-24	10
+SGB_000666	focal_157	Western	g__CAG-590	s__	SGB_000666		-0.0883240529609089	1	10
+SGB_002963	focal_157	Western	g__Phaeovibrio	s__	SGB_002963		0.0734080491811592	1	10
+SGB_001895	focal_157	Western	g__Sebaldella	s__Sebaldella termitidis	Sebaldella termitidis	4	0.547539509319744	0.0524346059704343	10
+SGB_002469	focal_157	Western	g__	s__	SGB_002469		0.348566266916163	1	10
+SGB_002495	others_32	Omnivores	g__Streptococcus	s__	SGB_002495		8.55109570581221	1.86076003559603e-116	1
+SGB_000931	others_32	Omnivores	g__Bifidobacterium	s__	SGB_000931		8.50045489637981	1.72950576879952e-98	1
+SGB_000677	others_32	Omnivores	g__Enterocloster	s__	SGB_000677		8.49010301778498	9.91068551751639e-116	1
+SGB_000702	others_32	Omnivores	g__Megamonas	s__	SGB_000702		8.46563767112023	1.88449150335119e-141	1
+SGB_002476	others_32	Omnivores	g__Rothia	s__	SGB_002476		7.97057149848641	2.04760128888535e-154	1
+SGB_001092	others_32	Omnivores	g__Sutterella	s__	SGB_001092		7.79445274335107	4.99952448470264e-90	1
+SGB_002491	others_32	Omnivores	g__Streptococcus	s__	SGB_002491		7.61171812753555	8.5510164251346e-155	1
+SGB_002492	others_32	Omnivores	g__Streptococcus	s__	SGB_002492		6.65662631777207	1.61436493546292e-54	1
+SGB_002477	others_32	Omnivores	g__Campylobacter_D	s__	SGB_002477		6.44777677677336	1.83079659247312e-48	1
+SGB_002484	others_32	Omnivores	g__Enterococcus	s__Enterococcus faecalis	Enterococcus faecalis	2	6.22547137757149	4.78004235034556e-79	1
+SGB_000978	others_32	Omnivores	g__	s__	SGB_000978		5.81081232274046	4.40283478157057e-35	1
+SGB_000925	others_32	Omnivores	g__Bifidobacterium	s__Bifidobacterium adolescentis	Bifidobacterium adolescentis	2	5.66735184182327	9.99223809990502e-27	1
+SGB_000986	others_32	Omnivores	g__Collinsella	s__	SGB_000986		5.54239660430624	1.34986128923034e-19	1
+SGB_000932	others_32	Omnivores	g__Bifidobacterium	s__Bifidobacterium pseudolongum	Bifidobacterium pseudolongum	2	5.53388118362816	1.45299905807686e-31	1
+SGB_000912	others_32	Omnivores	g__Bifidobacterium	s__Bifidobacterium thermacidophilum	Bifidobacterium thermacidophilum	2	5.43430259543334	1.41903110629382e-36	1
+SGB_000915	others_32	Omnivores	g__Bifidobacterium	s__Bifidobacterium sp002298605	Bifidobacterium sp002298605	2	5.36197250694871	1.85353661132929e-29	1
+SGB_000916	others_32	Omnivores	g__Bifidobacterium	s__	SGB_000916		5.17104390568247	4.02068071510353e-18	2
+SGB_002497	others_32	Omnivores	g__Streptococcus	s__	SGB_002497		5.16687298691798	1.36901385906899e-37	2
+SGB_000923	others_32	Omnivores	g__Bifidobacterium	s__Bifidobacterium moukalabense	Bifidobacterium moukalabense	2	5.00277337960215	1.01801317517849e-22	2
+SGB_000934	others_32	Omnivores	g__Bifidobacterium	s__	SGB_000934		4.9982800537409	2.0489828731725e-28	2
+SGB_000914	others_32	Omnivores	g__Pseudoscardovia	s__	SGB_000914		4.71792373951669	9.98510885246406e-26	2
+SGB_000930	others_32	Omnivores	g__Bifidobacterium	s__	SGB_000930		4.48794626634348	1.67707169544542e-17	2
+SGB_002498	others_32	Omnivores	g__Streptococcus	s__Streptococcus equinus	Streptococcus equinus	4	4.48682158462549	5.18902367820475e-32	2
+SGB_000929	others_32	Omnivores	g__Bifidobacterium	s__	SGB_000929		4.42283951956348	7.5965554841123e-14	2
+SGB_000924	others_32	Omnivores	g__Bifidobacterium	s__Bifidobacterium pseudocatenulatum	Bifidobacterium pseudocatenulatum	2	4.37466253362063	7.23895303046941e-21	2
+SGB_001077	others_32	Omnivores	g__Pseudomonas_S	s__	SGB_001077		4.2589706386717	6.86227340568943e-39	2
+SGB_000913	others_32	Omnivores	g__Pseudoscardovia	s__Pseudoscardovia suis	Pseudoscardovia suis	4	3.41253142046867	1.16807471799902e-32	2
+SGB_000937	others_32	Omnivores	g__Mycetocola	s__	SGB_000937		2.78946375343093	1.16031827516603e-21	2
+SGB_002479	others_32	Omnivores	g__Pediococcus	s__Pediococcus pentosaceus	Pediococcus pentosaceus	3	2.63158905476736	7.45817363630692e-24	2
+SGB_001993	others_32	Omnivores	g__Lactiplantibacillus	s__Lactiplantibacillus plantarum	Lactiplantibacillus plantarum	3	2.38806535487416	2.08096690789476e-24	2
+SGB_001481	others_32	Herbivores	g__Prevotella	s__Prevotella sp937895845	Prevotella sp937895845	4	-2.39275168762111	3.18335951518816e-09	2
+SGB_002029	others_32	Herbivores	g__Prevotella	s__	SGB_002029		-2.23239252108486	6.17237131671478e-10	2

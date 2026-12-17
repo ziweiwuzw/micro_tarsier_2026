@@ -1,0 +1,620 @@
+sample_id	species_merged	diet	country	continent	allocation_weight	allocated_sample_equivalent	nonhost_size_Gb	allocated_nonhost_size_Gb	country_plot_eligible	valid_for_summary
+S0525	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	0.954602	0.954602	YES	YES
+S0526	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.334939	1.334939	YES	YES
+S0527	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.442733	1.442733	YES	YES
+S0528	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	0.811214	0.811214	YES	YES
+S0529	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	0.83958	0.83958	YES	YES
+S0530	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.318386	1.318386	YES	YES
+S0531	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	0.73961	0.73961	YES	YES
+S0532	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	0.9253	0.9253	YES	YES
+S0533	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	0.839126	0.839126	YES	YES
+S0534	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.182275	1.182275	YES	YES
+S0535	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.022241	1.022241	YES	YES
+S0536	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.367266	1.367266	YES	YES
+S0537	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	0.990485	0.990485	YES	YES
+S0538	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.187098	1.187098	YES	YES
+S0539	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.080916	1.080916	YES	YES
+S0540	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	0.886717	0.886717	YES	YES
+S0541	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.027691	1.027691	YES	YES
+S0542	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.224645	1.224645	YES	YES
+S0543	Cebus_capucinus	Omnivore	Costa Rica	America	1	1	1.453228	1.453228	YES	YES
+S0377	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	17.079524	17.079524	YES	YES
+S0378	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	27.508021	27.508021	YES	YES
+S0381	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	3.462868	3.462868	YES	YES
+S0383	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	23.356072	23.356072	YES	YES
+S0384	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	12.527541	12.527541	YES	YES
+S0385	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	34.294122	34.294122	YES	YES
+S0387	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	10.307511	10.307511	YES	YES
+S0388	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	15.043453	15.043453	YES	YES
+S0391	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	13.410631	13.410631	YES	YES
+S0392	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	5.395123	5.395123	YES	YES
+S0393	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	8.080092	8.080092	YES	YES
+S0394	Pan_troglodytes	Frugivore	Cameroon	Africa	1	1	11.332696	11.332696	YES	YES
+S0100	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	3.805158	3.805158	YES	YES
+S0101	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.665777	4.665777	YES	YES
+S0102	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.708799	4.708799	YES	YES
+S0103	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	3.984464	3.984464	YES	YES
+S0104	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	5.384943	5.384943	YES	YES
+S0105	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	3.951578	3.951578	YES	YES
+S0106	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.739107	4.739107	YES	YES
+S0107	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.512982	4.512982	YES	YES
+S0108	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	1.249484	1.249484	YES	YES
+S0109	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	7.763117	7.763117	YES	YES
+S0110	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.622474	4.622474	YES	YES
+S0111	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.825167	4.825167	YES	YES
+S0112	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.176064	4.176064	YES	YES
+S0113	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	3.752621	3.752621	YES	YES
+S0114	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	5.711617	5.711617	YES	YES
+S0115	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	5.639673	5.639673	YES	YES
+S0116	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.328206	4.328206	YES	YES
+S0117	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	3.931788	3.931788	YES	YES
+S0118	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	5.079258	5.079258	YES	YES
+S0119	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	3.853342	3.853342	YES	YES
+S0120	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.812942	4.812942	YES	YES
+S0121	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	5.125678	5.125678	YES	YES
+S0122	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Central African Republic	Africa	1	1	4.094758	4.094758	YES	YES
+S0131	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.643413	3.643413	YES	YES
+S0132	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.030814	3.030814	YES	YES
+S0133	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.584106	3.584106	YES	YES
+S0134	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	4.275676	4.275676	YES	YES
+S0135	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.901294	2.901294	YES	YES
+S0136	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.706696	2.706696	YES	YES
+S0137	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.379228	3.379228	YES	YES
+S0138	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.202056	3.202056	YES	YES
+S0139	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	0.587384	0.587384	YES	YES
+S0140	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	1.894152	1.894152	YES	YES
+S0141	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.414031	2.414031	YES	YES
+S0142	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.680347	2.680347	YES	YES
+S0143	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.637252	2.637252	YES	YES
+S0144	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	1.941481	1.941481	YES	YES
+S0145	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.981054	2.981054	YES	YES
+S0146	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.356856	3.356856	YES	YES
+S0147	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.009463	3.009463	YES	YES
+S0148	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.5646	2.5646	YES	YES
+S0149	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	4.425449	1.47514966667	YES	YES
+S0150	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	2.035322	0.678440666667	YES	YES
+S0151	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	1.191937	1.191937	YES	YES
+S0152	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.468899	1.15629966667	YES	YES
+S0153	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	1.764396	0.588132	YES	YES
+S0154	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.213709	3.213709	YES	YES
+S0155	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	2.496512	0.832170666667	YES	YES
+S0156	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	5.118157	1.70605233333	YES	YES
+S0157	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.916293	3.916293	YES	YES
+S0158	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	2.979698	0.993232666667	YES	YES
+S0159	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	4.074531	4.074531	YES	YES
+S0160	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.684345	1.228115	YES	YES
+S0161	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.251978	1.08399266667	YES	YES
+S0162	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.122421	3.122421	YES	YES
+S0163	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.436626	1.145542	YES	YES
+S0164	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.767867	1.25595566667	YES	YES
+S0165	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.887021	1.29567366667	YES	YES
+S0166	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.194885	1.06496166667	YES	YES
+S0167	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	4.23193	1.41064333333	YES	YES
+S0168	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	1.504621	1.504621	YES	YES
+S0169	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	1.787339	0.595779666667	YES	YES
+S0170	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.575922	1.191974	YES	YES
+S0171	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	4.160275	1.38675833333	YES	YES
+S0172	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	1.434537	1.434537	YES	YES
+S0173	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	4.055952	4.055952	YES	YES
+S0174	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.526924	1.17564133333	YES	YES
+S0175	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	4.116179	1.37205966667	YES	YES
+S0176	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.659384	1.21979466667	YES	YES
+S0177	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.858656	2.858656	YES	YES
+S0178	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.263672	1.08789066667	YES	YES
+S0179	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.213479	1.07115966667	YES	YES
+S0180	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	5.226578	1.74219266667	YES	YES
+S0181	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	4.411093	1.47036433333	YES	YES
+S0182	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.594853	3.594853	YES	YES
+S0183	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.287616	1.095872	YES	YES
+S0184	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.558497	1.18616566667	YES	YES
+S0185	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.594178	1.19805933333	YES	YES
+S0186	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	2.418207	0.806069	YES	YES
+S0187	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	4.966065	4.966065	YES	YES
+S0188	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.855163	1.28505433333	YES	YES
+S0189	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	4.457401	1.48580033333	YES	YES
+S0190	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	4.02992	1.34330666667	YES	YES
+S0191	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	2.39705	0.799016666667	YES	YES
+S0192	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.533314	2.533314	YES	YES
+S0193	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	3.244338	1.081446	YES	YES
+S0194	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	2.412335	0.804111666667	YES	YES
+S0195	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.366205	3.366205	YES	YES
+S0196	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.913419	3.913419	YES	YES
+S0197	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	2.353591	0.784530333333	YES	YES
+S0198	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	0.333333333333	0.333333333333	8.105174	2.70172466667	YES	YES
+S0199	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.110248	2.110248	YES	YES
+S0236	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	4.502116	4.502116	YES	YES
+S0237	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	5.742502	5.742502	YES	YES
+S0238	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	5.345255	5.345255	YES	YES
+S0239	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	6.009581	6.009581	YES	YES
+S0245	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	4.916199	4.916199	YES	YES
+S0258	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	5.569298	5.569298	YES	YES
+S0259	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	8.255246	8.255246	YES	YES
+S0260	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	6.904113	6.904113	YES	YES
+S0261	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	6.58072	6.58072	YES	YES
+S0262	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	5.339554	5.339554	YES	YES
+S0263	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	5.305588	5.305588	YES	YES
+S0264	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	4.590531	4.590531	YES	YES
+S0265	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	4.857627	4.857627	YES	YES
+S0266	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	5.022852	5.022852	YES	YES
+S0267	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	6.89799	6.89799	YES	YES
+S0268	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.886142	2.886142	YES	YES
+S0269	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.93621	2.93621	YES	YES
+S0270	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.66224	2.66224	YES	YES
+S0271	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.346597	3.346597	YES	YES
+S0272	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.931322	2.931322	YES	YES
+S0273	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.485297	2.485297	YES	YES
+S0274	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.431061	2.431061	YES	YES
+S0275	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.953434	2.953434	YES	YES
+S0276	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	1.37674	1.37674	YES	YES
+S0277	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.9144	2.9144	YES	YES
+S0278	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.742484	2.742484	YES	YES
+S0279	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.155632	2.155632	YES	YES
+S0280	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	4.359178	4.359178	YES	YES
+S0281	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	5.266127	5.266127	YES	YES
+S0282	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.903519	2.903519	YES	YES
+S0283	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.749728	2.749728	YES	YES
+S0284	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.514431	2.514431	YES	YES
+S0285	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.539707	2.539707	YES	YES
+S0286	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	2.965839	2.965839	YES	YES
+S0287	Pan_troglodytes	Frugivore	Côte d'Ivoire	Africa	1	1	3.187034	3.187034	YES	YES
+S0376	Pan_paniscus	Frugivore	Democratic Republic of the Congo	Africa	1	1	14.633922	14.633922	YES	YES
+S0379	Pan_paniscus	Frugivore	Democratic Republic of the Congo	Africa	1	1	6.948041	6.948041	YES	YES
+S0380	Pan_paniscus	Frugivore	Democratic Republic of the Congo	Africa	1	1	16.211332	16.211332	YES	YES
+S0382	Pan_paniscus	Frugivore	Democratic Republic of the Congo	Africa	1	1	7.066834	7.066834	YES	YES
+S0390	Pan_paniscus	Frugivore	Democratic Republic of the Congo	Africa	1	1	20.08813	20.08813	YES	YES
+S0209	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Gabon	Africa	1	1	1.380532	1.380532	YES	YES
+S0219	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Gabon	Africa	1	1	1.50553	1.50553	YES	YES
+S0229	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Gabon	Africa	1	1	1.721438	1.721438	YES	YES
+S0230	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Gabon	Africa	1	1	1.489686	1.489686	YES	YES
+S0231	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Gabon	Africa	1	1	1.871677	1.871677	YES	YES
+S0249	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Gabon	Africa	1	1	1.070545	1.070545	YES	YES
+S0250	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Gabon	Africa	1	1	3.211823	3.211823	YES	YES
+S0256	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)	Gabon	Africa	1	1	5.540754	5.540754	YES	YES
+S0149	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	4.425449	1.47514966667	YES	YES
+S0150	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	2.035322	0.678440666667	YES	YES
+S0152	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.468899	1.15629966667	YES	YES
+S0153	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	1.764396	0.588132	YES	YES
+S0155	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	2.496512	0.832170666667	YES	YES
+S0156	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	5.118157	1.70605233333	YES	YES
+S0158	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	2.979698	0.993232666667	YES	YES
+S0160	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.684345	1.228115	YES	YES
+S0161	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.251978	1.08399266667	YES	YES
+S0163	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.436626	1.145542	YES	YES
+S0164	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.767867	1.25595566667	YES	YES
+S0165	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.887021	1.29567366667	YES	YES
+S0166	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.194885	1.06496166667	YES	YES
+S0167	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	4.23193	1.41064333333	YES	YES
+S0169	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	1.787339	0.595779666667	YES	YES
+S0170	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.575922	1.191974	YES	YES
+S0171	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	4.160275	1.38675833333	YES	YES
+S0174	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.526924	1.17564133333	YES	YES
+S0175	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	4.116179	1.37205966667	YES	YES
+S0176	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.659384	1.21979466667	YES	YES
+S0178	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.263672	1.08789066667	YES	YES
+S0179	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.213479	1.07115966667	YES	YES
+S0180	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	5.226578	1.74219266667	YES	YES
+S0181	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	4.411093	1.47036433333	YES	YES
+S0183	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.287616	1.095872	YES	YES
+S0184	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.558497	1.18616566667	YES	YES
+S0185	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.594178	1.19805933333	YES	YES
+S0186	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	2.418207	0.806069	YES	YES
+S0188	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.855163	1.28505433333	YES	YES
+S0189	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	4.457401	1.48580033333	YES	YES
+S0190	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	4.02992	1.34330666667	YES	YES
+S0191	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	2.39705	0.799016666667	YES	YES
+S0193	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	3.244338	1.081446	YES	YES
+S0194	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	2.412335	0.804111666667	YES	YES
+S0197	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	2.353591	0.784530333333	YES	YES
+S0198	Pan_troglodytes	Frugivore	Gabon	Africa	0.333333333333	0.333333333333	8.105174	2.70172466667	YES	YES
+S0201	Pan_troglodytes	Frugivore	Gabon	Africa	1	1	7.43569	7.43569	YES	YES
+S0202	Pan_troglodytes	Frugivore	Gabon	Africa	1	1	1.645915	1.645915	YES	YES
+S0208	Pan_troglodytes	Frugivore	Gabon	Africa	1	1	1.529729	1.529729	YES	YES
+S0217	Pan_troglodytes	Frugivore	Gabon	Africa	1	1	2.794229	2.794229	YES	YES
+S0223	Pan_troglodytes	Frugivore	Gabon	Africa	1	1	3.979231	3.979231	YES	YES
+S0224	Pan_troglodytes	Frugivore	Gabon	Africa	1	1	1.7133	1.7133	YES	YES
+S0225	Pan_troglodytes	Frugivore	Gabon	Africa	1	1	2.913527	2.913527	YES	YES
+S0251	Pan_troglodytes	Frugivore	Gabon	Africa	1	1	2.593117	2.593117	YES	YES
+S0253	Pan_troglodytes	Frugivore	Gabon	Africa	1	1	0.809843	0.809843	YES	YES
+S0297	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	9.50528	9.50528	YES	YES
+S0298	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	2.643683	2.643683	YES	YES
+S0299	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	2.863541	2.863541	YES	YES
+S0300	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	8.768703	8.768703	YES	YES
+S0301	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	4.116289	4.116289	YES	YES
+S0302	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.806639	1.806639	YES	YES
+S0303	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	3.883455	3.883455	YES	YES
+S0304	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	2.439998	2.439998	YES	YES
+S0305	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.723706	1.723706	YES	YES
+S0306	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.726954	1.726954	YES	YES
+S0307	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	4.156831	4.156831	YES	YES
+S0308	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	2.202262	2.202262	YES	YES
+S0309	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.927945	1.927945	YES	YES
+S0310	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.043745	1.043745	YES	YES
+S0311	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.43183	1.43183	YES	YES
+S0312	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.78077	1.78077	YES	YES
+S0313	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.645941	1.645941	YES	YES
+S0314	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.496256	1.496256	YES	YES
+S0315	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.327316	1.327316	YES	YES
+S0316	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.091778	1.091778	YES	YES
+S0317	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.262479	1.262479	YES	YES
+S0318	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	0.998128	0.998128	YES	YES
+S0319	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.717481	1.717481	YES	YES
+S0320	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.586244	1.586244	YES	YES
+S0321	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	0.914605	0.914605	YES	YES
+S0322	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.455418	1.455418	YES	YES
+S0323	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.316408	1.316408	YES	YES
+S0324	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.36261	1.36261	YES	YES
+S0325	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.201224	1.201224	YES	YES
+S0326	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	3.092929	3.092929	YES	YES
+S0327	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.98074	1.98074	YES	YES
+S0328	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.873214	1.873214	YES	YES
+S0329	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	2.123009	2.123009	YES	YES
+S0330	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.602696	1.602696	YES	YES
+S0331	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	2.260177	2.260177	YES	YES
+S0332	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.622579	1.622579	YES	YES
+S0333	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.912156	1.912156	YES	YES
+S0334	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.792008	1.792008	YES	YES
+S0335	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	2.149849	2.149849	YES	YES
+S0336	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.800948	1.800948	YES	YES
+S0337	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.750492	1.750492	YES	YES
+S0338	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	2.821351	2.821351	YES	YES
+S0339	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	0.836997	0.836997	YES	YES
+S0340	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	7.269745	7.269745	YES	YES
+S0341	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	5.663617	5.663617	YES	YES
+S0342	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.566391	1.566391	YES	YES
+S0343	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	1.29999	1.29999	YES	YES
+S0344	Papio_cynocephalus	Frugivore	Kenya	Africa	1	1	3.440338	3.440338	YES	YES
+S0013	Eulemur_rubriventer	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	1.838499	1.838499	YES	YES
+S0019	Eulemur_rubriventer	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	1.763941	1.763941	YES	YES
+S0021	Eulemur_rubriventer	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	1.922622	1.922622	YES	YES
+S0012	Hapalemur_aureus	Folivore	Madagascar	Africa	1	1	1.632145	1.632145	YES	YES
+S0016	Hapalemur_aureus	Folivore	Madagascar	Africa	1	1	1.779735	1.779735	YES	YES
+S0020	Hapalemur_aureus	Folivore	Madagascar	Africa	1	1	1.938723	1.938723	YES	YES
+S0060	Indri_indri	Folivore	Madagascar	Africa	1	1	4.598627	4.598627	YES	YES
+S0061	Indri_indri	Folivore	Madagascar	Africa	1	1	4.351101	4.351101	YES	YES
+S0062	Indri_indri	Folivore	Madagascar	Africa	1	1	6.554227	6.554227	YES	YES
+S0063	Indri_indri	Folivore	Madagascar	Africa	1	1	4.876508	4.876508	YES	YES
+S0064	Indri_indri	Folivore	Madagascar	Africa	1	1	2.740947	2.740947	YES	YES
+S0065	Indri_indri	Folivore	Madagascar	Africa	1	1	6.944535	6.944535	YES	YES
+S0066	Indri_indri	Folivore	Madagascar	Africa	1	1	3.073351	3.073351	YES	YES
+S0067	Indri_indri	Folivore	Madagascar	Africa	1	1	9.076839	9.076839	YES	YES
+S0068	Indri_indri	Folivore	Madagascar	Africa	1	1	2.735064	2.735064	YES	YES
+S0069	Indri_indri	Folivore	Madagascar	Africa	1	1	8.747935	8.747935	YES	YES
+S0070	Indri_indri	Folivore	Madagascar	Africa	1	1	16.817349	16.817349	YES	YES
+S0071	Indri_indri	Folivore	Madagascar	Africa	1	1	5.123792	5.123792	YES	YES
+S0072	Indri_indri	Folivore	Madagascar	Africa	1	1	6.65583	6.65583	YES	YES
+S0073	Indri_indri	Folivore	Madagascar	Africa	1	1	3.902045	3.902045	YES	YES
+S0074	Indri_indri	Folivore	Madagascar	Africa	1	1	4.208852	4.208852	YES	YES
+S0075	Indri_indri	Folivore	Madagascar	Africa	1	1	6.559151	6.559151	YES	YES
+S0076	Indri_indri	Folivore	Madagascar	Africa	1	1	11.595623	11.595623	YES	YES
+S0088	Indri_indri	Folivore	Madagascar	Africa	1	1	4.058694	4.058694	YES	YES
+S0092	Indri_indri	Folivore	Madagascar	Africa	1	1	4.585617	4.585617	YES	YES
+S0093	Indri_indri	Folivore	Madagascar	Africa	1	1	4.219599	4.219599	YES	YES
+S0097	Indri_indri	Folivore	Madagascar	Africa	1	1	4.466623	4.466623	YES	YES
+S0018	Microcebus_murinus	Omnivore	Madagascar	Africa	1	1	1.476377	1.476377	YES	YES
+S0024	Microcebus_murinus	Omnivore	Madagascar	Africa	1	1	1.043508	1.043508	YES	YES
+S0011	Prolemur_simus	Folivore	Madagascar	Africa	1	1	1.901973	1.901973	YES	YES
+S0030	Prolemur_simus	Folivore	Madagascar	Africa	1	1	1.762	1.762	YES	YES
+S0123	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	0.349636	0.349636	YES	YES
+S0124	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	0.357958	0.357958	YES	YES
+S0125	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	0.467753	0.467753	YES	YES
+S0126	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	0.352684	0.352684	YES	YES
+S0127	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	0.425549	0.425549	YES	YES
+S0128	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	0.544773	0.544773	YES	YES
+S0129	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	0.614876	0.614876	YES	YES
+S0130	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	1.217915	1.217915	YES	YES
+S0089	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	4.058864	4.058864	YES	YES
+S0090	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	4.174982	4.174982	YES	YES
+S0091	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	5.580603	5.580603	YES	YES
+S0094	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	5.347238	5.347238	YES	YES
+S0095	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	5.112771	5.112771	YES	YES
+S0096	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	3.929401	3.929401	YES	YES
+S0098	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	5.21705	5.21705	YES	YES
+S0099	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	5.452327	5.452327	YES	YES
+S0014	Propithecus_edwardsi	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	1.548958	1.548958	YES	YES
+S0017	Propithecus_edwardsi	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	1.365326	1.365326	YES	YES
+S0003	Propithecus_verreauxi	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	1.672842	1.672842	YES	YES
+S0009	Propithecus_verreauxi	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	1.815008	1.815008	YES	YES
+S0010	Propithecus_verreauxi	Other herbivores (Frug/Fol or Frug/Gum)	Madagascar	Africa	1	1	1.447118	1.447118	YES	YES
+S0200	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	3.838881	3.838881	YES	YES
+S0205	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	8.156551	8.156551	YES	YES
+S0206	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	9.114676	9.114676	YES	YES
+S0207	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	7.070038	7.070038	YES	YES
+S0214	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	0.188816	0.188816	YES	YES
+S0216	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	8.593376	8.593376	YES	YES
+S0221	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	4.256042	4.256042	YES	YES
+S0222	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	5.3128	5.3128	YES	YES
+S0226	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	5.099164	5.099164	YES	YES
+S0227	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	5.431175	5.431175	YES	YES
+S0228	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	5.68123	5.68123	YES	YES
+S0252	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	3.772553	3.772553	YES	YES
+S0254	Pan_paniscus	Frugivore	Republic of the Congo	Africa	1	1	4.786638	4.786638	YES	YES
+S0083	Chlorocebus_pygerythrus	Frugivore	South Africa	Africa	1	1	0.176713	0.176713	YES	YES
+S0084	Chlorocebus_pygerythrus	Frugivore	South Africa	Africa	1	1	0.175993	0.175993	YES	YES
+S0085	Papio_ursinus	Other herbivores (Frug/Fol or Frug/Gum)	South Africa	Africa	1	1	0.350303	0.350303	YES	YES
+S0375	Pan_troglodytes	Frugivore	Tanzania	Africa	1	1	14.085629	14.085629	YES	YES
+S0386	Pan_troglodytes	Frugivore	Tanzania	Africa	1	1	19.628849	19.628849	YES	YES
+S0389	Pan_troglodytes	Frugivore	Tanzania	Africa	1	1	12.718029	12.718029	YES	YES
+S0004	Chlorocebus_pygerythrus	Frugivore	Uganda	Africa	1	1	1.38058	1.38058	YES	YES
+S0006	Chlorocebus_pygerythrus	Frugivore	Uganda	Africa	1	1	1.406224	1.406224	YES	YES
+S0022	Chlorocebus_pygerythrus	Frugivore	Uganda	Africa	1	1	1.328517	1.328517	YES	YES
+S0005	Colobus_guereza	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	1.21169	1.21169	YES	YES
+S0008	Colobus_guereza	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	1.421636	1.421636	YES	YES
+S0027	Colobus_guereza	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	1.404214	1.404214	YES	YES
+S0029	Colobus_guereza	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	1.829737	1.829737	YES	YES
+S0203	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	1.896429	1.896429	YES	YES
+S0204	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	1.731829	1.731829	YES	YES
+S0235	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	5.396157	5.396157	YES	YES
+S0240	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	5.892423	5.892423	YES	YES
+S0241	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	5.530876	5.530876	YES	YES
+S0242	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	7.646478	7.646478	YES	YES
+S0243	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	5.575372	5.575372	YES	YES
+S0244	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	5.431615	5.431615	YES	YES
+S0246	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	5.245284	5.245284	YES	YES
+S0247	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	6.538242	6.538242	YES	YES
+S0257	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	4.079844	4.079844	YES	YES
+S0001	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	1.290101	1.290101	YES	YES
+S0002	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	1.276463	1.276463	YES	YES
+S0015	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)	Uganda	Africa	1	1	1.121123	1.121123	YES	YES
+S0149	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	4.425449	1.47514966667	YES	YES
+S0150	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	2.035322	0.678440666667	YES	YES
+S0152	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.468899	1.15629966667	YES	YES
+S0153	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	1.764396	0.588132	YES	YES
+S0155	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	2.496512	0.832170666667	YES	YES
+S0156	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	5.118157	1.70605233333	YES	YES
+S0158	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	2.979698	0.993232666667	YES	YES
+S0160	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.684345	1.228115	YES	YES
+S0161	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.251978	1.08399266667	YES	YES
+S0163	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.436626	1.145542	YES	YES
+S0164	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.767867	1.25595566667	YES	YES
+S0165	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.887021	1.29567366667	YES	YES
+S0166	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.194885	1.06496166667	YES	YES
+S0167	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	4.23193	1.41064333333	YES	YES
+S0169	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	1.787339	0.595779666667	YES	YES
+S0170	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.575922	1.191974	YES	YES
+S0171	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	4.160275	1.38675833333	YES	YES
+S0174	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.526924	1.17564133333	YES	YES
+S0175	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	4.116179	1.37205966667	YES	YES
+S0176	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.659384	1.21979466667	YES	YES
+S0178	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.263672	1.08789066667	YES	YES
+S0179	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.213479	1.07115966667	YES	YES
+S0180	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	5.226578	1.74219266667	YES	YES
+S0181	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	4.411093	1.47036433333	YES	YES
+S0183	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.287616	1.095872	YES	YES
+S0184	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.558497	1.18616566667	YES	YES
+S0185	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.594178	1.19805933333	YES	YES
+S0186	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	2.418207	0.806069	YES	YES
+S0188	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.855163	1.28505433333	YES	YES
+S0189	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	4.457401	1.48580033333	YES	YES
+S0190	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	4.02992	1.34330666667	YES	YES
+S0191	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	2.39705	0.799016666667	YES	YES
+S0193	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	3.244338	1.081446	YES	YES
+S0194	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	2.412335	0.804111666667	YES	YES
+S0197	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	2.353591	0.784530333333	YES	YES
+S0198	Pan_troglodytes	Frugivore	Uganda	Africa	0.333333333333	0.333333333333	8.105174	2.70172466667	YES	YES
+S0210	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	4.744816	4.744816	YES	YES
+S0211	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	8.810721	8.810721	YES	YES
+S0212	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	8.460505	8.460505	YES	YES
+S0213	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	4.577821	4.577821	YES	YES
+S0215	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	8.103228	8.103228	YES	YES
+S0218	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	6.805842	6.805842	YES	YES
+S0220	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	1.196763	1.196763	YES	YES
+S0232	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	5.992961	5.992961	YES	YES
+S0233	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	5.049367	5.049367	YES	YES
+S0234	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	6.743519	6.743519	YES	YES
+S0248	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	6.447772	6.447772	YES	YES
+S0255	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	5.467931	5.467931	YES	YES
+S0007	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	1.043876	1.043876	YES	YES
+S0023	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	1.35181	1.35181	YES	YES
+S0028	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	1.023031	1.023031	YES	YES
+S0032	Pan_troglodytes	Frugivore	Uganda	Africa	1	1	2.03	2.03	YES	YES
+S0025	Papio_anubis	Frugivore	Uganda	Africa	1	1	1.27357	1.27357	YES	YES
+S0026	Papio_anubis	Frugivore	Uganda	Africa	1	1	1.613754	1.613754	YES	YES
+S0031	Papio_anubis	Frugivore	Uganda	Africa	1	1	1.876319	1.876319	YES	YES
+S0288	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.688692	23.688692	YES	YES
+S0356	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	7.227549	7.227549	YES	YES
+S0357	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	9.809899	9.809899	YES	YES
+S0358	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	8.87056	8.87056	YES	YES
+S0359	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	8.645171	8.645171	YES	YES
+S0360	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	9.203008	9.203008	YES	YES
+S0361	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	7.081433	7.081433	YES	YES
+S0362	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	8.523222	8.523222	YES	YES
+S0363	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	10.138989	10.138989	YES	YES
+S0364	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	9.611309	9.611309	YES	YES
+S0365	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	7.650018	7.650018	YES	YES
+S0366	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	5.780159	5.780159	YES	YES
+S0367	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	8.766214	8.766214	YES	YES
+S0368	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	6.396339	6.396339	YES	YES
+S0369	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	4.00487	4.00487	YES	YES
+S0370	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	5.032775	5.032775	YES	YES
+S0371	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	7.388028	7.388028	YES	YES
+S0372	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	9.756259	9.756259	YES	YES
+S0373	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	6.476109	6.476109	YES	YES
+S0374	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	7.803333	7.803333	YES	YES
+S0463	Macaca_thibetana	Frugivore	China	Asia	1	1	4.960949	4.960949	YES	YES
+S0464	Macaca_thibetana	Frugivore	China	Asia	1	1	5.072387	5.072387	YES	YES
+S0465	Macaca_thibetana	Frugivore	China	Asia	1	1	5.02329	5.02329	YES	YES
+S0466	Macaca_thibetana	Frugivore	China	Asia	1	1	4.704793	4.704793	YES	YES
+S0467	Macaca_thibetana	Frugivore	China	Asia	1	1	5.708134	5.708134	YES	YES
+S0468	Macaca_thibetana	Frugivore	China	Asia	1	1	4.6059	4.6059	YES	YES
+S0469	Macaca_thibetana	Frugivore	China	Asia	1	1	5.059422	5.059422	YES	YES
+S0470	Macaca_thibetana	Frugivore	China	Asia	1	1	4.893433	4.893433	YES	YES
+S0471	Macaca_thibetana	Frugivore	China	Asia	1	1	5.441851	5.441851	YES	YES
+S0472	Macaca_thibetana	Frugivore	China	Asia	1	1	5.230247	5.230247	YES	YES
+S0473	Macaca_thibetana	Frugivore	China	Asia	1	1	4.77683	4.77683	YES	YES
+S0474	Macaca_thibetana	Frugivore	China	Asia	1	1	4.903034	4.903034	YES	YES
+S0475	Macaca_thibetana	Frugivore	China	Asia	1	1	5.098848	5.098848	YES	YES
+S0476	Macaca_thibetana	Frugivore	China	Asia	1	1	4.611667	4.611667	YES	YES
+S0477	Macaca_thibetana	Frugivore	China	Asia	1	1	5.045973	5.045973	YES	YES
+S0478	Macaca_thibetana	Frugivore	China	Asia	1	1	4.394039	4.394039	YES	YES
+S0479	Macaca_thibetana	Frugivore	China	Asia	1	1	5.049464	5.049464	YES	YES
+S0480	Macaca_thibetana	Frugivore	China	Asia	1	1	4.605444	4.605444	YES	YES
+S0481	Macaca_thibetana	Frugivore	China	Asia	1	1	4.38674	4.38674	YES	YES
+S0482	Macaca_thibetana	Frugivore	China	Asia	1	1	5.100005	5.100005	YES	YES
+S0483	Macaca_thibetana	Frugivore	China	Asia	1	1	4.813933	4.813933	YES	YES
+S0484	Macaca_thibetana	Frugivore	China	Asia	1	1	4.403669	4.403669	YES	YES
+S0485	Macaca_thibetana	Frugivore	China	Asia	1	1	4.369817	4.369817	YES	YES
+S0486	Macaca_thibetana	Frugivore	China	Asia	1	1	4.770488	4.770488	YES	YES
+S0487	Macaca_thibetana	Frugivore	China	Asia	1	1	4.836605	4.836605	YES	YES
+S0488	Macaca_thibetana	Frugivore	China	Asia	1	1	4.547444	4.547444	YES	YES
+S0489	Macaca_thibetana	Frugivore	China	Asia	1	1	4.477235	4.477235	YES	YES
+S0490	Macaca_thibetana	Frugivore	China	Asia	1	1	4.836842	4.836842	YES	YES
+S0491	Macaca_thibetana	Frugivore	China	Asia	1	1	4.75188	4.75188	YES	YES
+S0492	Macaca_thibetana	Frugivore	China	Asia	1	1	4.828188	4.828188	YES	YES
+S0493	Macaca_thibetana	Frugivore	China	Asia	1	1	4.844245	4.844245	YES	YES
+S0494	Macaca_thibetana	Frugivore	China	Asia	1	1	4.225917	4.225917	YES	YES
+S0495	Macaca_thibetana	Frugivore	China	Asia	1	1	4.857522	4.857522	YES	YES
+S0496	Macaca_thibetana	Frugivore	China	Asia	1	1	5.034542	5.034542	YES	YES
+S0497	Macaca_thibetana	Frugivore	China	Asia	1	1	5.052525	5.052525	YES	YES
+S0498	Macaca_thibetana	Frugivore	China	Asia	1	1	5.416618	5.416618	YES	YES
+S0499	Macaca_thibetana	Frugivore	China	Asia	1	1	4.279313	4.279313	YES	YES
+S0500	Macaca_thibetana	Frugivore	China	Asia	1	1	4.709375	4.709375	YES	YES
+S0501	Macaca_thibetana	Frugivore	China	Asia	1	1	4.775118	4.775118	YES	YES
+S0502	Macaca_thibetana	Frugivore	China	Asia	1	1	4.741495	4.741495	YES	YES
+S0503	Macaca_thibetana	Frugivore	China	Asia	1	1	4.904591	4.904591	YES	YES
+S0504	Macaca_thibetana	Frugivore	China	Asia	1	1	4.790881	4.790881	YES	YES
+S0505	Macaca_thibetana	Frugivore	China	Asia	1	1	4.656906	4.656906	YES	YES
+S0506	Macaca_thibetana	Frugivore	China	Asia	1	1	5.311105	5.311105	YES	YES
+S0507	Macaca_thibetana	Frugivore	China	Asia	1	1	5.549764	5.549764	YES	YES
+S0508	Macaca_thibetana	Frugivore	China	Asia	1	1	5.034591	5.034591	YES	YES
+S0509	Macaca_thibetana	Frugivore	China	Asia	1	1	5.0654	5.0654	YES	YES
+S0510	Macaca_thibetana	Frugivore	China	Asia	1	1	5.249925	5.249925	YES	YES
+S0395	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.302381	23.302381	YES	YES
+S0396	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	25.980449	25.980449	YES	YES
+S0397	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	25.04786	25.04786	YES	YES
+S0398	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.334905	24.334905	YES	YES
+S0399	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	25.99715	25.99715	YES	YES
+S0400	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.99082	23.99082	YES	YES
+S0401	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.123165	24.123165	YES	YES
+S0402	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	25.206296	25.206296	YES	YES
+S0403	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	27.955986	27.955986	YES	YES
+S0404	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	27.960895	27.960895	YES	YES
+S0405	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	26.350899	26.350899	YES	YES
+S0406	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.122202	24.122202	YES	YES
+S0407	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	17.207303	17.207303	YES	YES
+S0408	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.260601	23.260601	YES	YES
+S0409	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	26.627139	26.627139	YES	YES
+S0410	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.746508	23.746508	YES	YES
+S0411	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.123726	22.123726	YES	YES
+S0412	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.23452	24.23452	YES	YES
+S0413	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.544399	24.544399	YES	YES
+S0414	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.527834	22.527834	YES	YES
+S0415	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	27.03153	27.03153	YES	YES
+S0416	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	21.696476	21.696476	YES	YES
+S0417	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	21.411797	21.411797	YES	YES
+S0418	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.688972	22.688972	YES	YES
+S0419	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.050703	22.050703	YES	YES
+S0420	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.340336	24.340336	YES	YES
+S0421	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.512992	23.512992	YES	YES
+S0422	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	21.712105	21.712105	YES	YES
+S0423	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.121723	22.121723	YES	YES
+S0424	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.399891	23.399891	YES	YES
+S0425	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	21.745342	21.745342	YES	YES
+S0426	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.895156	22.895156	YES	YES
+S0427	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.34542	23.34542	YES	YES
+S0428	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	27.545079	27.545079	YES	YES
+S0429	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	28.411878	28.411878	YES	YES
+S0430	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	26.380968	26.380968	YES	YES
+S0431	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.345317	24.345317	YES	YES
+S0432	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	29.092255	29.092255	YES	YES
+S0433	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	28.160885	28.160885	YES	YES
+S0434	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	29.129092	29.129092	YES	YES
+S0435	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	31.988592	31.988592	YES	YES
+S0436	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.556456	24.556456	YES	YES
+S0437	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	16.465938	16.465938	YES	YES
+S0438	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	25.502288	25.502288	YES	YES
+S0439	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	25.530583	25.530583	YES	YES
+S0440	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.771091	24.771091	YES	YES
+S0441	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.15231	24.15231	YES	YES
+S0442	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.924222	22.924222	YES	YES
+S0443	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.771214	24.771214	YES	YES
+S0444	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	29.148851	29.148851	YES	YES
+S0445	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	27.034065	27.034065	YES	YES
+S0446	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.071232	23.071232	YES	YES
+S0447	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	26.159611	26.159611	YES	YES
+S0448	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.391462	22.391462	YES	YES
+S0449	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	23.870308	23.870308	YES	YES
+S0450	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.435467	24.435467	YES	YES
+S0451	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.577388	24.577388	YES	YES
+S0452	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.623276	22.623276	YES	YES
+S0453	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	25.083287	25.083287	YES	YES
+S0454	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	24.424201	24.424201	YES	YES
+S0455	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	22.407284	22.407284	YES	YES
+S0456	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	32.68356	32.68356	YES	YES
+S0457	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	28.46946	28.46946	YES	YES
+S0458	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	31.610119	31.610119	YES	YES
+S0459	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	32.297339	32.297339	YES	YES
+S0460	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	27.469372	27.469372	YES	YES
+S0461	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	27.945064	27.945064	YES	YES
+S0462	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)	China	Asia	1	1	30.01703	30.01703	YES	YES
+S0289	Rhinopithecus_bieti	Folivore	China	Asia	1	1	16.867373	16.867373	YES	YES
+S0290	Rhinopithecus_bieti	Folivore	China	Asia	1	1	15.396128	15.396128	YES	YES
+S0291	Rhinopithecus_bieti	Folivore	China	Asia	1	1	21.35327	21.35327	YES	YES
+S0292	Rhinopithecus_bieti	Folivore	China	Asia	1	1	18.786428	18.786428	YES	YES
+S0293	Rhinopithecus_bieti	Folivore	China	Asia	1	1	17.143502	17.143502	YES	YES
+S0294	Rhinopithecus_bieti	Folivore	China	Asia	1	1	10.710545	10.710545	YES	YES
+S0295	Rhinopithecus_bieti	Folivore	China	Asia	1	1	14.59724	14.59724	YES	YES
+S0296	Rhinopithecus_bieti	Folivore	China	Asia	1	1	16.40025	16.40025	YES	YES
+S0511	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	8.935234	8.935234	YES	YES
+S0512	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	9.814041	9.814041	YES	YES
+S0513	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	9.507353	9.507353	YES	YES
+S0514	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	11.05439	11.05439	YES	YES
+S0515	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	10.106453	10.106453	YES	YES
+S0516	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	11.635374	11.635374	YES	YES
+S0517	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	9.904652	9.904652	YES	YES
+S0518	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	9.589451	9.589451	YES	YES
+S0519	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	9.279285	9.279285	YES	YES
+S0520	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	9.369879	9.369879	YES	YES
+S0521	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	12.180483	12.180483	YES	YES
+S0522	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	11.110572	11.110572	YES	YES
+S0523	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	9.725542	9.725542	YES	YES
+S0524	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	10.304516	10.304516	YES	YES
+S0345	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	6.177873	6.177873	YES	YES
+S0346	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	7.029412	7.029412	YES	YES
+S0347	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	7.527803	7.527803	YES	YES
+S0348	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	7.622809	7.622809	YES	YES
+S0349	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	6.9972	6.9972	YES	YES
+S0350	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	7.289661	7.289661	YES	YES
+S0351	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	7.728256	7.728256	YES	YES
+S0352	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	7.585165	7.585165	YES	YES
+S0353	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	7.549782	7.549782	YES	YES
+S0354	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	6.684903	6.684903	YES	YES
+S0355	Rhinopithecus_roxellanae	Folivore	China	Asia	1	1	7.616559	7.616559	YES	YES
+FBGK1J	Cephalopachus_bancanus	Insectivore	Indonesia	Asia	1	1	13.076564	13.076564	YES	YES
+FBGK2B	Cephalopachus_bancanus	Insectivore	Indonesia	Asia	1	1	9.954994	9.954994	YES	YES
+FBGK7J	Cephalopachus_bancanus	Insectivore	Indonesia	Asia	1	1	12.22528	12.22528	YES	YES
+FBGK8J	Cephalopachus_bancanus	Insectivore	Indonesia	Asia	1	1	11.52339	11.52339	YES	YES
+S0033	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	15.147441	15.147441	YES	YES
+S0034	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	3.432336	3.432336	YES	YES
+S0035	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.86429	1.86429	YES	YES
+S0036	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.529426	1.529426	YES	YES
+S0037	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	5.273811	5.273811	YES	YES
+S0038	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.274667	1.274667	YES	YES
+S0039	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	0.89088	0.89088	YES	YES
+S0040	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.841595	1.841595	YES	YES
+S0041	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	0.643878	0.643878	YES	YES
+S0042	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	2.567658	2.567658	YES	YES
+S0043	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.604812	1.604812	YES	YES
+S0044	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	4.377105	4.377105	YES	YES
+S0045	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	2.568465	2.568465	YES	YES
+S0046	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	2.177494	2.177494	YES	YES
+S0047	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.125551	1.125551	YES	YES
+S0048	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	0.565334	0.565334	YES	YES
+S0049	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	0.641026	0.641026	YES	YES
+S0050	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	0.506818	0.506818	YES	YES
+S0051	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	14.358778	14.358778	YES	YES
+S0052	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.294973	1.294973	YES	YES
+S0053	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.626019	1.626019	YES	YES
+S0054	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.252046	1.252046	YES	YES
+S0055	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	1.207611	1.207611	YES	YES
+S0056	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	0.720429	0.720429	YES	YES
+S0057	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	7.798147	7.798147	YES	YES
+S0058	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	2.570416	2.570416	YES	YES
+S0059	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)	Japan	Asia	1	1	3.747379	3.747379	YES	YES
+S0082	Nomascus_gabriellae	Other herbivores (Frug/Fol or Frug/Gum)	Vietnam	Asia	1	1	0.319526	0.319526	YES	YES
+S0077	Nomascus_siki	Frugivore	Vietnam	Asia	1	1	0.250301	0.250301	YES	YES
+S0080	Nycticebus_pygmaeus	Omnivore	Vietnam	Asia	1	1	0.274188	0.274188	YES	YES
+S0081	Nycticebus_pygmaeus	Omnivore	Vietnam	Asia	1	1	0.326747	0.326747	YES	YES
+S0087	Nycticebus_pygmaeus	Omnivore	Vietnam	Asia	1	1	0.187195	0.187195	YES	YES
+S0079	Pygathrix_nemaeus	Folivore	Vietnam	Asia	1	1	0.298754	0.298754	YES	YES
+S0078	Trachypithecus_delacouri	Folivore	Vietnam	Asia	1	1	0.217161	0.217161	YES	YES
+S0086	Trachypithecus_hatinhensis	Folivore	Vietnam	Asia	1	1	0.29168	0.29168	YES	YES

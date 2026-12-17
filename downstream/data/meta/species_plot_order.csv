@@ -1,0 +1,33 @@
+"Species","Species_tree","Species_display","Diet","Primate_group","Family","y"
+"Nycticebus_pygmaeus","Xanthonycticebus_pygmaeus","Nycticebus pygmaeus","Omnivore","Lorises","Lorisidae",1
+"Microcebus_murinus","Microcebus_murinus","Microcebus murinus","Omnivore","Lemur","Cheirogaleidae",2
+"Eulemur_rubriventer","Eulemur_rubriventer","Eulemur rubriventer","Other_herbivores","Lemur","Lemuridae",3
+"Prolemur_simus","Prolemur_simus","Prolemur simus","Folivore","Lemur","Lemuridae",4
+"Hapalemur_aureus","Hapalemur_aureus","Hapalemur aureus","Folivore","Lemur","Lemuridae",5
+"Indri_indri","Indri_indri","Indri indri","Folivore","Lemur","Indriidae",6
+"Propithecus_verreauxi","Propithecus_verreauxi","Propithecus verreauxi","Other_herbivores","Lemur","Indriidae",7
+"Propithecus_coquereli","Propithecus_coquereli","Propithecus coquereli","Other_herbivores","Lemur","Indriidae",8
+"Propithecus_edwardsi","Propithecus_edwardsi","Propithecus edwardsi","Other_herbivores","Lemur","Indriidae",9
+"Propithecus_diadema","Propithecus_diadema","Propithecus diadema","Other_herbivores","Lemur","Indriidae",10
+"Cephalopachus_bancanus","Cephalopachus_bancanus","Cephalopachus bancanus","Insectivore","Tarsier","Tarsiidae",12
+"Cebus_capucinus","Cebus_capucinus","Cebus capucinus","Omnivore","New World monkey","Cebidae",14
+"Nomascus_concolor","Nomascus_concolor","Nomascus concolor","Other_herbivores","Gibbon (lesser ape)","Hylobatidae",15
+"Nomascus_gabriellae","Nomascus_gabriellae","Nomascus gabriellae","Other_herbivores","Gibbon (lesser ape)","Hylobatidae",16
+"Nomascus_siki","Nomascus_siki","Nomascus siki","Frugivore","Gibbon (lesser ape)","Hylobatidae",17
+"Pan_troglodytes","Pan_troglodytes","Pan troglodytes","Frugivore","Great ape","Hominidae",18
+"Pan_paniscus","Pan_paniscus","Pan paniscus","Frugivore","Great ape","Hominidae",19
+"Gorilla_gorilla","Gorilla_gorilla","Gorilla gorilla","Other_herbivores","Great ape","Hominidae",20
+"Gorilla_beringei","Gorilla_beringei","Gorilla beringei","Other_herbivores","Great ape","Hominidae",21
+"Colobus_guereza","Colobus_guereza","Colobus guereza","Other_herbivores","Old World monkey","Cercopithecidae",22
+"Trachypithecus_delacouri","Trachypithecus_delacouri","Trachypithecus delacouri","Folivore","Old World monkey","Cercopithecidae",23
+"Trachypithecus_hatinhensis","Trachypithecus_hatinhensis","Trachypithecus hatinhensis","Folivore","Old World monkey","Cercopithecidae",24
+"Pygathrix_nemaeus","Pygathrix_nemaeus","Pygathrix nemaeus","Folivore","Old World monkey","Cercopithecidae",25
+"Rhinopithecus_roxellanae","Rhinopithecus_roxellana","Rhinopithecus roxellanae","Folivore","Old World monkey","Cercopithecidae",26
+"Rhinopithecus_bieti","Rhinopithecus_bieti","Rhinopithecus bieti","Folivore","Old World monkey","Cercopithecidae",27
+"Chlorocebus_pygerythrus","Chlorocebus_pygerythrus","Chlorocebus pygerythrus","Frugivore","Old World monkey","Cercopithecidae",28
+"Papio_anubis","Papio_anubis","Papio anubis","Frugivore","Old World monkey","Cercopithecidae",29
+"Papio_ursinus","Papio_ursinus","Papio ursinus","Other_herbivores","Old World monkey","Cercopithecidae",30
+"Papio_cynocephalus","Papio_cynocephalus","Papio cynocephalus","Frugivore","Old World monkey","Cercopithecidae",31
+"Macaca_thibetana","Macaca_thibetana","Macaca thibetana","Frugivore","Old World monkey","Cercopithecidae",32
+"Macaca_mulatta","Macaca_mulatta","Macaca mulatta","Other_herbivores","Old World monkey","Cercopithecidae",33
+"Macaca_fuscata","Macaca_fuscata","Macaca fuscata","Other_herbivores","Old World monkey","Cercopithecidae",34

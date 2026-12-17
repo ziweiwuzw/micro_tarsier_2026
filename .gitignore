@@ -13,6 +13,8 @@ __pycache__/
 *.fna
 *.fasta
 *.gz
+!downstream/data/**/*.tsv.gz
+!downstream/data/**/*.csv.gz
 *.dmnd
 *.h5
 results/

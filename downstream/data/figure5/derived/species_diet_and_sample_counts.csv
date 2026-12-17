@@ -1,0 +1,33 @@
+host_species,n_samples,diet_group
+Cebus_capucinus,19,Omnivores
+Cephalopachus_bancanus,4,Western tarsier
+Chlorocebus_pygerythrus,5,Frugivores
+Colobus_guereza,4,Other herbivores
+Eulemur_rubriventer,3,Other herbivores
+Gorilla_beringei,14,Other herbivores
+Gorilla_gorilla,31,Other herbivores
+Hapalemur_aureus,3,Folivores
+Indri_indri,21,Folivores
+Macaca_fuscata,27,Other herbivores
+Macaca_mulatta,20,Other herbivores
+Macaca_thibetana,48,Frugivores
+Microcebus_murinus,2,Omnivores
+Nomascus_concolor,68,Other herbivores
+Nomascus_gabriellae,1,Other herbivores
+Nomascus_siki,1,Frugivores
+Pan_paniscus,18,Frugivores
+Pan_troglodytes,144,Frugivores
+Papio_anubis,3,Frugivores
+Papio_cynocephalus,48,Frugivores
+Papio_ursinus,1,Other herbivores
+Prolemur_simus,2,Folivores
+Propithecus_coquereli,8,Other herbivores
+Propithecus_diadema,8,Other herbivores
+Propithecus_edwardsi,2,Other herbivores
+Propithecus_verreauxi,3,Other herbivores
+Pygathrix_nemaeus,1,Folivores
+Rhinopithecus_bieti,8,Folivores
+Rhinopithecus_roxellanae,25,Folivores
+Trachypithecus_delacouri,1,Folivores
+Trachypithecus_hatinhensis,1,Folivores
+Xanthonycticebus_pygmaeus,3,Omnivores

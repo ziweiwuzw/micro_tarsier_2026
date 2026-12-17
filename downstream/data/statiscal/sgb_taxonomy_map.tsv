@@ -1,0 +1,2979 @@
+sgb_id	species	genus	family
+SGB_000001	s__	g__RUG806	f__Acutalibacteraceae
+SGB_000002	s__	g__RUG806	f__Acutalibacteraceae
+SGB_000003	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000004	s__CAG-177 sp003538135	g__CAG-177	f__Acutalibacteraceae
+SGB_000005	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000006	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000007	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000008	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000009	s__CAG-177 sp002438685	g__CAG-177	f__Acutalibacteraceae
+SGB_000010	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000011	s__CAG-177 sp002451755	g__CAG-177	f__Acutalibacteraceae
+SGB_000012	s__	g__CAG-449	f__CAG-449
+SGB_000013	s__	g__	f__Erysipelotrichaceae
+SGB_000014	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_000015	s__	g__Fimenecus	f__Acutalibacteraceae
+SGB_000016	s__Cryptobacteroides sp002438905	g__Cryptobacteroides	f__UBA932
+SGB_000017	s__Cryptobacteroides sp002440085	g__Cryptobacteroides	f__UBA932
+SGB_000018	s__CAG-964 sp902789345	g__CAG-964	f__Acutalibacteraceae
+SGB_000019	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_000020	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_000021	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_000022	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_000023	s__UBA6857 sp002438505	g__UBA6857	f__Acutalibacteraceae
+SGB_000024	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_000025	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_000026	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_000027	s__UBA6857 sp002451715	g__UBA6857	f__Acutalibacteraceae
+SGB_000028	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_000029	s__	g__Cryptobacteroides	f__UBA932
+SGB_000030	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000031	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000032	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000033	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000034	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000035	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000036	s__CAG-488 sp002449395	g__CAG-488	f__Acutalibacteraceae
+SGB_000037	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000038	s__CAG-488 sp003486665	g__CAG-488	f__Acutalibacteraceae
+SGB_000039	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000040	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000041	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000042	s__	g__Cryptobacteroides	f__UBA932
+SGB_000043	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_000044	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_000045	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_000046	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_000047	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000048	s__CAG-177 sp000431775	g__CAG-177	f__Acutalibacteraceae
+SGB_000049	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000050	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000051	s__	g__DTU089	f__Acutalibacteraceae
+SGB_000052	s__RGIG4076 sp934667575	g__RGIG4076	f__Acutalibacteraceae
+SGB_000053	s__	g__Cryptobacteroides	f__UBA932
+SGB_000054	s__	g__RGIG4076	f__Acutalibacteraceae
+SGB_000055	s__UBA5905 sp002437905	g__UBA5905	f__Acutalibacteraceae
+SGB_000056	s__	g__UBA5905	f__Acutalibacteraceae
+SGB_000057	s__UBA5905 sp002431285	g__UBA5905	f__Acutalibacteraceae
+SGB_000058	s__	g__UBA5905	f__Acutalibacteraceae
+SGB_000059	s__	g__SIG588	f__Acutalibacteraceae
+SGB_000060	s__	g__UMGS172	f__Acutalibacteraceae
+SGB_000061	s__UMGS172 sp900539855	g__UMGS172	f__Acutalibacteraceae
+SGB_000062	s__	g__CAMFTQ01	f__Acutalibacteraceae
+SGB_000063	s__SIG607 sp934476025	g__SIG607	f__Acutalibacteraceae
+SGB_000064	s__	g__Cryptobacteroides	f__UBA932
+SGB_000065	s__	g__UMGS1976	f__Acutalibacteraceae
+SGB_000066	s__UMGS1976 sp900556765	g__UMGS1976	f__Acutalibacteraceae
+SGB_000067	s__	g__	f__Acutalibacteraceae
+SGB_000068	s__CAKSHC01 sp934456365	g__CAKSHC01	f__UMGS1783
+SGB_000069	s__	g__UBA737	f__Acutalibacteraceae
+SGB_000070	s__	g__UBA737	f__Acutalibacteraceae
+SGB_000071	s__	g__UBA737	f__Acutalibacteraceae
+SGB_000072	s__UBA737 sp002451855	g__UBA737	f__Acutalibacteraceae
+SGB_000073	s__UBA737 sp002431945	g__UBA737	f__Acutalibacteraceae
+SGB_000074	s__	g__UBA737	f__Acutalibacteraceae
+SGB_000075	s__	g__UBA737	f__Acutalibacteraceae
+SGB_000076	s__	g__Cryptobacteroides	f__UBA932
+SGB_000077	s__	g__UBA737	f__Acutalibacteraceae
+SGB_000078	s__	g__Fimenecus	f__Acutalibacteraceae
+SGB_000079	s__	g__CAMMKL01	f__Acutalibacteraceae
+SGB_000080	s__Ruminiclostridium_E sp002437415	g__Ruminiclostridium_E	f__Ruminococcaceae
+SGB_000081	s__Ruminiclostridium_E sp934490165	g__Ruminiclostridium_E	f__Ruminococcaceae
+SGB_000082	s__	g__Ruminiclostridium_E	f__Ruminococcaceae
+SGB_000083	s__	g__Ruminiclostridium_E	f__Ruminococcaceae
+SGB_000084	s__	g__UMGS363	f__Ruminococcaceae
+SGB_000085	s__	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000086	s__	g__UMGS1976	f__Acutalibacteraceae
+SGB_000087	s__	g__RUG14109	f__Acutalibacteraceae
+SGB_000088	s__	g__Cryptobacteroides	f__UBA932
+SGB_000089	s__UBA737 sp002297415	g__UBA737	f__Acutalibacteraceae
+SGB_000090	s__	g__UBA737	f__Acutalibacteraceae
+SGB_000091	s__UMGS1484 sp900552285	g__UMGS1484	f__Acutalibacteraceae
+SGB_000092	s__	g__Howiella	f__Acutalibacteraceae
+SGB_000093	s__	g__UBA737	f__Acutalibacteraceae
+SGB_000094	s__	g__Novosphingobium	f__Sphingomonadaceae
+SGB_000095	s__	g__UBA1213	f__Acutalibacteraceae
+SGB_000096	s__	g__Pseudoruminococcus	f__Acutalibacteraceae
+SGB_000097	s__	g__Pseudoruminococcus	f__Acutalibacteraceae
+SGB_000098	s__Pseudoruminococcus sp902765855	g__Pseudoruminococcus	f__Acutalibacteraceae
+SGB_000099	s__Fimenecus sp022768065	g__Fimenecus	f__Acutalibacteraceae
+SGB_000100	s__	g__Cryptobacteroides	f__UBA932
+SGB_000101	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000102	s__	g__CAG-177	f__Acutalibacteraceae
+SGB_000103	s__	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000104	s__Ruminococcus_E bromii_A	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000105	s__	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000106	s__Ruminococcus_E sp900543095	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000107	s__Ruminococcus_E sp905215855	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000108	s__	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000109	s__	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000110	s__	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000111	s__Ruminococcus_E sp902766885	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_000112	s__	g__Cryptobacteroides	f__UBA932
+SGB_000113	s__	g__UBA1081	f__Acutalibacteraceae
+SGB_000114	s__UBA1081 sp002431305	g__UBA1081	f__Acutalibacteraceae
+SGB_000115	s__	g__UBA1081	f__Acutalibacteraceae
+SGB_000116	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000117	s__	g__HGM11525	f__UBA1381
+SGB_000118	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000119	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000120	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000121	s__Eubacterium_R sp900764665	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000122	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000123	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000124	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000125	s__Cryptobacteroides sp002438805	g__Cryptobacteroides	f__UBA932
+SGB_000126	s__Cryptobacteroides sp002439095	g__Cryptobacteroides	f__UBA932
+SGB_000127	s__Vitreoscilla stercoraria	g__Vitreoscilla	f__Neisseriaceae
+SGB_000128	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000129	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000130	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000131	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000132	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000133	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000134	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000135	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000136	s__	g__Huintestinicola	f__Ruminococcaceae
+SGB_000137	s__Huintestinicola butyrica	g__Huintestinicola	f__Ruminococcaceae
+SGB_000138	s__Cryptobacteroides sp900541925	g__Cryptobacteroides	f__UBA932
+SGB_000139	s__	g__Huintestinicola	f__Ruminococcaceae
+SGB_000140	s__	g__Fimenecus	f__Acutalibacteraceae
+SGB_000141	s__	g__Fimenecus	f__Acutalibacteraceae
+SGB_000142	s__	g__Fimenecus	f__Acutalibacteraceae
+SGB_000143	s__	g__Fimenecus	f__Acutalibacteraceae
+SGB_000144	s__	g__UBA1081	f__Acutalibacteraceae
+SGB_000145	s__	g__Ruminiclostridium_E	f__Ruminococcaceae
+SGB_000146	s__	g__Ruminococcus_C	f__Ruminococcaceae
+SGB_000147	s__Ruminococcus_C sp022769365	g__Ruminococcus_C	f__Ruminococcaceae
+SGB_000148	s__	g__RUG806	f__Acutalibacteraceae
+SGB_000149	s__	g__RUG806	f__Acutalibacteraceae
+SGB_000150	s__	g__FB2012	f__Ruminococcaceae
+SGB_000151	s__	g__UMGS1601	f__Ruminococcaceae
+SGB_000152	s__	g__Cryptobacteroides	f__UBA932
+SGB_000153	s__	g__Eubacterium_R	f__Acutalibacteraceae
+SGB_000154	s__	g__HUN007	f__Ruminococcaceae
+SGB_000155	s__UBA5884 sp002431975	g__UBA5884	f__Ruminococcaceae
+SGB_000156	s__Ruminococcus sp900540005	g__Ruminococcus	f__Ruminococcaceae
+SGB_000157	s__	g__RUG592	f__Acutalibacteraceae
+SGB_000158	s__	g__UBA5884	f__Ruminococcaceae
+SGB_000159	s__Ruminococcus sp002438605	g__Ruminococcus	f__Ruminococcaceae
+SGB_000160	s__Ruminococcus sp029007035	g__Ruminococcus	f__Ruminococcaceae
+SGB_000161	s__SFDB01 sp004558825	g__SFDB01	f__CAG-138
+SGB_000162	s__	g__SFEL01	f__CAG-138
+SGB_000163	s__	g__Cryptobacteroides	f__UBA932
+SGB_000164	s__	g__Cryptobacteroides	f__UBA932
+SGB_000165	s__SFEL01 sp004557245	g__SFEL01	f__CAG-138
+SGB_000166	s__	g__Avidehalobacter	f__UBA4997
+SGB_000167	s__RGIG1828 sp934463165	g__RGIG1828	f__UMGS1810
+SGB_000168	s__UMGS882 sp934444645	g__UMGS882	f__CAG-382
+SGB_000169	s__	g__Kurthia	f__Planococcaceae
+SGB_000170	s__	g__Kurthia	f__Planococcaceae
+SGB_000171	s__	g__Kurthia	f__Planococcaceae
+SGB_000172	s__	g__SFTH01	f__Aristaeellaceae
+SGB_000173	s__	g__SFTH01	f__Aristaeellaceae
+SGB_000174	s__	g__SFTH01	f__Aristaeellaceae
+SGB_000175	s__	g__Cryptobacteroides	f__UBA932
+SGB_000176	s__	g__RUG11247	f__Aristaeellaceae
+SGB_000177	s__UBA10677 sp003533505	g__UBA10677	f__Pumilibacteraceae
+SGB_000178	s__	g__SFHK01	f__Aristaeellaceae
+SGB_000179	s__	g__SFHK01	f__Aristaeellaceae
+SGB_000180	s__Limiplasma sp004556545	g__Limiplasma	f__Aristaeellaceae
+SGB_000181	s__Limiplasma sp934643535	g__Limiplasma	f__Aristaeellaceae
+SGB_000182	s__	g__Limiplasma	f__Aristaeellaceae
+SGB_000183	s__	g__Limiplasma	f__Aristaeellaceae
+SGB_000184	s__UBA11540 sp003445125	g__UBA11540	f__Ruminococcaceae
+SGB_000185	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000186	s__Faecousia sp016296045	g__Faecousia	f__Oscillospiraceae
+SGB_000187	s__	g__Cryptobacteroides	f__UBA932
+SGB_000188	s__	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000189	s__	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000190	s__Desulfovibrio sp900556755	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000191	s__	g__Butyricicoccus_A	f__Butyricicoccaceae
+SGB_000192	s__	g__Butyricicoccus_A	f__Butyricicoccaceae
+SGB_000193	s__	g__Butyricicoccus_A	f__Butyricicoccaceae
+SGB_000194	s__	g__Butyricicoccus_A	f__Butyricicoccaceae
+SGB_000195	s__	g__Butyricicoccus_A	f__Butyricicoccaceae
+SGB_000196	s__	g__Butyricicoccus_A	f__Butyricicoccaceae
+SGB_000197	s__	g__Butyricicoccus_A	f__Butyricicoccaceae
+SGB_000198	s__	g__Butyricicoccus_A	f__Butyricicoccaceae
+SGB_000199	s__	g__Butyricicoccus_A	f__Butyricicoccaceae
+SGB_000200	s__	g__	f__Oscillospiraceae
+SGB_000201	s__	g__Cryptobacteroides	f__UBA932
+SGB_000202	s__	g__Cryptobacteroides	f__UBA932
+SGB_000203	s__CAKQSC01 sp934271725	g__CAKQSC01	f__Borkfalkiaceae
+SGB_000204	s__	g__Agathobaculum	f__Butyricicoccaceae
+SGB_000205	s__	g__Agathobaculum	f__Butyricicoccaceae
+SGB_000206	s__	g__Agathobaculum	f__Butyricicoccaceae
+SGB_000207	s__	g__Agathobaculum	f__Butyricicoccaceae
+SGB_000208	s__	g__Agathobaculum	f__Butyricicoccaceae
+SGB_000209	s__	g__Faecivivens	f__Ruminococcaceae
+SGB_000210	s__	g__Avilachnospira	f__Lachnospiraceae
+SGB_000211	s__	g__UMGS1279	f__Acutalibacteraceae
+SGB_000212	s__	g__	f__CAG-272
+SGB_000213	s__RGIG8002 sp017438525	g__RGIG8002	f__RGIG8002
+SGB_000214	s__	g__Ruminococcus_C	f__Ruminococcaceae
+SGB_000215	s__	g__Cryptobacteroides	f__UBA932
+SGB_000216	s__	g__Cryptobacteroides	f__UBA932
+SGB_000217	s__Ruminococcus_C sp902464115	g__Ruminococcus_C	f__Ruminococcaceae
+SGB_000218	s__	g__Ruminococcus_C	f__Ruminococcaceae
+SGB_000219	s__	g__Ruminococcus_C	f__Ruminococcaceae
+SGB_000220	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000221	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000222	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000223	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000224	s__Faecalibacterium sp934548045	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000225	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000226	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000227	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000228	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000229	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000230	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000231	s__	g__Cryptobacteroides	f__UBA932
+SGB_000232	s__Faecalibacterium prausnitzii_F	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000233	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000234	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000235	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000236	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000237	s__Faecalibacterium prausnitzii_L	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000238	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000239	s__	g__Faecalibacterium	f__Ruminococcaceae
+SGB_000240	s__	g__Gemmiger	f__Ruminococcaceae
+SGB_000241	s__	g__Gemmiger	f__Ruminococcaceae
+SGB_000242	s__	g__Cryptobacteroides	f__UBA932
+SGB_000243	s__	g__Gemmiger	f__Ruminococcaceae
+SGB_000244	s__	g__Gemmiger	f__Ruminococcaceae
+SGB_000245	s__	g__Gemmiger	f__Ruminococcaceae
+SGB_000246	s__	g__Gemmiger	f__Ruminococcaceae
+SGB_000247	s__	g__Gemmiger	f__Ruminococcaceae
+SGB_000248	s__	g__Gemmiger	f__Ruminococcaceae
+SGB_000249	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000250	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000251	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000252	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000253	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000254	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000255	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000256	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000257	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000258	s__	g__Cryptobacteroides	f__UBA932
+SGB_000259	s__	g__Acinetobacter	f__Moraxellaceae
+SGB_000260	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000261	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000262	s__	g__HGM13006	f__Oscillospiraceae
+SGB_000263	s__	g__SFIE01	f__Ruminococcaceae
+SGB_000264	s__	g__SFIE01	f__Ruminococcaceae
+SGB_000265	s__	g__SFIE01	f__Ruminococcaceae
+SGB_000266	s__SFJ001 sp934513685	g__SFJ001	f__Ruminococcaceae
+SGB_000267	s__	g__	f__Oscillospiraceae
+SGB_000268	s__	g__JAJQBJ01	f__Oscillospiraceae
+SGB_000269	s__	g__JAJQBJ01	f__Oscillospiraceae
+SGB_000270	s__	g__Cryptobacteroides	f__UBA932
+SGB_000271	s__	g__CAKTEQ01	f__Oscillospiraceae
+SGB_000272	s__	g__CAKSQF01	f__CAG-272
+SGB_000273	s__	g__RGIG2206	f__Acutalibacteraceae
+SGB_000274	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000275	s__F23-B02 sp004556755	g__F23-B02	f__Oscillospiraceae
+SGB_000276	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000277	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000278	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000279	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000280	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000281	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000282	s__	g__Cryptobacteroides	f__UBA932
+SGB_000283	s__Cryptobacteroides sp030529945	g__Cryptobacteroides	f__UBA932
+SGB_000284	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000285	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000286	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000287	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000288	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000289	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000290	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000291	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000292	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000293	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000294	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000295	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000296	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000297	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000298	s__Cryptobacteroides sp000432515	g__Cryptobacteroides	f__UBA932
+SGB_000299	s__	g__F23-B02	f__Oscillospiraceae
+SGB_000300	s__Limivicinus sp900546515	g__Limivicinus	f__Oscillospiraceae
+SGB_000301	s__Limivicinus sp002431965	g__Limivicinus	f__Oscillospiraceae
+SGB_000302	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000303	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000304	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000305	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000306	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000307	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000308	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000309	s__	g__Cryptobacteroides	f__UBA932
+SGB_000310	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000311	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000312	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000313	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000314	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000315	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000316	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000317	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000318	s__	g__Harryflintia	f__Ruminococcaceae
+SGB_000319	s__	g__Limiplasma	f__Aristaeellaceae
+SGB_000320	s__	g__Limiplasma	f__Aristaeellaceae
+SGB_000321	s__	g__Aphodomonas	f__Aristaeellaceae
+SGB_000322	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000323	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000324	s__	g__Cryptobacteroides	f__UBA932
+SGB_000325	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000326	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000327	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000328	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000329	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000330	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000331	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000332	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000333	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000334	s__	g__UBA11524	f__Aristaeellaceae
+SGB_000335	s__	g__CAKUFA01	f__Aristaeellaceae
+SGB_000336	s__	g__CAKUFA01	f__Aristaeellaceae
+SGB_000337	s__	g__CAKUFA01	f__Aristaeellaceae
+SGB_000338	s__	g__CAKUFA01	f__Aristaeellaceae
+SGB_000339	s__	g__CAKUFA01	f__Aristaeellaceae
+SGB_000340	s__	g__Cryptobacteroides	f__UBA932
+SGB_000341	s__	g__CAKUFA01	f__Aristaeellaceae
+SGB_000342	s__CAG-1024 sp000432015	g__CAG-1024	f__CAG-138
+SGB_000343	s__	g__RUG472	f__CAG-138
+SGB_000344	s__RUG472 sp900545265	g__RUG472	f__CAG-138
+SGB_000345	s__	g__Borkfalkia	f__Borkfalkiaceae
+SGB_000346	s__	g__Borkfalkia	f__Borkfalkiaceae
+SGB_000347	s__	g__Borkfalkia	f__Borkfalkiaceae
+SGB_000348	s__UBA3792 sp030530185	g__UBA3792	f__CAG-138
+SGB_000349	s__	g__Butyricicoccus	f__Butyricicoccaceae
+SGB_000350	s__	g__UMGS1766	f__Oscillospiraceae
+SGB_000351	s__	g__UMGS1766	f__Oscillospiraceae
+SGB_000352	s__	g__Cryptobacteroides	f__UBA932
+SGB_000353	s__	g__Cryptobacteroides	f__UBA932
+SGB_000354	s__	g__UMGS1766	f__Oscillospiraceae
+SGB_000355	s__	g__UMGS1766	f__Oscillospiraceae
+SGB_000356	s__	g__UMGS1766	f__Oscillospiraceae
+SGB_000357	s__UMGS1766 sp937907975	g__UMGS1766	f__Oscillospiraceae
+SGB_000358	s__	g__UMGS1766	f__Oscillospiraceae
+SGB_000359	s__	g__Evtepia	f__Oscillospiraceae
+SGB_000360	s__	g__Evtepia	f__Oscillospiraceae
+SGB_000361	s__	g__Evtepia	f__Oscillospiraceae
+SGB_000362	s__	g__Evtepia	f__Oscillospiraceae
+SGB_000363	s__	g__Onthomonas	f__Oscillospiraceae
+SGB_000364	s__	g__RGIG5472	f__Oscillospiraceae
+SGB_000365	s__Cryptobacteroides sp902801885	g__Cryptobacteroides	f__UBA932
+SGB_000366	s__	g__RGIG5472	f__Oscillospiraceae
+SGB_000367	s__	g__RUG11142	f__Oscillospiraceae
+SGB_000368	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000369	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000370	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000371	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000372	s__Vescimonas sp945868085	g__Vescimonas	f__Oscillospiraceae
+SGB_000373	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000374	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000375	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000376	s__Vescimonas cirricatena	g__Vescimonas	f__Oscillospiraceae
+SGB_000377	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000378	s__	g__Cryptobacteroides	f__UBA932
+SGB_000379	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000380	s__Vescimonas sp934565655	g__Vescimonas	f__Oscillospiraceae
+SGB_000381	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000382	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000383	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000384	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000385	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000386	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000387	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000388	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000389	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000390	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000391	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000392	s__	g__Cryptobacteroides	f__UBA932
+SGB_000393	s__	g__Cryptobacteroides	f__UBA932
+SGB_000394	s__	g__Acinetobacter	f__Moraxellaceae
+SGB_000395	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000396	s__Vescimonas sp002438575	g__Vescimonas	f__Oscillospiraceae
+SGB_000397	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000398	s__	g__Vescimonas	f__Oscillospiraceae
+SGB_000399	s__Vescimonas sp900756715	g__Vescimonas	f__Oscillospiraceae
+SGB_000400	s__Limivicinus sp934573855	g__Limivicinus	f__Oscillospiraceae
+SGB_000401	s__	g__Limivicinus	f__Oscillospiraceae
+SGB_000402	s__Evtepia sp934567745	g__Evtepia	f__Oscillospiraceae
+SGB_000403	s__Evtepia sp934567745	g__Evtepia	f__Oscillospiraceae
+SGB_000404	s__Vescimonas sp900552475	g__Vescimonas	f__Oscillospiraceae
+SGB_000405	s__Dysosmobacter sp004553545	g__Dysosmobacter	f__Oscillospiraceae
+SGB_000406	s__	g__Dysosmobacter	f__Oscillospiraceae
+SGB_000407	s__	g__Dysosmobacter	f__Oscillospiraceae
+SGB_000408	s__	g__Cryptobacteroides	f__UBA932
+SGB_000409	s__	g__Cryptobacteroides	f__UBA932
+SGB_000410	s__Dysosmobacter sp900770295	g__Dysosmobacter	f__Oscillospiraceae
+SGB_000411	s__	g__Dysosmobacter	f__Oscillospiraceae
+SGB_000412	s__	g__Dysosmobacter	f__Oscillospiraceae
+SGB_000413	s__	g__Enterenecus	f__Oscillospiraceae
+SGB_000414	s__	g__JAJPXI01	f__Oscillospiraceae
+SGB_000415	s__	g__Pseudoflavonifractor_A	f__Oscillospiraceae
+SGB_000416	s__Flavonifractor plautii	g__Flavonifractor	f__Oscillospiraceae
+SGB_000417	s__	g__UBA738	f__Oscillospiraceae
+SGB_000418	s__	g__UBA738	f__Oscillospiraceae
+SGB_000419	s__UBA738 sp002404605	g__UBA738	f__Oscillospiraceae
+SGB_000420	s__	g__UBA738	f__Oscillospiraceae
+SGB_000421	s__	g__UBA738	f__Oscillospiraceae
+SGB_000422	s__	g__UBA738	f__Oscillospiraceae
+SGB_000423	s__	g__Cryptobacteroides	f__UBA932
+SGB_000424	s__	g__UBA738	f__Oscillospiraceae
+SGB_000425	s__	g__CAG-103	f__Oscillospiraceae
+SGB_000426	s__	g__CAG-103	f__Oscillospiraceae
+SGB_000427	s__	g__CAG-103	f__Oscillospiraceae
+SGB_000428	s__	g__RGIG7114	f__Oscillospiraceae
+SGB_000429	s__	g__RGIG7114	f__Oscillospiraceae
+SGB_000430	s__	g__RGIG7114	f__Oscillospiraceae
+SGB_000431	s__	g__Hominicoprocola	f__Oscillospiraceae
+SGB_000432	s__Hominicoprocola sp002437735	g__Hominicoprocola	f__Oscillospiraceae
+SGB_000433	s__Hominicoprocola sp900317525	g__Hominicoprocola	f__Oscillospiraceae
+SGB_000434	s__	g__Hominicoprocola	f__Oscillospiraceae
+SGB_000435	s__	g__Hominicoprocola	f__Oscillospiraceae
+SGB_000436	s__	g__Hominicoprocola	f__Oscillospiraceae
+SGB_000437	s__	g__Hominicoprocola	f__Oscillospiraceae
+SGB_000438	s__	g__Hominicoprocola	f__Oscillospiraceae
+SGB_000439	s__	g__Cryptobacteroides	f__UBA932
+SGB_000440	s__	g__Cryptobacteroides	f__UBA932
+SGB_000441	s__	g__Cryptobacteroides	f__UBA932
+SGB_000442	s__	g__Cryptobacteroides	f__UBA932
+SGB_000443	s__Hominicoprocola sp002405995	g__Hominicoprocola	f__Oscillospiraceae
+SGB_000444	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000445	s__Faecousia sp934567355	g__Faecousia	f__Oscillospiraceae
+SGB_000446	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000447	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000448	s__Faecousia sp900553805	g__Faecousia	f__Oscillospiraceae
+SGB_000449	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000450	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000451	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000452	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000453	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000454	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000455	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000456	s__Cryptobacteroides sp002437305	g__Cryptobacteroides	f__UBA932
+SGB_000457	s__Faecousia sp900547405	g__Faecousia	f__Oscillospiraceae
+SGB_000458	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000459	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000460	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000461	s__Faecousia sp002436765	g__Faecousia	f__Oscillospiraceae
+SGB_000462	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000463	s__Faecousia sp934589705	g__Faecousia	f__Oscillospiraceae
+SGB_000464	s__Faecousia sp002437585	g__Faecousia	f__Oscillospiraceae
+SGB_000465	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000466	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000467	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000468	s__Cryptobacteroides sp002297815	g__Cryptobacteroides	f__UBA932
+SGB_000469	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000470	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000471	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000472	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000473	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000474	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000475	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000476	s__	g__CAJOIG01	f__Oscillospiraceae
+SGB_000477	s__	g__CAJOIG01	f__Oscillospiraceae
+SGB_000478	s__	g__CAJOIG01	f__Oscillospiraceae
+SGB_000479	s__CAJOIG01 sp934597255	g__CAJOIG01	f__Oscillospiraceae
+SGB_000480	s__Cryptobacteroides sp002438845	g__Cryptobacteroides	f__UBA932
+SGB_000481	s__Cryptobacteroides sp002321335	g__Cryptobacteroides	f__UBA932
+SGB_000482	s__Cryptobacteroides sp002314195	g__Cryptobacteroides	f__UBA932
+SGB_000483	s__	g__CAKTOF01	f__Oscillospiraceae
+SGB_000484	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000485	s__Faecousia sp934667815	g__Faecousia	f__Oscillospiraceae
+SGB_000486	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000487	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000488	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000489	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000490	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000491	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000492	s__	g__Faecousia	f__Oscillospiraceae
+SGB_000493	s__Cryptobacteroides sp934725575	g__Cryptobacteroides	f__UBA932
+SGB_000494	s__Cryptobacteroides sp000433355	g__Cryptobacteroides	f__UBA932
+SGB_000495	s__	g__CAG-170	f__Oscillospiraceae
+SGB_000496	s__	g__CAG-170	f__Oscillospiraceae
+SGB_000497	s__	g__CAG-170	f__Oscillospiraceae
+SGB_000498	s__	g__CAG-170	f__Oscillospiraceae
+SGB_000499	s__	g__CAG-170	f__Oscillospiraceae
+SGB_000500	s__	g__CAG-170	f__Oscillospiraceae
+SGB_000501	s__CAG-170 sp002404795	g__CAG-170	f__Oscillospiraceae
+SGB_000502	s__	g__CAG-170	f__Oscillospiraceae
+SGB_000503	s__	g__CAG-170	f__Oscillospiraceae
+SGB_000504	s__CAG-170 sp934668295	g__CAG-170	f__Oscillospiraceae
+SGB_000505	s__	g__CAG-170	f__Oscillospiraceae
+SGB_000506	s__CAG-170 sp002437575	g__CAG-170	f__Oscillospiraceae
+SGB_000507	s__CAG-170 sp002298695	g__CAG-170	f__Oscillospiraceae
+SGB_000508	s__	g__CAG-448	f__CAG-272
+SGB_000509	s__	g__Cryptobacteroides	f__UBA932
+SGB_000510	s__	g__Cryptobacteroides	f__UBA932
+SGB_000511	s__	g__Cryptobacteroides	f__UBA932
+SGB_000512	s__	g__CAG-448	f__CAG-272
+SGB_000513	s__	g__CAG-448	f__CAG-272
+SGB_000514	s__CAG-448 sp003150135	g__CAG-448	f__CAG-272
+SGB_000515	s__	g__Enterenecus	f__Oscillospiraceae
+SGB_000516	s__	g__UBA1740	f__CAG-272
+SGB_000517	s__	g__	f__Oscillospiraceae
+SGB_000518	s__UBA11512 sp003522145	g__UBA11512	f__CAG-272
+SGB_000519	s__	g__UBA4644	f__Butyricicoccaceae
+SGB_000520	s__UBA4644 sp002405755	g__UBA4644	f__Butyricicoccaceae
+SGB_000521	s__	g__UBA4644	f__Butyricicoccaceae
+SGB_000522	s__	g__Cryptobacteroides	f__UBA932
+SGB_000523	s__	g__Cryptobacteroides	f__UBA932
+SGB_000524	s__	g__Cryptobacteroides	f__UBA932
+SGB_000525	s__	g__UBA1752	f__CAG-382
+SGB_000526	s__	g__QAMX01	f__QAMX01
+SGB_000527	s__	g__UBA9848	f__Sphaerochaetaceae
+SGB_000528	s__UBA9848 sp028719825	g__UBA9848	f__Sphaerochaetaceae
+SGB_000529	s__	g__CAG-390	f__CAG-272
+SGB_000530	s__	g__CAG-390	f__CAG-272
+SGB_000531	s__CAG-390 sp900753295	g__CAG-390	f__CAG-272
+SGB_000532	s__CAG-390 sp934402395	g__CAG-390	f__CAG-272
+SGB_000533	s__	g__CAKSQF01	f__CAG-272
+SGB_000534	s__	g__CAKSQF01	f__CAG-272
+SGB_000535	s__	g__Cryptobacteroides	f__UBA932
+SGB_000536	s__	g__Acinetobacter	f__Moraxellaceae
+SGB_000537	s__	g__UMGS1312	f__CAG-272
+SGB_000538	s__	g__	f__CAG-272
+SGB_000539	s__	g__Selenomonas_A	f__Selenomonadaceae
+SGB_000540	s__	g__Selenomonas_A	f__Selenomonadaceae
+SGB_000541	s__	g__Selenomonas_A	f__Selenomonadaceae
+SGB_000542	s__	g__Selenomonas_A	f__Selenomonadaceae
+SGB_000543	s__	g__UBA1405	f__Ruminococcaceae
+SGB_000544	s__	g__RGIG426	f__Acutalibacteraceae
+SGB_000545	s__	g__CAKSQF01	f__CAG-272
+SGB_000546	s__	g__UMGS1865	f__CAG-272
+SGB_000547	s__	g__SIG644	f__CAG-272
+SGB_000548	s__UMGS2055 sp900557635	g__UMGS2055	f__CAG-272
+SGB_000549	s__	g__UMGS1865	f__CAG-272
+SGB_000550	s__	g__Cryptobacteroides	f__UBA932
+SGB_000551	s__UMGS1865 sp002438075	g__UMGS1865	f__CAG-272
+SGB_000552	s__	g__UMGS1865	f__CAG-272
+SGB_000553	s__	g__UMGS1865	f__CAG-272
+SGB_000554	s__	g__HGM12650	f__CAG-272
+SGB_000555	s__	g__CAG-272	f__CAG-272
+SGB_000556	s__	g__UMGS1865	f__CAG-272
+SGB_000557	s__	g__RGIG3994	f__CAG-272
+SGB_000558	s__UMGS1002 sp934401725	g__UMGS1002	f__CAG-272
+SGB_000559	s__UMGS1002 sp900547565	g__UMGS1002	f__CAG-272
+SGB_000560	s__	g__CAKSXP01	f__Oscillospiraceae
+SGB_000561	s__	g__SIG299	f__Lachnospiraceae
+SGB_000562	s__	g__SIG299	f__Lachnospiraceae
+SGB_000563	s__	g__Alistipes	f__Rikenellaceae
+SGB_000564	s__UBA4717 sp002404395	g__UBA4717	f__CAG-272
+SGB_000565	s__	g__CAG-448	f__CAG-272
+SGB_000566	s__	g__CAG-217	f__Acutalibacteraceae
+SGB_000567	s__	g__CAG-217	f__Acutalibacteraceae
+SGB_000568	s__	g__UMGS902	f__CAG-272
+SGB_000569	s__	g__Massiliimalia	f__Ruminococcaceae
+SGB_000570	s__Massiliimalia sp900752435	g__Massiliimalia	f__Ruminococcaceae
+SGB_000571	s__Merdousia sp002437405	g__Merdousia	f__CAG-312
+SGB_000572	s__Merdousia sp900548275	g__Merdousia	f__CAG-312
+SGB_000573	s__	g__Merdousia	f__CAG-312
+SGB_000574	s__Merdousia sp002405555	g__Merdousia	f__CAG-312
+SGB_000575	s__UBA1829 sp900549415	g__UBA1829	f__UBA1829
+SGB_000576	s__UBA1829 sp002405835	g__UBA1829	f__UBA1829
+SGB_000577	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_000578	s__UBA11452 sp934661375	g__UBA11452	f__UBA1829
+SGB_000579	s__	g__	f__Acutalibacteraceae
+SGB_000580	s__	g__UMGS1532	f__Acutalibacteraceae
+SGB_000581	s__	g__	f__Acutalibacteraceae
+SGB_000582	s__	g__MGBC100798	f__UBA3700
+SGB_000583	s__	g__MGBC120929	f__UBA3700
+SGB_000584	s__	g__Limadaptatus	f__CAG-917
+SGB_000585	s__	g__Protoclostridium	f__Pumilibacteraceae
+SGB_000586	s__	g__Hominenteromicrobium	f__Acutalibacteraceae
+SGB_000587	s__Hominenteromicrobium sp900549945	g__Hominenteromicrobium	f__Acutalibacteraceae
+SGB_000588	s__	g__Cryptobacteroides	f__UBA932
+SGB_000589	s__	g__Cryptobacteroides	f__UBA932
+SGB_000590	s__	g__Butyricicoccus	f__Butyricicoccaceae
+SGB_000591	s__	g__CAKQKQ01	f__Borkfalkiaceae
+SGB_000592	s__	g__SIG603	f__Acutalibacteraceae
+SGB_000593	s__	g__SIG603	f__Acutalibacteraceae
+SGB_000594	s__	g__SIG603	f__Acutalibacteraceae
+SGB_000595	s__	g__SIG603	f__Acutalibacteraceae
+SGB_000596	s__	g__SIG603	f__Acutalibacteraceae
+SGB_000597	s__	g__SIG603	f__Acutalibacteraceae
+SGB_000598	s__	g__RGIG4074	f__Borkfalkiaceae
+SGB_000599	s__	g__RGIG4074	f__Borkfalkiaceae
+SGB_000600	s__	g__RGIG4074	f__Borkfalkiaceae
+SGB_000601	s__	g__RGIG4074	f__Borkfalkiaceae
+SGB_000602	s__	g__RUG14300	f__CAG-1252
+SGB_000603	s__	g__Cryptobacteroides	f__UBA932
+SGB_000604	s__	g__RUG14300	f__CAG-1252
+SGB_000605	s__	g__CABQAC01	f__Acutalibacteraceae
+SGB_000606	s__UBA10677 sp934270565	g__UBA10677	f__Pumilibacteraceae
+SGB_000607	s__	g__UBA1259	f__Borkfalkiaceae
+SGB_000608	s__	g__HGM11416	f__Borkfalkiaceae
+SGB_000609	s__	g__UBA10281	f__Borkfalkiaceae
+SGB_000610	s__	g__UBA10281	f__Borkfalkiaceae
+SGB_000611	s__	g__UBA10281	f__Borkfalkiaceae
+SGB_000612	s__	g__UBA10281	f__Borkfalkiaceae
+SGB_000613	s__	g__UBA4636	f__Borkfalkiaceae
+SGB_000614	s__	g__Cryptobacteroides	f__UBA932
+SGB_000615	s__	g__Cryptobacteroides	f__UBA932
+SGB_000616	s__	g__Cryptobacteroides	f__UBA932
+SGB_000617	s__	g__UBA4636	f__Borkfalkiaceae
+SGB_000618	s__	g__UBA4636	f__Borkfalkiaceae
+SGB_000619	s__	g__UBA4636	f__Borkfalkiaceae
+SGB_000620	s__CAG-475 sp002478945	g__CAG-475	f__CAG-917
+SGB_000621	s__	g__CAG-475	f__CAG-917
+SGB_000622	s__	g__CAG-475	f__CAG-917
+SGB_000623	s__	g__CAG-475	f__CAG-917
+SGB_000624	s__	g__CAG-475	f__CAG-917
+SGB_000625	s__CAG-475 sp002476605	g__CAG-475	f__CAG-917
+SGB_000626	s__CAG-475 sp002297185	g__CAG-475	f__CAG-917
+SGB_000627	s__CAG-475 sp937881285	g__CAG-475	f__CAG-917
+SGB_000628	s__	g__CAG-475	f__CAG-917
+SGB_000629	s__	g__CAG-475	f__CAG-917
+SGB_000630	s__	g__CAG-475	f__CAG-917
+SGB_000631	s__	g__CAG-475	f__CAG-917
+SGB_000632	s__	g__CAG-475	f__CAG-917
+SGB_000633	s__	g__CAG-475	f__CAG-917
+SGB_000634	s__CAG-475 sp002449145	g__CAG-475	f__CAG-917
+SGB_000635	s__CAG-475 sp934254715	g__CAG-475	f__CAG-917
+SGB_000636	s__	g__UBA7485	f__Eubacteriaceae
+SGB_000637	s__CAG-475 sp900549225	g__CAG-475	f__CAG-917
+SGB_000638	s__	g__CAG-475	f__CAG-917
+SGB_000639	s__	g__CAG-475	f__CAG-917
+SGB_000640	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000641	s__	g__RUG762	f__Acutalibacteraceae
+SGB_000642	s__	g__RUG762	f__Acutalibacteraceae
+SGB_000643	s__CAG-115 sp002304735	g__CAG-115	f__Ruminococcaceae
+SGB_000644	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000645	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000646	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000647	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000648	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000649	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000650	s__	g__RUG11237	f__Lachnospiraceae
+SGB_000651	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000652	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000653	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000654	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000655	s__CAG-115 sp934462925	g__CAG-115	f__Ruminococcaceae
+SGB_000656	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000657	s__	g__CAG-115	f__Ruminococcaceae
+SGB_000658	s__	g__Allobaculum	f__Erysipelotrichaceae
+SGB_000659	s__	g__Fimimonas	f__CAG-314
+SGB_000660	s__	g__Fimimonas	f__CAG-314
+SGB_000661	s__	g__F23-D06	f__WCHB1-69
+SGB_000662	s__	g__F23-D06	f__WCHB1-69
+SGB_000663	s__	g__Fimimonas	f__CAG-314
+SGB_000664	s__	g__Fimimonas	f__CAG-314
+SGB_000665	s__	g__CAG-590	f__Lachnospiraceae
+SGB_000666	s__	g__CAG-590	f__Lachnospiraceae
+SGB_000667	s__	g__UMGS1668	f__Ruminococcaceae
+SGB_000668	s__	g__UMGS1668	f__Ruminococcaceae
+SGB_000669	s__UMGS1668 sp900768105	g__UMGS1668	f__Ruminococcaceae
+SGB_000670	s__	g__HGM12650	f__CAG-272
+SGB_000671	s__	g__UMGS1052	f__CAG-382
+SGB_000672	s__	g__Phil1	f__CAG-138
+SGB_000673	s__	g__F23-D06	f__WCHB1-69
+SGB_000674	s__	g__Acinetobacter	f__Moraxellaceae
+SGB_000675	s__	g__Phil1	f__CAG-138
+SGB_000676	s__	g__Phil1	f__CAG-138
+SGB_000677	s__	g__Enterocloster	f__Lachnospiraceae
+SGB_000678	s__UMGS1312 sp934446065	g__UMGS1312	f__CAG-272
+SGB_000679	s__UBA11490 sp934754355	g__UBA11490	f__UBA1242
+SGB_000680	s__	g__UBA11490	f__UBA1242
+SGB_000681	s__	g__UBA11490	f__UBA1242
+SGB_000682	s__	g__UBA3700	f__UBA3700
+SGB_000683	s__	g__UBA3700	f__UBA3700
+SGB_000684	s__	g__	f__UBA3700
+SGB_000685	s__UBA6345 sp002437945	g__UBA6345	f__UBA1242
+SGB_000686	s__	g__F23-D06	f__WCHB1-69
+SGB_000687	s__	g__UBA6345	f__UBA1242
+SGB_000688	s__	g__CAKVNM01	f__UBA1242
+SGB_000689	s__	g__CAKVNM01	f__UBA1242
+SGB_000690	s__	g__PeH17	f__CAG-138
+SGB_000691	s__	g__PeH17	f__CAG-138
+SGB_000692	s__PeH17 sp000435055	g__PeH17	f__CAG-138
+SGB_000693	s__	g__PeH17	f__CAG-138
+SGB_000694	s__PeH17 sp004556165	g__PeH17	f__CAG-138
+SGB_000695	s__	g__Coproplasma	f__Borkfalkiaceae
+SGB_000696	s__	g__HGM11501	f__HGM11501
+SGB_000697	s__	g__F23-D06	f__WCHB1-69
+SGB_000698	s__HGM11501 sp934476235	g__HGM11501	f__HGM11501
+SGB_000699	s__	g__UMGS1312	f__CAG-272
+SGB_000700	s__	g__Flemingibacterium	f__CAG-272
+SGB_000701	s__	g__Phoenicibacter	f__Eggerthellaceae
+SGB_000702	s__	g__Megamonas	f__Selenomonadaceae
+SGB_000703	s__	g__Megamonas	f__Selenomonadaceae
+SGB_000704	s__	g__UMGS692	f__CAG-314
+SGB_000705	s__	g__Stercoripulliclostridium_A	f__DTU072
+SGB_000706	s__UBA4647 sp002438625	g__UBA4647	f__UBA1242
+SGB_000707	s__	g__UBA1259	f__Borkfalkiaceae
+SGB_000708	s__Limimorpha sp900542475	g__Limimorpha	f__F082
+SGB_000709	s__CAG-349 sp003539515	g__CAG-349	f__CAG-917
+SGB_000710	s__	g__CAG-349	f__CAG-917
+SGB_000711	s__	g__Onthoplasma	f__UBA1242
+SGB_000712	s__	g__Onthoplasma	f__UBA1242
+SGB_000713	s__Onthoplasma sp002406115	g__Onthoplasma	f__UBA1242
+SGB_000714	s__	g__Onthoplasma	f__UBA1242
+SGB_000715	s__	g__Onthoplasma	f__UBA1242
+SGB_000716	s__Bruticola papionis	g__Bruticola	f__Xenobiaceae
+SGB_000717	s__Bruticola sp004554425	g__Bruticola	f__Xenobiaceae
+SGB_000718	s__	g__Bruticola	f__Xenobiaceae
+SGB_000719	s__Bruticola sp934644775	g__Bruticola	f__Xenobiaceae
+SGB_000720	s__	g__CAG-1782	f__DTU072
+SGB_000721	s__CAG-1782 sp002439705	g__CAG-1782	f__DTU072
+SGB_000722	s__CAG-1138 sp000434675	g__CAG-1138	f__CAG-917
+SGB_000723	s__	g__	f__Burkholderiaceae
+SGB_000724	s__	g__	f__Lachnospiraceae
+SGB_000725	s__	g__CALVNY01	f__UBA1242
+SGB_000726	s__	g__Gallimonas	f__Borkfalkiaceae
+SGB_000727	s__UBA4636 sp002405915	g__UBA4636	f__Borkfalkiaceae
+SGB_000728	s__	g__Neoclostridium	f__Pumilibacteraceae
+SGB_000729	s__	g__RUG14186	f__Anaerofustaceae
+SGB_000730	s__RGIG7089 sp934234055	g__RGIG7089	f__UBA3637
+SGB_000731	s__	g__RGIG7089	f__UBA3637
+SGB_000732	s__CALXZG01 sp944391735	g__CALXZG01	f__UBA3637
+SGB_000733	s__	g__	f__Erysipelotrichaceae
+SGB_000734	s__Prevotella sp900771975	g__Prevotella	f__Bacteroidaceae
+SGB_000735	s__	g__Treponema_D	f__Treponemataceae
+SGB_000736	s__Phascolarctobacterium sp900551745	g__Phascolarctobacterium	f__Acidaminococcaceae
+SGB_000737	s__	g__Ruminococcus_F	f__Ruminococcaceae
+SGB_000738	s__Ruminococcus_F champanellensis	g__Ruminococcus_F	f__Ruminococcaceae
+SGB_000739	s__	g__	f__Acutalibacteraceae
+SGB_000740	s__	g__RUG420	f__Acutalibacteraceae
+SGB_000741	s__	g__	f__Acutalibacteraceae
+SGB_000742	s__	g__RUG420	f__Acutalibacteraceae
+SGB_000743	s__	g__	f__Acutalibacteraceae
+SGB_000744	s__	g__	f__Acutalibacteraceae
+SGB_000745	s__	g__	f__Acutalibacteraceae
+SGB_000746	s__	g__	f__Acutalibacteraceae
+SGB_000747	s__	g__	f__Acutalibacteraceae
+SGB_000748	s__	g__	f__Acutalibacteraceae
+SGB_000749	s__	g__CAG-724	f__CAG-272
+SGB_000750	s__	g__CAG-724	f__CAG-272
+SGB_000751	s__CAG-841 sp002479075	g__CAG-841	f__CAG-272
+SGB_000752	s__CAG-841 sp002405565	g__CAG-841	f__CAG-272
+SGB_000753	s__	g__Prevotella	f__Bacteroidaceae
+SGB_000754	s__	g__CAG-841	f__CAG-272
+SGB_000755	s__	g__CAG-841	f__CAG-272
+SGB_000756	s__CAG-841 sp000437375	g__CAG-841	f__CAG-272
+SGB_000757	s__	g__	f__Eggerthellaceae
+SGB_000758	s__	g__	f__Eggerthellaceae
+SGB_000759	s__	g__Phoenicibacter	f__Eggerthellaceae
+SGB_000760	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_000761	s__	g__UBA1259	f__Borkfalkiaceae
+SGB_000762	s__	g__HGM11416	f__Borkfalkiaceae
+SGB_000763	s__	g__HGM11416	f__Borkfalkiaceae
+SGB_000764	s__	g__Scatosoma	f__Borkfalkiaceae
+SGB_000765	s__	g__Scatosoma	f__Borkfalkiaceae
+SGB_000766	s__	g__Paraprevotella	f__Bacteroidaceae
+SGB_000767	s__	g__Scatosoma	f__Borkfalkiaceae
+SGB_000768	s__	g__Scatosoma	f__Borkfalkiaceae
+SGB_000769	s__Scatosoma sp002474405	g__Scatosoma	f__Borkfalkiaceae
+SGB_000770	s__CAG-1782 sp905210905	g__CAG-1782	f__DTU072
+SGB_000771	s__	g__CAG-1782	f__DTU072
+SGB_000772	s__	g__UBA1259	f__Borkfalkiaceae
+SGB_000773	s__	g__UBA1259	f__Borkfalkiaceae
+SGB_000774	s__	g__Veillonella	f__Veillonellaceae
+SGB_000775	s__	g__Veillonella	f__Veillonellaceae
+SGB_000776	s__	g__Catenibacillus	f__Lachnospiraceae
+SGB_000777	s__Paraprevotella clara	g__Paraprevotella	f__Bacteroidaceae
+SGB_000778	s__	g__Selenomonas_C	f__Selenomonadaceae
+SGB_000779	s__	g__Selenomonas_A	f__Selenomonadaceae
+SGB_000780	s__Megasphaera sp000417505	g__Megasphaera	f__Megasphaeraceae
+SGB_000781	s__	g__Megasphaera	f__Megasphaeraceae
+SGB_000782	s__	g__Megasphaera	f__Megasphaeraceae
+SGB_000783	s__Megasphaera sp002431345	g__Megasphaera	f__Megasphaeraceae
+SGB_000784	s__	g__Megasphaera	f__Megasphaeraceae
+SGB_000785	s__	g__UBA1822	f__Dialisteraceae
+SGB_000786	s__	g__	f__Dialisteraceae
+SGB_000787	s__	g__	f__Dialisteraceae
+SGB_000788	s__	g__	f__Dialisteraceae
+SGB_000789	s__Lepagella sp002404675	g__Lepagella	f__Muribaculaceae
+SGB_000790	s__	g__	f__Dialisteraceae
+SGB_000791	s__	g__CALUPY01	f__Gastranaerophilaceae
+SGB_000792	s__	g__Limenecus	f__Gastranaerophilaceae
+SGB_000793	s__	g__Flexilinea	f__Anaerolineaceae
+SGB_000794	s__	g__Flexilinea	f__Anaerolineaceae
+SGB_000795	s__	g__Flexilinea	f__Anaerolineaceae
+SGB_000796	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000797	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000798	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000799	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000800	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000801	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000802	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000803	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000804	s__	g__Prevotella	f__Bacteroidaceae
+SGB_000805	s__	g__	f__Bacteroidaceae
+SGB_000806	s__Phascolarctobacterium_A sp022718015	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000807	s__Phascolarctobacterium_A sp934190775	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000808	s__Phascolarctobacterium_A sp900753045	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000809	s__Phascolarctobacterium_A succinatutens_B	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000810	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000811	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000812	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000813	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000814	s__	g__Phascolarctobacterium_A	f__Acidaminococcaceae
+SGB_000815	s__	g__Ventricola	f__Aristaeellaceae
+SGB_000816	s__	g__Ventricola	f__Aristaeellaceae
+SGB_000817	s__	g__Ventricola	f__Aristaeellaceae
+SGB_000818	s__Ventricola sp934675735	g__Ventricola	f__Aristaeellaceae
+SGB_000819	s__Ventricola sp004557905	g__Ventricola	f__Aristaeellaceae
+SGB_000820	s__	g__Prevotella	f__Bacteroidaceae
+SGB_000821	s__Ventricola sp022787165	g__Ventricola	f__Aristaeellaceae
+SGB_000822	s__	g__Firm-10	f__Aristaeellaceae
+SGB_000823	s__	g__Faecivicinus	f__Aristaeellaceae
+SGB_000824	s__	g__	f__Aristaeellaceae
+SGB_000825	s__	g__	f__Aristaeellaceae
+SGB_000826	s__	g__RUG563	f__Aristaeellaceae
+SGB_000827	s__	g__RUG563	f__Aristaeellaceae
+SGB_000828	s__	g__RUG563	f__Aristaeellaceae
+SGB_000829	s__	g__RUG563	f__Aristaeellaceae
+SGB_000830	s__	g__RUG756	f__Aristaeellaceae
+SGB_000831	s__HGM13233 sp900762805	g__HGM13233	f__Ruminococcaceae
+SGB_000832	s__	g__Prevotella	f__Bacteroidaceae
+SGB_000833	s__SFMI01 sp004556155	g__SFMI01	f__Aristaeellaceae
+SGB_000834	s__	g__SFMI01	f__Aristaeellaceae
+SGB_000835	s__	g__SFMI01	f__Aristaeellaceae
+SGB_000836	s__Aristaeella sp900315675	g__Aristaeella	f__Aristaeellaceae
+SGB_000837	s__	g__UBA1731	f__UBA1067
+SGB_000838	s__	g__UBA1731	f__UBA1067
+SGB_000839	s__	g__UBA1731	f__UBA1067
+SGB_000840	s__	g__RUG572	f__UBA1067
+SGB_000841	s__	g__RUG572	f__UBA1067
+SGB_000842	s__	g__UBA1731	f__UBA1067
+SGB_000843	s__	g__UBA1731	f__UBA1067
+SGB_000844	s__RUG572 sp900547945	g__RUG572	f__UBA1067
+SGB_000845	s__	g__RUG572	f__UBA1067
+SGB_000846	s__	g__Prevotella	f__Bacteroidaceae
+SGB_000847	s__UBA1067 sp934675625	g__UBA1067	f__UBA1067
+SGB_000848	s__UBA1067 sp002321305	g__UBA1067	f__UBA1067
+SGB_000849	s__	g__UBA1067	f__UBA1067
+SGB_000850	s__UBA1067 sp900320855	g__UBA1067	f__UBA1067
+SGB_000851	s__	g__UBA1067	f__UBA1067
+SGB_000852	s__	g__UBA1067	f__UBA1067
+SGB_000853	s__	g__UBA1067	f__UBA1067
+SGB_000854	s__	g__UBA1067	f__UBA1067
+SGB_000855	s__	g__UBA1067	f__UBA1067
+SGB_000856	s__	g__UBA1067	f__UBA1067
+SGB_000857	s__	g__UBA1067	f__UBA1067
+SGB_000858	s__UBA1067 sp002298665	g__UBA1067	f__UBA1067
+SGB_000859	s__UBA1067 sp002440145	g__UBA1067	f__UBA1067
+SGB_000860	s__UBA1067 sp934621385	g__UBA1067	f__UBA1067
+SGB_000861	s__	g__CALYZD01	f__Marinilabiliaceae
+SGB_000862	s__	g__UBA1067	f__UBA1067
+SGB_000863	s__	g__CADBOM01	f__CADBOM01
+SGB_000864	s__	g__CADBOM01	f__CADBOM01
+SGB_000865	s__	g__CAKUOV01	f__Eggerthellaceae
+SGB_000866	s__	g__CAKUOV01	f__Eggerthellaceae
+SGB_000867	s__	g__CAKUOV01	f__Eggerthellaceae
+SGB_000868	s__	g__Aphodousia	f__Burkholderiaceae
+SGB_000869	s__UBA1724 sp900548225	g__UBA1724	f__Oligosphaeraceae
+SGB_000870	s__	g__UBA1724	f__Oligosphaeraceae
+SGB_000871	s__	g__UBA1724	f__Oligosphaeraceae
+SGB_000872	s__	g__UBA4248	f__UBA4248
+SGB_000873	s__	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000874	s__	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000875	s__	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000876	s__	g__CALXNP01	f__Succinivibrionaceae
+SGB_000877	s__	g__CALXNP01	f__Succinivibrionaceae
+SGB_000878	s__	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000879	s__Succinivibrio sp002449335	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000880	s__Succinivibrio sp000431835	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000881	s__	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000882	s__	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000883	s__	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000884	s__	g__Succinivibrio	f__Succinivibrionaceae
+SGB_000885	s__	g__Anaerovibrio	f__Selenomonadaceae
+SGB_000886	s__UBA4248 sp004554395	g__UBA4248	f__UBA4248
+SGB_000887	s__	g__Anaerovibrio	f__Selenomonadaceae
+SGB_000888	s__	g__Anaerovibrio	f__Selenomonadaceae
+SGB_000889	s__Anaerovibrio sp900548165	g__Anaerovibrio	f__Selenomonadaceae
+SGB_000890	s__	g__14-2	f__Lachnospiraceae
+SGB_000891	s__	g__Brevundimonas	f__Caulobacteraceae
+SGB_000892	s__Spyradosoma sp934675585	g__Spyradosoma	f__UBA953
+SGB_000893	s__WG-1 sp900539665	g__WG-1	f__Succinivibrionaceae
+SGB_000894	s__Acetatifactor sp003447295	g__Acetatifactor	f__Lachnospiraceae
+SGB_000895	s__Acetatifactor sp002431915	g__Acetatifactor	f__Lachnospiraceae
+SGB_000896	s__Acetatifactor sp934436435	g__Acetatifactor	f__Lachnospiraceae
+SGB_000897	s__	g__UBA4248	f__UBA4248
+SGB_000898	s__Desulfovibrio sp030530085	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000899	s__	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000900	s__	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000901	s__	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000902	s__	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000903	s__Bilophila wadsworthia	g__Bilophila	f__Desulfovibrionaceae
+SGB_000904	s__Desulfovibrio porci	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000905	s__Desulfovibrio sp944324505	g__Desulfovibrio	f__Desulfovibrionaceae
+SGB_000906	s__	g__Conyzicola	f__Microbacteriaceae
+SGB_000907	s__	g__Embleya	f__Streptomycetaceae
+SGB_000908	s__	g__Sanguibacter	f__Cellulomonadaceae
+SGB_000909	s__	g__Aeromicrobium	f__Nocardioidaceae
+SGB_000910	s__	g__Cellulomonas_A	f__Cellulomonadaceae
+SGB_000911	s__	g__Prevotella	f__Bacteroidaceae
+SGB_000912	s__Bifidobacterium thermacidophilum	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000913	s__Pseudoscardovia suis	g__Pseudoscardovia	f__Bifidobacteriaceae
+SGB_000914	s__	g__Pseudoscardovia	f__Bifidobacteriaceae
+SGB_000915	s__Bifidobacterium sp002298605	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000916	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000917	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000918	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000919	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000920	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000921	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000922	s__Bifidobacterium dentium	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000923	s__Bifidobacterium moukalabense	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000924	s__Bifidobacterium pseudocatenulatum	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000925	s__Bifidobacterium adolescentis	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000926	s__	g__Prevotella	f__Bacteroidaceae
+SGB_000927	s__Bifidobacterium sp002451435	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000928	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000929	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000930	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000931	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000932	s__Bifidobacterium pseudolongum	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000933	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000934	s__	g__Bifidobacterium	f__Bifidobacteriaceae
+SGB_000935	s__	g__Corynebacterium	f__Mycobacteriaceae
+SGB_000936	s__	g__Microbacterium	f__Microbacteriaceae
+SGB_000937	s__	g__Mycetocola	f__Microbacteriaceae
+SGB_000938	s__	g__Sphingopyxis	f__Sphingomonadaceae
+SGB_000939	s__Bact-19 sp902776565	g__Bact-19	f__ML635J-15
+SGB_000940	s__	g__CAKUJM01	f__Oligosphaeraceae
+SGB_000941	s__	g__Cryptobacteroides	f__UBA932
+SGB_000942	s__	g__CADBOM01	f__CADBOM01
+SGB_000943	s__	g__CADBOM01	f__CADBOM01
+SGB_000944	s__	g__CADBOM01	f__CADBOM01
+SGB_000945	s__	g__CADBOM01	f__CADBOM01
+SGB_000946	s__	g__	f__QAMH01
+SGB_000947	s__	g__W2P13-069	f__QAMH01
+SGB_000948	s__	g__	f__QAMH01
+SGB_000949	s__	g__W2P13-069	f__QAMH01
+SGB_000950	s__	g__W2P13-069	f__QAMH01
+SGB_000951	s__	g__W2P13-069	f__QAMH01
+SGB_000952	s__	g__UBA6382	f__Bacteroidaceae
+SGB_000953	s__	g__UBA6382	f__Bacteroidaceae
+SGB_000954	s__	g__W2P13-069	f__QAMH01
+SGB_000955	s__	g__	f__QAMH01
+SGB_000956	s__	g__	f__QAMH01
+SGB_000957	s__	g__	f__QAMH01
+SGB_000958	s__	g__	f__QAMH01
+SGB_000959	s__	g__	f__QAMH01
+SGB_000960	s__	g__CASDTD01	f__QAMH01
+SGB_000961	s__	g__CASDTD01	f__QAMH01
+SGB_000962	s__	g__CASDTD01	f__QAMH01
+SGB_000963	s__	g__CASDTD01	f__QAMH01
+SGB_000964	s__	g__CASDTD01	f__QAMH01
+SGB_000965	s__UBA6382 sp900557555	g__UBA6382	f__Bacteroidaceae
+SGB_000966	s__	g__Ellagibacter	f__Eggerthellaceae
+SGB_000967	s__	g__CAJFUR01	f__Eggerthellaceae
+SGB_000968	s__	g__	f__Eggerthellaceae
+SGB_000969	s__	g__	f__Eggerthellaceae
+SGB_000970	s__	g__ZJ141	f__Eggerthellaceae
+SGB_000971	s__	g__	f__Eggerthellaceae
+SGB_000972	s__	g__	f__Eggerthellaceae
+SGB_000973	s__	g__	f__Atopobiaceae
+SGB_000974	s__	g__	f__Atopobiaceae
+SGB_000975	s__	g__	f__Atopobiaceae
+SGB_000976	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000977	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000978	s__	g__	f__Atopobiaceae
+SGB_000979	s__	g__UBA6382	f__Bacteroidaceae
+SGB_000980	s__	g__Parolsenella	f__Atopobiaceae
+SGB_000981	s__	g__Parolsenella	f__Atopobiaceae
+SGB_000982	s__	g__Parolsenella	f__Atopobiaceae
+SGB_000983	s__	g__	f__Coriobacteriaceae
+SGB_000984	s__	g__	f__Coriobacteriaceae
+SGB_000985	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000986	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000987	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000988	s__Collinsella sp002437815	g__Collinsella	f__Coriobacteriaceae
+SGB_000989	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000990	s__	g__UBA3839	f__Bacteroidaceae
+SGB_000991	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000992	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000993	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000994	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000995	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000996	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_000997	s__	g__UMGS1519	f__Eggerthellaceae
+SGB_000998	s__	g__	f__Coriobacteriaceae
+SGB_000999	s__	g__Collinsella	f__Coriobacteriaceae
+SGB_001000	s__	g__JASJEX01	f__Atopobiaceae
+SGB_001001	s__	g__UMGS124	f__UMGS124
+SGB_001002	s__	g__UMGS124	f__UMGS124
+SGB_001003	s__	g__UMGS124	f__UMGS124
+SGB_001004	s__	g__UMGS124	f__UMGS124
+SGB_001005	s__	g__UMGS124	f__UMGS124
+SGB_001006	s__	g__JAHZGC01	f__UMGS124
+SGB_001007	s__	g__UBA3839	f__Bacteroidaceae
+SGB_001008	s__	g__Tractidigestivibacter	f__Atopobiaceae
+SGB_001009	s__	g__	f__Atopobiaceae
+SGB_001010	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001011	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001012	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001013	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001014	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001015	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001016	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001017	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001018	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001019	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001020	s__	g__UBA3839	f__Bacteroidaceae
+SGB_001021	s__Paratractidigestivibacter sp002440065	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001022	s__	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001023	s__Paratractidigestivibacter faecalis	g__Paratractidigestivibacter	f__Atopobiaceae
+SGB_001024	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001025	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001026	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001027	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001028	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001029	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001030	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001031	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001032	s__	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001033	s__	g__UBA3839	f__Bacteroidaceae
+SGB_001034	s__Senegalimassilia sp002431805	g__Senegalimassilia	f__Eggerthellaceae
+SGB_001035	s__	g__Slackia	f__Eggerthellaceae
+SGB_001036	s__	g__Slackia	f__Eggerthellaceae
+SGB_001037	s__	g__Slackia	f__Eggerthellaceae
+SGB_001038	s__Slackia sp937895975	g__Slackia	f__Eggerthellaceae
+SGB_001039	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001040	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001041	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001042	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001043	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001044	s__	g__UBA3839	f__Bacteroidaceae
+SGB_001045	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001046	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001047	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001048	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001049	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001050	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001051	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001052	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001053	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001054	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001055	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001056	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001057	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001058	s__	g__Anaerotardibacter	f__Eggerthellaceae
+SGB_001059	s__	g__Oxalobacter	f__Burkholderiaceae
+SGB_001060	s__	g__UBA3839	f__Bacteroidaceae
+SGB_001061	s__	g__Oxalobacter	f__Burkholderiaceae
+SGB_001062	s__	g__Devosia	f__Devosiaceae
+SGB_001063	s__Janthinobacterium violaceinigrum	g__Janthinobacterium	f__Burkholderiaceae
+SGB_001064	s__Janthinobacterium sp030944405	g__Janthinobacterium	f__Burkholderiaceae
+SGB_001065	s__Ralstonia sp913056305	g__Ralstonia	f__Burkholderiaceae
+SGB_001066	s__	g__Herbaspirillum	f__Burkholderiaceae
+SGB_001067	s__	g__Comamonas	f__Burkholderiaceae
+SGB_001068	s__	g__Comamonas	f__Burkholderiaceae
+SGB_001069	s__Diaphorobacter_A sp937862875	g__Diaphorobacter_A	f__Burkholderiaceae
+SGB_001070	s__Comamonas acidovorans	g__Comamonas	f__Burkholderiaceae
+SGB_001071	s__	g__UBA3663	f__UBA3663
+SGB_001072	s__	g__UBA3663	f__UBA3663
+SGB_001073	s__	g__Helicobacter_B	f__Helicobacteraceae
+SGB_001074	s__Helicobacter_B sp003364135	g__Helicobacter_B	f__Helicobacteraceae
+SGB_001075	s__Stenotrophomonas ginsengisoli	g__Stenotrophomonas	f__Xanthomonadaceae
+SGB_001076	s__	g__Stenotrophomonas	f__Xanthomonadaceae
+SGB_001077	s__	g__Pseudomonas_S	f__Xanthomonadaceae
+SGB_001078	s__	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001079	s__	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001080	s__	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001081	s__	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001082	s__	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001083	s__	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001084	s__	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001085	s__	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001086	s__	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001087	s__Duodenibacillus sp900544255	g__Duodenibacillus	f__Burkholderiaceae
+SGB_001088	s__	g__JAFTYR01	f__Burkholderiaceae
+SGB_001089	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001090	s__Parasutterella gallistercoris	g__Parasutterella	f__Burkholderiaceae
+SGB_001091	s__	g__Aphodousia	f__Burkholderiaceae
+SGB_001092	s__	g__Sutterella	f__Burkholderiaceae
+SGB_001093	s__	g__Sutterella	f__Burkholderiaceae
+SGB_001094	s__	g__Mesosutterella	f__Burkholderiaceae
+SGB_001095	s__	g__Mesosutterella	f__Burkholderiaceae
+SGB_001096	s__	g__Mesosutterella	f__Burkholderiaceae
+SGB_001097	s__	g__Variovorax	f__Burkholderiaceae
+SGB_001098	s__	g__Luteolibacter	f__Akkermansiaceae
+SGB_001099	s__	g__Treponema_D	f__Treponemataceae
+SGB_001100	s__Methanomethylophilus alvus	g__Methanomethylophilus	f__Methanomethylophilaceae
+SGB_001101	s__Prevotella sp002251385	g__Prevotella	f__Bacteroidaceae
+SGB_001102	s__	g__Methanomethylophilus	f__Methanomethylophilaceae
+SGB_001103	s__	g__Methanomethylophilus	f__Methanomethylophilaceae
+SGB_001104	s__	g__Methanomethylophilus	f__Methanomethylophilaceae
+SGB_001105	s__	g__Methanomethylophilus	f__Methanomethylophilaceae
+SGB_001106	s__	g__Methanomethylophilus	f__Methanomethylophilaceae
+SGB_001107	s__	g__Methanomethylophilus	f__Methanomethylophilaceae
+SGB_001108	s__	g__Methanomethylophilus	f__Methanomethylophilaceae
+SGB_001109	s__	g__Methanarcanum	f__Methanomethylophilaceae
+SGB_001110	s__	g__Methanarcanum	f__Methanomethylophilaceae
+SGB_001111	s__	g__Methanarcanum	f__Methanomethylophilaceae
+SGB_001112	s__Methanarcanum hacksteinii	g__Methanarcanum	f__Methanomethylophilaceae
+SGB_001113	s__	g__Methanarcanum	f__Methanomethylophilaceae
+SGB_001114	s__	g__Methanarcanum	f__Methanomethylophilaceae
+SGB_001115	s__	g__Methanoplasma	f__Methanomethylophilaceae
+SGB_001116	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001117	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001118	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001119	s__UBA71 sp002506425	g__UBA71	f__Methanomethylophilaceae
+SGB_001120	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001121	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001122	s__UBA71 sp006954465	g__UBA71	f__Methanomethylophilaceae
+SGB_001123	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001124	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001125	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001126	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001127	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001128	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001129	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001130	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001131	s__	g__UBA71	f__Methanomethylophilaceae
+SGB_001132	s__	g__Helicobacter_C	f__Helicobacteraceae
+SGB_001133	s__	g__Anaeroplasma	f__Anaeroplasmataceae
+SGB_001134	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001135	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001136	s__Ornithospirochaeta sp934247875	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001137	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001138	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001139	s__Ornithospirochaeta sp002452215	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001140	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001141	s__Enteromonas sp003512585	g__Enteromonas	f__CAG-826
+SGB_001142	s__Enteromonas sp900767825	g__Enteromonas	f__CAG-826
+SGB_001143	s__	g__Enteromonas	f__CAG-826
+SGB_001144	s__	g__Avigastranaerophilus	f__Gastranaerophilaceae
+SGB_001145	s__	g__UBA3839	f__Bacteroidaceae
+SGB_001146	s__	g__40-80	f__Crocinitomicaceae
+SGB_001147	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001148	s__	g__Flavobacterium	f__Flavobacteriaceae
+SGB_001149	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001150	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001151	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001152	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001153	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001154	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001155	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001156	s__	g__RGIG8745	f__Bacteroidaceae
+SGB_001157	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001158	s__	g__UBA9732	f__Sphaerochaetaceae
+SGB_001159	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001160	s__Ornithospirochaeta sp002406055	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001161	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001162	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001163	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001164	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001165	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001166	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001167	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001168	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001169	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001170	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001171	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001172	s__	g__Cryptobacteroides	f__UBA932
+SGB_001173	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001174	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001175	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001176	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001177	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001178	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_001179	s__	g__Phil12	f__P3
+SGB_001180	s__	g__Phil12	f__P3
+SGB_001181	s__	g__Phil12	f__P3
+SGB_001182	s__	g__	f__Oscillospiraceae
+SGB_001183	s__Flavobacterium sp018065745	g__Flavobacterium	f__Flavobacteriaceae
+SGB_001184	s__	g__Flavobacterium	f__Flavobacteriaceae
+SGB_001185	s__	g__Flavobacterium	f__Flavobacteriaceae
+SGB_001186	s__	g__Sphingobacterium	f__Sphingobacteriaceae
+SGB_001187	s__Sphingobacterium kitahiroshimense	g__Sphingobacterium	f__Sphingobacteriaceae
+SGB_001188	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001189	s__Sphingobacterium rhinopitheci	g__Sphingobacterium	f__Sphingobacteriaceae
+SGB_001190	s__Sphingobacterium sp017942165	g__Sphingobacterium	f__Sphingobacteriaceae
+SGB_001191	s__	g__Pedobacter	f__Sphingobacteriaceae
+SGB_001192	s__	g__Pedobacter	f__Sphingobacteriaceae
+SGB_001193	s__	g__Faecalibacter	f__Weeksellaceae
+SGB_001194	s__Pedobacter cryoconitis_E	g__Pedobacter	f__Sphingobacteriaceae
+SGB_001195	s__Enterosoma sp002297045	g__Enterosoma	f__CAG-288
+SGB_001196	s__	g__Enterosoma	f__CAG-288
+SGB_001197	s__Enterosoma sp002404995	g__Enterosoma	f__CAG-288
+SGB_001198	s__	g__Enterosoma	f__CAG-288
+SGB_001199	s__Prevotella sp017623655	g__Prevotella	f__Bacteroidaceae
+SGB_001200	s__	g__Enterosoma	f__CAG-288
+SGB_001201	s__Enterosoma sp002404835	g__Enterosoma	f__CAG-288
+SGB_001202	s__	g__Enterosoma	f__CAG-288
+SGB_001203	s__	g__UBA4951	f__CAG-826
+SGB_001204	s__	g__UBA4951	f__CAG-826
+SGB_001205	s__	g__Enterosoma	f__CAG-288
+SGB_001206	s__	g__Enterosoma	f__CAG-288
+SGB_001207	s__	g__Enterosoma	f__CAG-288
+SGB_001208	s__	g__Enterosoma	f__CAG-288
+SGB_001209	s__	g__Enterosoma	f__CAG-288
+SGB_001210	s__	g__Enterosoma	f__CAG-288
+SGB_001211	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001212	s__	g__Campylobacter_D	f__Campylobacteraceae
+SGB_001213	s__	g__Enterosoma	f__CAG-288
+SGB_001214	s__	g__Enterosoma	f__CAG-288
+SGB_001215	s__	g__Enterosoma	f__CAG-288
+SGB_001216	s__	g__UBA4951	f__CAG-826
+SGB_001217	s__	g__UBA4951	f__CAG-826
+SGB_001218	s__UBA4951 sp002297365	g__UBA4951	f__CAG-826
+SGB_001219	s__	g__UBA4951	f__CAG-826
+SGB_001220	s__	g__UBA4951	f__CAG-826
+SGB_001221	s__	g__UBA4951	f__CAG-826
+SGB_001222	s__	g__UBA4951	f__CAG-826
+SGB_001223	s__	g__UBA4951	f__CAG-826
+SGB_001224	s__	g__UBA4951	f__CAG-826
+SGB_001225	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001226	s__	g__UBA4951	f__CAG-826
+SGB_001227	s__	g__UBA4951	f__CAG-826
+SGB_001228	s__	g__UBA4951	f__CAG-826
+SGB_001229	s__	g__UBA4951	f__CAG-826
+SGB_001230	s__	g__UBA4951	f__CAG-826
+SGB_001231	s__	g__UBA4951	f__CAG-826
+SGB_001232	s__	g__UBA4951	f__CAG-826
+SGB_001233	s__	g__UBA4951	f__CAG-826
+SGB_001234	s__	g__UBA4951	f__CAG-826
+SGB_001235	s__UBA4951 sp002440125	g__UBA4951	f__CAG-826
+SGB_001236	s__	g__UBA4951	f__CAG-826
+SGB_001237	s__	g__UBA4951	f__CAG-826
+SGB_001238	s__	g__UBA4951	f__CAG-826
+SGB_001239	s__Prevotella sp900548195	g__Prevotella	f__Bacteroidaceae
+SGB_001240	s__	g__UBA4951	f__CAG-826
+SGB_001241	s__	g__UBA4951	f__CAG-826
+SGB_001242	s__	g__UBA4951	f__CAG-826
+SGB_001243	s__Enteromonas sp002321395	g__Enteromonas	f__CAG-826
+SGB_001244	s__	g__Enteromonas	f__CAG-826
+SGB_001245	s__	g__Enteromonas	f__CAG-826
+SGB_001246	s__	g__Enteromonas	f__CAG-826
+SGB_001247	s__	g__Enteromonas	f__CAG-826
+SGB_001248	s__	g__Enteromonas	f__CAG-826
+SGB_001249	s__	g__Enteromonas	f__CAG-826
+SGB_001250	s__	g__Enteromonas	f__CAG-826
+SGB_001251	s__	g__Enteromonas	f__CAG-826
+SGB_001252	s__	g__Enteromonas	f__CAG-826
+SGB_001253	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001254	s__	g__Enteromonas	f__CAG-826
+SGB_001255	s__	g__Enteromonas	f__CAG-826
+SGB_001256	s__	g__UBA4951	f__CAG-826
+SGB_001257	s__	g__UBA4951	f__CAG-826
+SGB_001258	s__	g__UBA4951	f__CAG-826
+SGB_001259	s__	g__UBA4951	f__CAG-826
+SGB_001260	s__	g__UBA4951	f__CAG-826
+SGB_001261	s__	g__UBA4951	f__CAG-826
+SGB_001262	s__UBA4951 sp002449265	g__UBA4951	f__CAG-826
+SGB_001263	s__UBA4951 sp002404865	g__UBA4951	f__CAG-826
+SGB_001264	s__UBA4951 sp002296455	g__UBA4951	f__CAG-826
+SGB_001265	s__	g__UBA4951	f__CAG-826
+SGB_001266	s__	g__UBA4951	f__CAG-826
+SGB_001267	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001268	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001269	s__	g__	f__Atopobiaceae
+SGB_001270	s__	g__	f__Atopobiaceae
+SGB_001271	s__	g__CAG-568	f__CAG-288
+SGB_001272	s__	g__CAG-568	f__CAG-288
+SGB_001273	s__Luxibacter massiliensis	g__Luxibacter	f__Lachnospiraceae
+SGB_001274	s__	g__RUG592	f__Acutalibacteraceae
+SGB_001275	s__	g__Lentihominibacter	f__Anaerovoracaceae
+SGB_001276	s__	g__MGBC113645	f__Coprobacillaceae
+SGB_001277	s__	g__	f__Sphaerochaetaceae
+SGB_001278	s__Fibrobacter sp900143055	g__Fibrobacter	f__Fibrobacteraceae
+SGB_001279	s__	g__UBA4951	f__CAG-826
+SGB_001280	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001281	s__	g__UBA1258	f__Lachnospiraceae
+SGB_001282	s__Ruminococcus_E bovis	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_001283	s__Ruminococcus_E sp934476515	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_001284	s__	g__Ruminococcus_E	f__Acutalibacteraceae
+SGB_001285	s__	g__Enterosoma	f__CAG-288
+SGB_001286	s__	g__Enterosoma	f__CAG-288
+SGB_001287	s__	g__Eubacterium_I	f__Lachnospiraceae
+SGB_001288	s__	g__Eubacterium_I	f__Lachnospiraceae
+SGB_001289	s__	g__Eubacterium_I	f__Lachnospiraceae
+SGB_001290	s__Enterosoma sp937896065	g__Enterosoma	f__CAG-288
+SGB_001291	s__	g__UBA710	f__Metamycoplasmataceae
+SGB_001292	s__RUG420 sp900542575	g__RUG420	f__Acutalibacteraceae
+SGB_001293	s__	g__RUG420	f__Acutalibacteraceae
+SGB_001294	s__	g__UBA2918	f__Bacteroidaceae
+SGB_001295	s__	g__RUG420	f__Acutalibacteraceae
+SGB_001296	s__	g__RUG369	f__Thermoguttaceae
+SGB_001297	s__	g__Akkermansia	f__Akkermansiaceae
+SGB_001298	s__Akkermansia biwaensis	g__Akkermansia	f__Akkermansiaceae
+SGB_001299	s__Akkermansia sp905200945	g__Akkermansia	f__Akkermansiaceae
+SGB_001300	s__UBA4675 sp002405165	g__UBA4675	f__Borkfalkiaceae
+SGB_001301	s__	g__UBA4675	f__Borkfalkiaceae
+SGB_001302	s__	g__UBA4675	f__Borkfalkiaceae
+SGB_001303	s__	g__Fibrobacter	f__Fibrobacteraceae
+SGB_001304	s__	g__Galligastranaerophilus_A	f__RUG14156
+SGB_001305	s__	g__Galligastranaerophilus_A	f__RUG14156
+SGB_001306	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001307	s__	g__Paenibacillus	f__Paenibacillaceae
+SGB_001308	s__	g__CALUVH01	f__Gastranaerophilaceae
+SGB_001309	s__	g__CALUVH01	f__Gastranaerophilaceae
+SGB_001310	s__	g__CALUVH01	f__Gastranaerophilaceae
+SGB_001311	s__	g__CALUVH01	f__Gastranaerophilaceae
+SGB_001312	s__	g__CALUVH01	f__Gastranaerophilaceae
+SGB_001313	s__	g__UBA1221	f__Gastranaerophilaceae
+SGB_001314	s__	g__UBA1221	f__Gastranaerophilaceae
+SGB_001315	s__	g__Stercorousia	f__Gastranaerophilaceae
+SGB_001316	s__Scatousia sp900321895	g__Scatousia	f__Gastranaerophilaceae
+SGB_001317	s__	g__Zag111	f__Gastranaerophilaceae
+SGB_001318	s__	g__Zag111	f__Gastranaerophilaceae
+SGB_001319	s__	g__Zag111	f__Gastranaerophilaceae
+SGB_001320	s__Prevotella sp002314055	g__Prevotella	f__Bacteroidaceae
+SGB_001321	s__Prevotella sp002298545	g__Prevotella	f__Bacteroidaceae
+SGB_001322	s__Zag111 sp004558955	g__Zag111	f__Gastranaerophilaceae
+SGB_001323	s__Zag111 sp902495705	g__Zag111	f__Gastranaerophilaceae
+SGB_001324	s__Zag111 sp002405805	g__Zag111	f__Gastranaerophilaceae
+SGB_001325	s__	g__Zag111	f__Gastranaerophilaceae
+SGB_001326	s__	g__Zag111	f__Gastranaerophilaceae
+SGB_001327	s__Zag111 sp937894665	g__Zag111	f__Gastranaerophilaceae
+SGB_001328	s__	g__Zag111	f__Gastranaerophilaceae
+SGB_001329	s__Zag111 sp002438405	g__Zag111	f__Gastranaerophilaceae
+SGB_001330	s__	g__Zag111	f__Gastranaerophilaceae
+SGB_001331	s__	g__Scatousia	f__Gastranaerophilaceae
+SGB_001332	s__Scatenecus sp003150395	g__Scatenecus	f__Gastranaerophilaceae
+SGB_001333	s__	g__CALUVH01	f__Gastranaerophilaceae
+SGB_001334	s__Prevotella sp934219025	g__Prevotella	f__Bacteroidaceae
+SGB_001335	s__	g__SIG32	f__Gastranaerophilaceae
+SGB_001336	s__	g__CAG-196	f__Gastranaerophilaceae
+SGB_001337	s__	g__CAG-196	f__Gastranaerophilaceae
+SGB_001338	s__UBA791 sp002297005	g__UBA791	f__Gastranaerophilaceae
+SGB_001339	s__	g__UBA791	f__Gastranaerophilaceae
+SGB_001340	s__	g__UBA791	f__Gastranaerophilaceae
+SGB_001341	s__	g__UBA791	f__Gastranaerophilaceae
+SGB_001342	s__	g__UBA6984	f__Gastranaerophilaceae
+SGB_001343	s__UBA6984 sp937895785	g__UBA6984	f__Gastranaerophilaceae
+SGB_001344	s__	g__UBA6984	f__Gastranaerophilaceae
+SGB_001345	s__	g__UBA6984	f__Gastranaerophilaceae
+SGB_001346	s__	g__UBA6984	f__Gastranaerophilaceae
+SGB_001347	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001348	s__	g__Campylobacter_D	f__Campylobacteraceae
+SGB_001349	s__Nanoperiomorbus sp002313515	g__Nanoperiomorbus	f__Nanoperiomorbaceae
+SGB_001350	s__	g__Avigastranaerophilus	f__Gastranaerophilaceae
+SGB_001351	s__	g__CAG-196	f__Gastranaerophilaceae
+SGB_001352	s__RUG841 sp900772035	g__RUG841	f__Gastranaerophilaceae
+SGB_001353	s__	g__RUG841	f__Gastranaerophilaceae
+SGB_001354	s__Staphylococcus saprophyticus	g__Staphylococcus	f__Staphylococcaceae
+SGB_001355	s__Staphylococcus pseudoxylosus	g__Staphylococcus	f__Staphylococcaceae
+SGB_001356	s__Staphylococcus caprae	g__Staphylococcus	f__Staphylococcaceae
+SGB_001357	s__	g__Methanobrevibacter_A	f__Methanobacteriaceae
+SGB_001358	s__	g__Methanobrevibacter_A	f__Methanobacteriaceae
+SGB_001359	s__	g__Methanobrevibacter_A	f__Methanobacteriaceae
+SGB_001360	s__	g__Methanobrevibacter_A	f__Methanobacteriaceae
+SGB_001361	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001362	s__Methanobrevibacter_A smithii	g__Methanobrevibacter_A	f__Methanobacteriaceae
+SGB_001363	s__Methanosphaera sp900322125	g__Methanosphaera	f__Methanobacteriaceae
+SGB_001364	s__	g__Methanosphaera	f__Methanobacteriaceae
+SGB_001365	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_001366	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_001367	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_001368	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_001369	s__	g__Brachyspira	f__Brachyspiraceae
+SGB_001370	s__	g__Brachyspira	f__Brachyspiraceae
+SGB_001371	s__	g__Brachyspira	f__Brachyspiraceae
+SGB_001372	s__	g__Brachyspira	f__Brachyspiraceae
+SGB_001373	s__Limosilactobacillus gorillae	g__Limosilactobacillus	f__Lactobacillaceae
+SGB_001374	s__	g__Ligilactobacillus	f__Lactobacillaceae
+SGB_001375	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001376	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001377	s__Leuconostoc suionicum	g__Leuconostoc	f__Lactobacillaceae
+SGB_001378	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001379	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001380	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001381	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001382	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001383	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001384	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001385	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001386	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001387	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001388	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001389	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001390	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001391	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001392	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001393	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001394	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001395	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001396	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001397	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001398	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001399	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001400	s__	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001401	s__	g__Catenibacterium	f__Coprobacillaceae
+SGB_001402	s__	g__Catenibacterium	f__Coprobacillaceae
+SGB_001403	s__	g__CALDMQ01	f__Coprobacillaceae
+SGB_001404	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001405	s__	g__Faecalibacillus	f__Coprobacillaceae
+SGB_001406	s__Faecalibacillus sp900544435	g__Faecalibacillus	f__Coprobacillaceae
+SGB_001407	s__	g__Thomasclavelia	f__Coprobacillaceae
+SGB_001408	s__	g__SUG1186	f__Eggerthellaceae
+SGB_001409	s__	g__SUG1186	f__Eggerthellaceae
+SGB_001410	s__	g__Absicoccus	f__Erysipelotrichaceae
+SGB_001411	s__	g__Absicoccus	f__Erysipelotrichaceae
+SGB_001412	s__	g__Absicoccus	f__Erysipelotrichaceae
+SGB_001413	s__	g__Absicoccus	f__Erysipelotrichaceae
+SGB_001414	s__	g__Holdemanella	f__Erysipelotrichaceae
+SGB_001415	s__	g__Holdemanella	f__Erysipelotrichaceae
+SGB_001416	s__	g__Faecalitalea	f__Erysipelotrichaceae
+SGB_001417	s__	g__Faecalitalea	f__Erysipelotrichaceae
+SGB_001418	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001419	s__	g__Faecalitalea	f__Erysipelotrichaceae
+SGB_001420	s__	g__Ileibacterium	f__Erysipelotrichaceae
+SGB_001421	s__Bulleidia intestinalis	g__Bulleidia	f__Erysipelotrichaceae
+SGB_001422	s__	g__UBA3207	f__CAG-826
+SGB_001423	s__	g__UBA3207	f__CAG-826
+SGB_001424	s__	g__UBA3207	f__CAG-826
+SGB_001425	s__	g__UBA3207	f__CAG-826
+SGB_001426	s__	g__UBA3207	f__CAG-826
+SGB_001427	s__	g__UBA3207	f__CAG-826
+SGB_001428	s__	g__UBA3207	f__CAG-826
+SGB_001429	s__	g__UBA3207	f__CAG-826
+SGB_001430	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001431	s__UBA3207 sp003501485	g__UBA3207	f__CAG-826
+SGB_001432	s__	g__UBA3207	f__CAG-826
+SGB_001433	s__CAG-313 sp000433035	g__CAG-313	f__CAG-313
+SGB_001434	s__	g__UBA3207	f__CAG-826
+SGB_001435	s__	g__UBA3207	f__CAG-826
+SGB_001436	s__	g__	f__CAG-826
+SGB_001437	s__	g__UBA3210	f__CAG-449
+SGB_001438	s__	g__UBA3210	f__CAG-449
+SGB_001439	s__	g__UBA3210	f__CAG-449
+SGB_001440	s__	g__UBA3210	f__CAG-449
+SGB_001441	s__	g__UBA3210	f__CAG-449
+SGB_001442	s__	g__UBA3210	f__CAG-449
+SGB_001443	s__	g__UBA3210	f__CAG-449
+SGB_001444	s__	g__UBA636	f__Erysipelotrichaceae
+SGB_001445	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001446	s__	g__Scatoplasma	f__CAG-288
+SGB_001447	s__	g__Scatoplasma	f__CAG-288
+SGB_001448	s__	g__Scatoplasma	f__CAG-288
+SGB_001449	s__Scatoplasma sp002449135	g__Scatoplasma	f__CAG-288
+SGB_001450	s__	g__	f__Anaeroplasmataceae
+SGB_001451	s__	g__Enterosoma	f__CAG-288
+SGB_001452	s__Onthovivens sp002438785	g__Onthovivens	f__CAG-826
+SGB_001453	s__	g__	f__CAG-826
+SGB_001454	s__	g__JAKSVI01	f__CAG-826
+SGB_001455	s__	g__Onthovivens	f__CAG-826
+SGB_001456	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001457	s__	g__Onthovivens	f__CAG-826
+SGB_001458	s__	g__Onthovivens	f__CAG-826
+SGB_001459	s__	g__Onthovivens	f__CAG-826
+SGB_001460	s__	g__Onthovivens	f__CAG-826
+SGB_001461	s__	g__Onthovivens	f__CAG-826
+SGB_001462	s__	g__Onthovivens	f__CAG-826
+SGB_001463	s__	g__Onthovivens	f__CAG-826
+SGB_001464	s__	g__Onthovivens	f__CAG-826
+SGB_001465	s__	g__Onthovivens	f__CAG-826
+SGB_001466	s__Onthovivens sp002451465	g__Onthovivens	f__CAG-826
+SGB_001467	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001468	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001469	s__	g__Onthovivens	f__CAG-826
+SGB_001470	s__	g__Onthovivens	f__CAG-826
+SGB_001471	s__	g__Onthovivens	f__CAG-826
+SGB_001472	s__	g__Onthovivens	f__CAG-826
+SGB_001473	s__	g__Onthovivens	f__CAG-826
+SGB_001474	s__	g__Caccosoma	f__CAG-631
+SGB_001475	s__CAG-826 sp002477825	g__CAG-826	f__CAG-826
+SGB_001476	s__	g__CAG-826	f__CAG-826
+SGB_001477	s__RUG131 sp937893635	g__RUG131	f__CAG-826
+SGB_001478	s__	g__RUG131	f__CAG-826
+SGB_001479	s__	g__	f__CAG-826
+SGB_001480	s__	g__RUG13091	f__CAG-826
+SGB_001481	s__Prevotella sp937895845	g__Prevotella	f__Bacteroidaceae
+SGB_001482	s__	g__Campylobacter_D	f__Campylobacteraceae
+SGB_001483	s__	g__	f__CAG-826
+SGB_001484	s__	g__UBA636	f__Erysipelotrichaceae
+SGB_001485	s__	g__UBA636	f__Erysipelotrichaceae
+SGB_001486	s__	g__UBA636	f__Erysipelotrichaceae
+SGB_001487	s__	g__UBA636	f__Erysipelotrichaceae
+SGB_001488	s__	g__UBA636	f__Erysipelotrichaceae
+SGB_001489	s__	g__UBA636	f__Erysipelotrichaceae
+SGB_001490	s__UBA636 sp900546285	g__UBA636	f__Erysipelotrichaceae
+SGB_001491	s__	g__UBA636	f__Erysipelotrichaceae
+SGB_001492	s__	g__	f__CAG-826
+SGB_001493	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001494	s__	g__	f__CAG-826
+SGB_001495	s__	g__UBA1783	f__Erysipelotrichaceae
+SGB_001496	s__	g__UBA1783	f__Erysipelotrichaceae
+SGB_001497	s__	g__UBA1783	f__Erysipelotrichaceae
+SGB_001498	s__CAG-267 sp017939155	g__CAG-267	f__CAG-239
+SGB_001499	s__	g__Gallintestinimicrobium	f__Lachnospiraceae
+SGB_001500	s__	g__Gallintestinimicrobium	f__Lachnospiraceae
+SGB_001501	s__	g__Eubacterium_I	f__Lachnospiraceae
+SGB_001502	s__	g__Eubacterium_I	f__Lachnospiraceae
+SGB_001503	s__	g__UBA11774	f__Lachnospiraceae
+SGB_001504	s__RGIG3732 sp934254725	g__RGIG3732	f__Borkfalkiaceae
+SGB_001505	s__UBA7573 sp002477905	g__UBA7573	f__CAG-272
+SGB_001506	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001507	s__	g__Treponema_D	f__Treponemataceae
+SGB_001508	s__	g__Treponema_D	f__Treponemataceae
+SGB_001509	s__	g__CAKPXW01	f__CAG-631
+SGB_001510	s__HGM12814 sp900770165	g__HGM12814	f__Acutalibacteraceae
+SGB_001511	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_001512	s__	g__Onthovivens	f__CAG-826
+SGB_001513	s__RGIG8779 sp934527325	g__RGIG8779	f__Ruminococcaceae
+SGB_001514	s__	g__RUG666	f__UBA1242
+SGB_001515	s__	g__CASFBJ01	f__UBA1242
+SGB_001516	s__	g__CASFBJ01	f__UBA1242
+SGB_001517	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001518	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001519	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001520	s__	g__	f__UBA1242
+SGB_001521	s__	g__Caccovivens	f__UBA1242
+SGB_001522	s__	g__RGIG9151	f__RGIG9151
+SGB_001523	s__	g__RGIG9151	f__RGIG9151
+SGB_001524	s__	g__RGIG9151	f__RGIG9151
+SGB_001525	s__	g__RGIG9151	f__RGIG9151
+SGB_001526	s__	g__RGIG9151	f__RGIG9151
+SGB_001527	s__	g__RGIG3495	f__RGIG9151
+SGB_001528	s__	g__UBA1234	f__UBA1234
+SGB_001529	s__	g__UBA1234	f__UBA1234
+SGB_001530	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001531	s__	g__UBA1234	f__UBA1234
+SGB_001532	s__UBA1234 sp934132775	g__UBA1234	f__UBA1234
+SGB_001533	s__	g__UBA1234	f__UBA1234
+SGB_001534	s__	g__UBA1234	f__UBA1234
+SGB_001535	s__	g__UBA1234	f__UBA1234
+SGB_001536	s__	g__HGM13618	f__UBA1234
+SGB_001537	s__	g__HGM13618	f__UBA1234
+SGB_001538	s__RGIG4465 sp934169745	g__RGIG4465	f__UBA1234
+SGB_001539	s__	g__CAG-793	f__CAG-508
+SGB_001540	s__	g__CAG-793	f__CAG-508
+SGB_001541	s__	g__CAG-492	f__CAG-508
+SGB_001542	s__	g__CAG-492	f__CAG-508
+SGB_001543	s__CAG-492 sp000434335	g__CAG-492	f__CAG-508
+SGB_001544	s__CAG-492 sp000434335	g__CAG-492	f__CAG-508
+SGB_001545	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001546	s__	g__CAG-452	f__CAG-508
+SGB_001547	s__	g__CAG-452	f__CAG-508
+SGB_001548	s__	g__CAG-452	f__CAG-508
+SGB_001549	s__CAG-452 sp000434035	g__CAG-452	f__CAG-508
+SGB_001550	s__	g__CAG-452	f__CAG-508
+SGB_001551	s__	g__CAG-452	f__CAG-508
+SGB_001552	s__UMGS1933 sp900772235	g__UMGS1933	f__CAG-508
+SGB_001553	s__	g__UMGS1901	f__CAG-508
+SGB_001554	s__UMGS1901 sp900556135	g__UMGS1901	f__CAG-508
+SGB_001555	s__	g__CAG-245	f__CAG-508
+SGB_001556	s__	g__CAG-245	f__CAG-508
+SGB_001557	s__	g__CAG-245	f__CAG-508
+SGB_001558	s__	g__CAG-245	f__CAG-508
+SGB_001559	s__CAG-245 sp900552135	g__CAG-245	f__CAG-508
+SGB_001560	s__CAG-245 sp934130025	g__CAG-245	f__CAG-508
+SGB_001561	s__	g__Phocaeicola	f__Bacteroidaceae
+SGB_001562	s__	g__UMGS1781	f__CAG-508
+SGB_001563	s__UMGS1781 sp900554635	g__UMGS1781	f__CAG-508
+SGB_001564	s__UMGS1781 sp004554705	g__UMGS1781	f__CAG-508
+SGB_001565	s__	g__UMGS1781	f__CAG-508
+SGB_001566	s__	g__UMGS1781	f__CAG-508
+SGB_001567	s__	g__CALXUC01	f__CAG-508
+SGB_001568	s__	g__CAG-465	f__CAG-465
+SGB_001569	s__	g__CAG-273	f__CAG-508
+SGB_001570	s__CAG-273 sp003534295	g__CAG-273	f__CAG-508
+SGB_001571	s__UMGS1663 sp934157035	g__UMGS1663	f__CAG-508
+SGB_001572	s__Phocaeicola_A sp900765575	g__Phocaeicola_A	f__Bacteroidaceae
+SGB_001573	s__	g__UMGS1663	f__CAG-508
+SGB_001574	s__	g__UMGS1663	f__CAG-508
+SGB_001575	s__	g__UMGS1663	f__CAG-508
+SGB_001576	s__	g__UMGS1663	f__CAG-508
+SGB_001577	s__UMGS1663 sp934133165	g__UMGS1663	f__CAG-508
+SGB_001578	s__	g__UMGS1663	f__CAG-508
+SGB_001579	s__	g__CAG-273	f__CAG-508
+SGB_001580	s__	g__CAG-273	f__CAG-508
+SGB_001581	s__	g__CAG-273	f__CAG-508
+SGB_001582	s__	g__CAG-273	f__CAG-508
+SGB_001583	s__UMGS1994 sp934130285	g__UMGS1994	f__CAG-508
+SGB_001584	s__	g__UMGS1994	f__CAG-508
+SGB_001585	s__	g__UMGS1994	f__CAG-508
+SGB_001586	s__	g__UMGS1994	f__CAG-508
+SGB_001587	s__CAG-492 sp900557045	g__CAG-492	f__CAG-508
+SGB_001588	s__CAG-492 sp934129745	g__CAG-492	f__CAG-508
+SGB_001589	s__	g__Bacteroides	f__Bacteroidaceae
+SGB_001590	s__	g__HGM13634	f__CAG-508
+SGB_001591	s__	g__HGM13634	f__CAG-508
+SGB_001592	s__	g__HGM13634	f__CAG-508
+SGB_001593	s__	g__HGM13634	f__CAG-508
+SGB_001594	s__	g__HGM13634	f__CAG-508
+SGB_001595	s__	g__CAG-269	f__CAG-508
+SGB_001596	s__CAG-269 sp934167735	g__CAG-269	f__CAG-508
+SGB_001597	s__	g__CAG-269	f__CAG-508
+SGB_001598	s__	g__CAG-269	f__CAG-508
+SGB_001599	s__CAG-269 sp934167225	g__CAG-269	f__CAG-508
+SGB_001600	s__	g__Phocaeicola_A	f__Bacteroidaceae
+SGB_001601	s__	g__CAG-269	f__CAG-508
+SGB_001602	s__CAG-492 sp900553225	g__CAG-492	f__CAG-508
+SGB_001603	s__	g__CAG-269	f__CAG-508
+SGB_001604	s__	g__CAG-269	f__CAG-508
+SGB_001605	s__CAG-269 sp900556695	g__CAG-269	f__CAG-508
+SGB_001606	s__CAG-269 sp000431335	g__CAG-269	f__CAG-508
+SGB_001607	s__CAG-269 sp000431335	g__CAG-269	f__CAG-508
+SGB_001608	s__	g__CAG-269	f__CAG-508
+SGB_001609	s__	g__CAG-269	f__CAG-508
+SGB_001610	s__	g__Scatovivens	f__CAG-508
+SGB_001611	s__	g__Scatovivens	f__CAG-508
+SGB_001612	s__	g__Scatovivens	f__CAG-508
+SGB_001613	s__	g__Scatovivens	f__CAG-508
+SGB_001614	s__	g__Phocaeicola_A	f__Bacteroidaceae
+SGB_001615	s__	g__Phocaeicola_A	f__Bacteroidaceae
+SGB_001616	s__	g__NHYM01	f__Helicobacteraceae
+SGB_001617	s__	g__Scatovivens	f__CAG-508
+SGB_001618	s__	g__CAG-269	f__CAG-508
+SGB_001619	s__	g__CAG-269	f__CAG-508
+SGB_001620	s__CAKPKF01 sp934167175	g__CAKPKF01	f__CAG-508
+SGB_001621	s__	g__CAG-269	f__CAG-508
+SGB_001622	s__	g__UMGS1649	f__CAG-465
+SGB_001623	s__UMGS1649 sp900553785	g__UMGS1649	f__CAG-465
+SGB_001624	s__	g__UMGS1649	f__CAG-465
+SGB_001625	s__CAG-465 sp934132895	g__CAG-465	f__CAG-465
+SGB_001626	s__	g__CAG-465	f__CAG-465
+SGB_001627	s__CAG-465 sp934169925	g__CAG-465	f__CAG-465
+SGB_001628	s__CAG-465 sp900554875	g__CAG-465	f__CAG-465
+SGB_001629	s__	g__Phocaeicola_A	f__Bacteroidaceae
+SGB_001630	s__	g__CAG-465	f__CAG-465
+SGB_001631	s__CAG-884 sp000433875	g__CAG-884	f__UBA660
+SGB_001632	s__	g__CAG-884	f__UBA660
+SGB_001633	s__CAG-884 sp934162555	g__CAG-884	f__UBA660
+SGB_001634	s__CAG-884 sp905200435	g__CAG-884	f__UBA660
+SGB_001635	s__	g__CAG-884	f__UBA660
+SGB_001636	s__	g__CAG-877	f__UBA660
+SGB_001637	s__	g__CAG-877	f__UBA660
+SGB_001638	s__	g__UBA3789	f__UBA660
+SGB_001639	s__	g__UBA3789	f__UBA660
+SGB_001640	s__UBA3789 sp934131175	g__UBA3789	f__UBA660
+SGB_001641	s__	g__Phocaeicola	f__Bacteroidaceae
+SGB_001642	s__	g__CAG-582	f__UBA660
+SGB_001643	s__	g__Onthousia	f__UBA660
+SGB_001644	s__	g__Onthousia	f__UBA660
+SGB_001645	s__	g__CAG-877	f__UBA660
+SGB_001646	s__	g__CAG-877	f__UBA660
+SGB_001647	s__	g__CAG-877	f__UBA660
+SGB_001648	s__	g__CAG-877	f__UBA660
+SGB_001649	s__	g__CAG-877	f__UBA660
+SGB_001650	s__	g__CAG-877	f__UBA660
+SGB_001651	s__CAG-877 sp934162125	g__CAG-877	f__UBA660
+SGB_001652	s__	g__CAG-877	f__UBA660
+SGB_001653	s__	g__CAG-877	f__UBA660
+SGB_001654	s__CAG-877 sp934167665	g__CAG-877	f__UBA660
+SGB_001655	s__UMGS1271 sp900550255	g__UMGS1271	f__UBA660
+SGB_001656	s__	g__JAEDES01	f__UBA660
+SGB_001657	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001658	s__	g__JAEDES01	f__UBA660
+SGB_001659	s__	g__	f__UBA660
+SGB_001660	s__	g__UMGS1449	f__UBA660
+SGB_001661	s__	g__UMGS1449	f__UBA660
+SGB_001662	s__	g__UMGS1449	f__UBA660
+SGB_001663	s__	g__UMGS1449	f__UBA660
+SGB_001664	s__	g__JAEDJI01	f__UBA660
+SGB_001665	s__	g__Fimimonas	f__CAG-314
+SGB_001666	s__	g__	f__CAMQZB01
+SGB_001667	s__UMGS2068 sp934096315	g__UMGS2068	f__UBA660
+SGB_001668	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001669	s__	g__UMGS995	f__UBA660
+SGB_001670	s__UMGS995 sp934130165	g__UMGS995	f__UBA660
+SGB_001671	s__	g__MGBC108787	f__UBA660
+SGB_001672	s__	g__CAG-605	f__UBA660
+SGB_001673	s__CAG-605 sp934090775	g__CAG-605	f__UBA660
+SGB_001674	s__	g__Onthocola_B	f__UBA660
+SGB_001675	s__	g__Onthocola_B	f__UBA660
+SGB_001676	s__Onthocola_B sp900551525	g__Onthocola_B	f__UBA660
+SGB_001677	s__	g__Onthocola_B	f__UBA660
+SGB_001678	s__	g__Onthocola_B	f__UBA660
+SGB_001679	s__	g__Onthocola_B	f__UBA660
+SGB_001680	s__	g__SIG200	f__UBA660
+SGB_001681	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001682	s__	g__SIG200	f__UBA660
+SGB_001683	s__	g__SIG200	f__UBA660
+SGB_001684	s__CAG-302 sp900543825	g__CAG-302	f__UBA660
+SGB_001685	s__	g__CAG-302	f__UBA660
+SGB_001686	s__	g__CAG-302	f__UBA660
+SGB_001687	s__	g__CAG-302	f__UBA660
+SGB_001688	s__	g__CAG-302	f__UBA660
+SGB_001689	s__	g__CAG-302	f__UBA660
+SGB_001690	s__CAG-302 sp900554615	g__CAG-302	f__UBA660
+SGB_001691	s__	g__CAG-302	f__UBA660
+SGB_001692	s__	g__CAG-302	f__UBA660
+SGB_001693	s__	g__CAG-302	f__UBA660
+SGB_001694	s__RGIG1752 sp934101595	g__RGIG1752	f__UBA660
+SGB_001695	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001696	s__	g__CAG-605	f__UBA660
+SGB_001697	s__UBA6414 sp002438545	g__UBA6414	f__UBA660
+SGB_001698	s__UBA6414 sp934130545	g__UBA6414	f__UBA660
+SGB_001699	s__	g__UBA6414	f__UBA660
+SGB_001700	s__	g__UBA6414	f__UBA660
+SGB_001701	s__	g__RUG705	f__UBA660
+SGB_001702	s__	g__RUG705	f__UBA660
+SGB_001703	s__	g__UMGS2068	f__UBA660
+SGB_001704	s__SIG204 sp934154785	g__SIG204	f__UBA660
+SGB_001705	s__CAG-533 sp934086935	g__CAG-533	f__UBA660
+SGB_001706	s__CAG-533 sp004563275	g__CAG-533	f__UBA660
+SGB_001707	s__	g__CAG-533	f__UBA660
+SGB_001708	s__CAG-533 sp002438065	g__CAG-533	f__UBA660
+SGB_001709	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001710	s__	g__CAG-533	f__UBA660
+SGB_001711	s__CAG-533 sp030525085	g__CAG-533	f__UBA660
+SGB_001712	s__	g__CAG-533	f__UBA660
+SGB_001713	s__UMGS1124 sp934098385	g__UMGS1124	f__UBA660
+SGB_001714	s__	g__UMGS1124	f__UBA660
+SGB_001715	s__	g__UMGS1124	f__UBA660
+SGB_001716	s__	g__CAKORS01	f__UBA660
+SGB_001717	s__CAG-762 sp000432575	g__CAG-762	f__UBA660
+SGB_001718	s__	g__Coprovivens	f__UBA660
+SGB_001719	s__	g__Coprovivens	f__UBA660
+SGB_001720	s__	g__Coprovivens	f__UBA660
+SGB_001721	s__Coprovivens sp944332265	g__Coprovivens	f__UBA660
+SGB_001722	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001723	s__UMGS1613 sp934167485	g__UMGS1613	f__UBA660
+SGB_001724	s__UMGS1613 sp934167485	g__UMGS1613	f__UBA660
+SGB_001725	s__	g__UMGS1613	f__UBA660
+SGB_001726	s__UMGS1613 sp934148845	g__UMGS1613	f__UBA660
+SGB_001727	s__	g__	f__UBA660
+SGB_001728	s__	g__UMGS1613	f__UBA660
+SGB_001729	s__	g__	f__UBA660
+SGB_001730	s__	g__Coprovivens	f__UBA660
+SGB_001731	s__	g__Coprosoma	f__UBA660
+SGB_001732	s__	g__Coprosoma	f__UBA660
+SGB_001733	s__	g__Coprosoma	f__UBA660
+SGB_001734	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001735	s__	g__Coprosoma	f__UBA660
+SGB_001736	s__	g__Coprosoma	f__UBA660
+SGB_001737	s__	g__Coprosoma	f__UBA660
+SGB_001738	s__	g__Coprosoma	f__UBA660
+SGB_001739	s__	g__Coprosoma	f__UBA660
+SGB_001740	s__	g__Coprosoma	f__UBA660
+SGB_001741	s__	g__Coprosoma	f__UBA660
+SGB_001742	s__	g__Coprosoma	f__UBA660
+SGB_001743	s__	g__JALELF01	f__UBA660
+SGB_001744	s__	g__CAJMSU01	f__UBA660
+SGB_001745	s__RUG591 sp934119955	g__RUG591	f__UBA660
+SGB_001746	s__	g__RUG591	f__UBA660
+SGB_001747	s__	g__RUG591	f__UBA660
+SGB_001748	s__	g__CAMNAC01	f__UBA660
+SGB_001749	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001750	s__	g__NHYM01	f__Helicobacteraceae
+SGB_001751	s__	g__NHYM01	f__Helicobacteraceae
+SGB_001752	s__	g__Scybalousia	f__UBA660
+SGB_001753	s__	g__Scybalousia	f__UBA660
+SGB_001754	s__	g__CAJOJO01	f__UBA660
+SGB_001755	s__	g__UMGS995	f__UBA660
+SGB_001756	s__	g__RUG11198	f__UBA660
+SGB_001757	s__	g__RUG11198	f__UBA660
+SGB_001758	s__	g__RUG11198	f__UBA660
+SGB_001759	s__	g__RUG11198	f__UBA660
+SGB_001760	s__	g__RUG11198	f__UBA660
+SGB_001761	s__Faecisoma sp000432255	g__Faecisoma	f__UBA660
+SGB_001762	s__	g__RGIG6178	f__DUOF01
+SGB_001763	s__	g__CALVUJ01	f__DUOF01
+SGB_001764	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001765	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001766	s__	g__RUG13868	f__UBA660
+SGB_001767	s__RGIG3091 sp934155645	g__RGIG3091	f__UBA660
+SGB_001768	s__	g__RGIG3091	f__UBA660
+SGB_001769	s__CAG-710 sp000432595	g__CAG-710	f__UBA660
+SGB_001770	s__	g__CAG-710	f__UBA660
+SGB_001771	s__	g__RUG11788	f__UBA660
+SGB_001772	s__RUG11788 sp015059405	g__RUG11788	f__UBA660
+SGB_001773	s__	g__RUG11788	f__UBA660
+SGB_001774	s__CAKOQQ01 sp934101425	g__CAKOQQ01	f__UBA660
+SGB_001775	s__	g__UMGS1498	f__UBA660
+SGB_001776	s__	g__UMGS1498	f__UBA660
+SGB_001777	s__	g__CAG-433	f__UBA660
+SGB_001778	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001779	s__CAG-433 sp934141145	g__CAG-433	f__UBA660
+SGB_001780	s__CAG-433 sp000433675	g__CAG-433	f__UBA660
+SGB_001781	s__SIG204 sp900544605	g__SIG204	f__UBA660
+SGB_001782	s__	g__SIG204	f__UBA660
+SGB_001783	s__	g__CAG-1193	f__UBA660
+SGB_001784	s__	g__CAG-1193	f__UBA660
+SGB_001785	s__	g__CAG-628	f__UBA660
+SGB_001786	s__CAKOLN01 sp934101625	g__CAKOLN01	f__UBA660
+SGB_001787	s__	g__Aphodocola	f__UBA660
+SGB_001788	s__	g__Aphodocola	f__UBA660
+SGB_001789	s__	g__Aphodocola	f__UBA660
+SGB_001790	s__	g__Aphodocola	f__UBA660
+SGB_001791	s__	g__Aphodocola	f__UBA660
+SGB_001792	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001793	s__Aphodocola sp934141615	g__Aphodocola	f__UBA660
+SGB_001794	s__	g__Aphodocola	f__UBA660
+SGB_001795	s__	g__Aphodocola	f__UBA660
+SGB_001796	s__	g__CAG-1000	f__UBA660
+SGB_001797	s__	g__CAG-1000	f__UBA660
+SGB_001798	s__	g__CAG-1000	f__UBA660
+SGB_001799	s__	g__CAG-1000	f__UBA660
+SGB_001800	s__	g__CAG-1000	f__UBA660
+SGB_001801	s__	g__CAG-1000	f__UBA660
+SGB_001802	s__	g__CAG-1000	f__UBA660
+SGB_001803	s__	g__CAG-1000	f__UBA660
+SGB_001804	s__	g__CAG-1000	f__UBA660
+SGB_001805	s__	g__CAG-1000	f__UBA660
+SGB_001806	s__	g__CAG-1000	f__UBA660
+SGB_001807	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001808	s__CAG-1000 sp934085595	g__CAG-1000	f__UBA660
+SGB_001809	s__	g__Fusobacterium_B	f__Fusobacteriaceae
+SGB_001810	s__	g__Fusobacterium_B	f__Fusobacteriaceae
+SGB_001811	s__	g__Fusobacterium_A	f__Fusobacteriaceae
+SGB_001812	s__	g__Fusobacterium_A	f__Fusobacteriaceae
+SGB_001813	s__	g__	f__Fusobacteriaceae
+SGB_001814	s__Terrisporobacter sp900557165	g__Terrisporobacter	f__Peptostreptococcaceae
+SGB_001815	s__	g__Intestinibacter	f__Peptostreptococcaceae
+SGB_001816	s__	g__Intestinibacter	f__Peptostreptococcaceae
+SGB_001817	s__	g__Intestinibacter	f__Peptostreptococcaceae
+SGB_001818	s__	g__Sarcina	f__Clostridiaceae
+SGB_001819	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001820	s__Sarcina mediterraneense	g__Sarcina	f__Clostridiaceae
+SGB_001821	s__Clostridium_AN bornimense_A	g__Clostridium_AN	f__Clostridiaceae
+SGB_001822	s__Sarcina ventriculi	g__Sarcina	f__Clostridiaceae
+SGB_001823	s__	g__Clostridium	f__Clostridiaceae
+SGB_001824	s__	g__Clostridium	f__Clostridiaceae
+SGB_001825	s__Clostridium sp018918325	g__Clostridium	f__Clostridiaceae
+SGB_001826	s__	g__Clostridium	f__Clostridiaceae
+SGB_001827	s__	g__Clostridium	f__Clostridiaceae
+SGB_001828	s__Clostridium sp900540255	g__Clostridium	f__Clostridiaceae
+SGB_001829	s__	g__Clostridium	f__Clostridiaceae
+SGB_001830	s__Clostridium sp900539375	g__Clostridium	f__Clostridiaceae
+SGB_001831	s__Clostridium sp022785265	g__Clostridium	f__Clostridiaceae
+SGB_001832	s__Prevotella sp945863825	g__Prevotella	f__Bacteroidaceae
+SGB_001833	s__CAG-793 sp000433915	g__CAG-793	f__CAG-508
+SGB_001834	s__	g__Dialister	f__Dialisteraceae
+SGB_001835	s__	g__Dialister	f__Dialisteraceae
+SGB_001836	s__	g__Dialister	f__Dialisteraceae
+SGB_001837	s__Dialister sp934178345	g__Dialister	f__Dialisteraceae
+SGB_001838	s__Dialister sp000434475	g__Dialister	f__Dialisteraceae
+SGB_001839	s__	g__Dialister	f__Dialisteraceae
+SGB_001840	s__	g__Dialister	f__Dialisteraceae
+SGB_001841	s__Dialister sp002297935	g__Dialister	f__Dialisteraceae
+SGB_001842	s__Dialister sp002439665	g__Dialister	f__Dialisteraceae
+SGB_001843	s__	g__	f__CAG-826
+SGB_001844	s__	g__UBA6448	f__UBA660
+SGB_001845	s__Prevotella sp900551275	g__Prevotella	f__Bacteroidaceae
+SGB_001846	s__UBA6448 sp002439555	g__UBA6448	f__UBA660
+SGB_001847	s__	g__UBA6448	f__UBA660
+SGB_001848	s__	g__UBA6448	f__UBA660
+SGB_001849	s__	g__UBA6448	f__UBA660
+SGB_001850	s__	g__UBA7185	f__Peptococcaceae
+SGB_001851	s__CAJLIR01 sp905206805	g__CAJLIR01	f__UBA660
+SGB_001852	s__RUG11241 sp934162285	g__RUG11241	f__UBA660
+SGB_001853	s__	g__RUG11241	f__UBA660
+SGB_001854	s__	g__Anaeroplasma	f__Anaeroplasmataceae
+SGB_001855	s__	g__Anaeroplasma	f__Anaeroplasmataceae
+SGB_001856	s__	g__Anaeroplasma	f__Anaeroplasmataceae
+SGB_001857	s__	g__Anaeroplasma	f__Anaeroplasmataceae
+SGB_001858	s__	g__CAKQDS01	f__Anaeroplasmataceae
+SGB_001859	s__Prevotella sp900546535	g__Prevotella	f__Bacteroidaceae
+SGB_001860	s__	g__	f__Anaeroplasmataceae
+SGB_001861	s__	g__	f__Anaeroplasmataceae
+SGB_001862	s__	g__	f__Anaeroplasmataceae
+SGB_001863	s__	g__	f__Anaeroplasmataceae
+SGB_001864	s__	g__JAEELC01	f__Anaeroplasmataceae
+SGB_001865	s__	g__JAEELC01	f__Anaeroplasmataceae
+SGB_001866	s__	g__JAEELC01	f__Anaeroplasmataceae
+SGB_001867	s__	g__JAEELC01	f__Anaeroplasmataceae
+SGB_001868	s__	g__JAEELC01	f__Anaeroplasmataceae
+SGB_001869	s__	g__JAEELC01	f__Anaeroplasmataceae
+SGB_001870	s__	g__JAEELC01	f__Anaeroplasmataceae
+SGB_001871	s__	g__JAEELC01	f__Anaeroplasmataceae
+SGB_001872	s__	g__	f__Anaeroplasmataceae
+SGB_001873	s__	g__	f__Anaeroplasmataceae
+SGB_001874	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001875	s__	g__UBA3206	f__Anaeroplasmataceae
+SGB_001876	s__	g__UBA3206	f__Anaeroplasmataceae
+SGB_001877	s__	g__UBA3206	f__Anaeroplasmataceae
+SGB_001878	s__	g__UBA3206	f__Anaeroplasmataceae
+SGB_001879	s__	g__CAG-307	f__Anaeroplasmataceae
+SGB_001880	s__	g__CAG-307	f__Anaeroplasmataceae
+SGB_001881	s__	g__	f__CAG-313
+SGB_001882	s__	g__	f__CAG-313
+SGB_001883	s__	g__Tener-01	f__CAG-698
+SGB_001884	s__	g__CAKOMG01	f__CAG-698
+SGB_001885	s__	g__CAG-698	f__CAG-698
+SGB_001886	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001887	s__	g__NHYM01	f__Helicobacteraceae
+SGB_001888	s__	g__CAG-313	f__CAG-313
+SGB_001889	s__CAG-313 sp003539625	g__CAG-313	f__CAG-313
+SGB_001890	s__	g__UMGS75	f__CAG-313
+SGB_001891	s__	g__UMGS75	f__CAG-313
+SGB_001892	s__	g__UMGS75	f__CAG-313
+SGB_001893	s__	g__CALVNN01	f__UBA1242
+SGB_001894	s__	g__UBA7867	f__UBA1242
+SGB_001895	s__Sebaldella termitidis	g__Sebaldella	f__Leptotrichiaceae
+SGB_001896	s__UMGS687 sp934747765	g__UMGS687	f__UBA1242
+SGB_001897	s__	g__	f__DTU072
+SGB_001898	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001899	s__	g__Caccovivens	f__UBA1242
+SGB_001900	s__	g__UBA7862	f__UBA1242
+SGB_001901	s__UBA7862 sp937893125	g__UBA7862	f__UBA1242
+SGB_001902	s__	g__RGIG1681	f__UBA1242
+SGB_001903	s__	g__RGIG1681	f__UBA1242
+SGB_001904	s__	g__Caccovivens	f__UBA1242
+SGB_001905	s__	g__Caccopulliclostridium	f__UBA1242
+SGB_001906	s__	g__UBA7867	f__UBA1242
+SGB_001907	s__UBA7867 sp002405615	g__UBA7867	f__UBA1242
+SGB_001908	s__HGM11367 sp937895935	g__HGM11367	f__UBA1242
+SGB_001909	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001910	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001911	s__	g__HGM11367	f__UBA1242
+SGB_001912	s__UBA7868 sp002501285	g__UBA7868	f__UBA1242
+SGB_001913	s__	g__UMGS1470	f__UBA1242
+SGB_001914	s__	g__UMGS687	f__UBA1242
+SGB_001915	s__	g__	f__UBA1242
+SGB_001916	s__	g__	f__UBA1242
+SGB_001917	s__	g__UBA11490	f__UBA1242
+SGB_001918	s__	g__UMGS687	f__UBA1242
+SGB_001919	s__UMGS687 sp900545735	g__UMGS687	f__UBA1242
+SGB_001920	s__UBA7584 sp002477805	g__UBA7584	f__UBA1242
+SGB_001921	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001922	s__Prevotella sp000436035	g__Prevotella	f__Bacteroidaceae
+SGB_001923	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001924	s__	g__UBA5893	f__UBA1242
+SGB_001925	s__UBA5893 sp945937975	g__UBA5893	f__UBA1242
+SGB_001926	s__UBA5893 sp002431905	g__UBA5893	f__UBA1242
+SGB_001927	s__	g__Caccovivens	f__UBA1242
+SGB_001928	s__Caccovivens sp937907645	g__Caccovivens	f__UBA1242
+SGB_001929	s__UMGS1908 sp900556185	g__UMGS1908	f__UBA1242
+SGB_001930	s__	g__UBA7862	f__UBA1242
+SGB_001931	s__UBA7862 sp002500135	g__UBA7862	f__UBA1242
+SGB_001932	s__	g__UMGS1908	f__UBA1242
+SGB_001933	s__UMGS1908 sp934772525	g__UMGS1908	f__UBA1242
+SGB_001934	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001935	s__	g__UMGS2069	f__UBA1242
+SGB_001936	s__	g__UMGS2069	f__UBA1242
+SGB_001937	s__UMGS1908 sp905187655	g__UMGS1908	f__UBA1242
+SGB_001938	s__	g__UMGS1908	f__UBA1242
+SGB_001939	s__	g__CAKVOD01	f__UBA1242
+SGB_001940	s__Lactobacillus amylovorus	g__Lactobacillus	f__Lactobacillaceae
+SGB_001941	s__	g__DTU089	f__Acutalibacteraceae
+SGB_001942	s__	g__RGIG7067	f__Acutalibacteraceae
+SGB_001943	s__UMGS1491 sp934692675	g__UMGS1491	f__Acutalibacteraceae
+SGB_001944	s__Limosilactobacillus mucosae	g__Limosilactobacillus	f__Lactobacillaceae
+SGB_001945	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001946	s__	g__UMGS1696	f__CAG-272
+SGB_001947	s__	g__UMGS1696	f__CAG-272
+SGB_001948	s__	g__UMGS1696	f__CAG-272
+SGB_001949	s__	g__UMGS1696	f__CAG-272
+SGB_001950	s__	g__UMGS1696	f__CAG-272
+SGB_001951	s__	g__RGIG4608	f__CAG-272
+SGB_001952	s__	g__UMGS1696	f__CAG-272
+SGB_001953	s__	g__Mediterraneibacter	f__Lachnospiraceae
+SGB_001954	s__Treponema_D sp002437725	g__Treponema_D	f__Treponemataceae
+SGB_001955	s__Treponema_D sp002296965	g__Treponema_D	f__Treponemataceae
+SGB_001956	s__	g__Treponema_D	f__Treponemataceae
+SGB_001957	s__Prevotella sp002439605	g__Prevotella	f__Bacteroidaceae
+SGB_001958	s__Treponema_D sp002477955	g__Treponema_D	f__Treponemataceae
+SGB_001959	s__Treponema_D berlinense	g__Treponema_D	f__Treponemataceae
+SGB_001960	s__	g__Treponema_D	f__Treponemataceae
+SGB_001961	s__	g__Treponema_D	f__Treponemataceae
+SGB_001962	s__	g__Treponema_D	f__Treponemataceae
+SGB_001963	s__	g__Treponema_D	f__Treponemataceae
+SGB_001964	s__	g__Treponema_D	f__Treponemataceae
+SGB_001965	s__	g__Treponema_D	f__Treponemataceae
+SGB_001966	s__	g__Treponema_D	f__Treponemataceae
+SGB_001967	s__Treponema_D sp002449305	g__Treponema_D	f__Treponemataceae
+SGB_001968	s__Treponema_D sp945873775	g__Treponema_D	f__Treponemataceae
+SGB_001969	s__Treponema_D sp934725225	g__Treponema_D	f__Treponemataceae
+SGB_001970	s__	g__Treponema_D	f__Treponemataceae
+SGB_001971	s__	g__Treponema_D	f__Treponemataceae
+SGB_001972	s__	g__Treponema_D	f__Treponemataceae
+SGB_001973	s__	g__Treponema_D	f__Treponemataceae
+SGB_001974	s__	g__Treponema_D	f__Treponemataceae
+SGB_001975	s__Treponema_D sp934718065	g__Treponema_D	f__Treponemataceae
+SGB_001976	s__	g__Treponema_D	f__Treponemataceae
+SGB_001977	s__	g__Prevotella	f__Bacteroidaceae
+SGB_001978	s__	g__Treponema_D	f__Treponemataceae
+SGB_001979	s__Treponema_D sp002478955	g__Treponema_D	f__Treponemataceae
+SGB_001980	s__	g__Treponema_D	f__Treponemataceae
+SGB_001981	s__	g__Treponema_D	f__Treponemataceae
+SGB_001982	s__	g__Treponema_D	f__Treponemataceae
+SGB_001983	s__	g__Treponema_D	f__Treponemataceae
+SGB_001984	s__	g__Treponema_D	f__Treponemataceae
+SGB_001985	s__	g__Treponema_D	f__Treponemataceae
+SGB_001986	s__	g__Treponema_D	f__Treponemataceae
+SGB_001987	s__	g__Treponema_D	f__Treponemataceae
+SGB_001988	s__	g__Treponema_D	f__Treponemataceae
+SGB_001989	s__	g__Treponema_D	f__Treponemataceae
+SGB_001990	s__	g__Treponema_D	f__Treponemataceae
+SGB_001991	s__	g__Succinimonas	f__Succinivibrionaceae
+SGB_001992	s__Prevotella sp002451555	g__Prevotella	f__Bacteroidaceae
+SGB_001993	s__Lactiplantibacillus plantarum	g__Lactiplantibacillus	f__Lactobacillaceae
+SGB_001994	s__	g__RGIG8597	f__GWE2-31-10
+SGB_001995	s__	g__RGIG8597	f__GWE2-31-10
+SGB_001996	s__	g__	f__Eggerthellaceae
+SGB_001997	s__CAG-568 sp002437105	g__CAG-568	f__CAG-288
+SGB_001998	s__Prevotella sp002440225	g__Prevotella	f__Bacteroidaceae
+SGB_001999	s__Prevotella sp002297965	g__Prevotella	f__Bacteroidaceae
+SGB_002000	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002001	s__	g__Campylobacter_D	f__Campylobacteraceae
+SGB_002002	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002003	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002004	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002005	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002006	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002007	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002008	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002009	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002010	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002011	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002012	s__	g__Enterousia	f__Rs-D84
+SGB_002013	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002014	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002015	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002016	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002017	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002018	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002019	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002020	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002021	s__Prevotella sp002490315	g__Prevotella	f__Bacteroidaceae
+SGB_002022	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002023	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002024	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002025	s__Enterousia sp934255455	g__Enterousia	f__Rs-D84
+SGB_002026	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002027	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002028	s__Prevotella sp002437565	g__Prevotella	f__Bacteroidaceae
+SGB_002029	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002030	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002031	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002032	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002033	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002034	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002035	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002036	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002037	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002038	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002039	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002040	s__	g__Enterousia	f__Rs-D84
+SGB_002041	s__Enterousia sp030531915	g__Enterousia	f__Rs-D84
+SGB_002042	s__Enterousia sp002437665	g__Enterousia	f__Rs-D84
+SGB_002043	s__Prevotella sp002437115	g__Prevotella	f__Bacteroidaceae
+SGB_002044	s__Prevotella sp002437285	g__Prevotella	f__Bacteroidaceae
+SGB_002045	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002046	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002047	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002048	s__Prevotella faecis	g__Prevotella	f__Bacteroidaceae
+SGB_002049	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002050	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002051	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002052	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002053	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002054	s__	g__CAKVLS01	f__UBA1242
+SGB_002055	s__Prevotella sp900556825	g__Prevotella	f__Bacteroidaceae
+SGB_002056	s__UBA4372 sp019420585	g__UBA4372	f__Bacteroidaceae
+SGB_002057	s__	g__UBA4372	f__Bacteroidaceae
+SGB_002058	s__	g__UBA4372	f__Bacteroidaceae
+SGB_002059	s__	g__UBA4372	f__Bacteroidaceae
+SGB_002060	s__UBA4372 sp002316015	g__UBA4372	f__Bacteroidaceae
+SGB_002061	s__UBA4372 sp900543815	g__UBA4372	f__Bacteroidaceae
+SGB_002062	s__UBA4372 sp934394435	g__UBA4372	f__Bacteroidaceae
+SGB_002063	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002064	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002065	s__	g__CAKVLS01	f__UBA1242
+SGB_002066	s__	g__Nanoperiomorbus	f__Nanoperiomorbaceae
+SGB_002067	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002068	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002069	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002070	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002071	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002072	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002073	s__Alloprevotella sp002431845	g__Alloprevotella	f__Bacteroidaceae
+SGB_002074	s__Alloprevotella sp937898715	g__Alloprevotella	f__Bacteroidaceae
+SGB_002075	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002076	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002077	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002078	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002079	s__	g__Gemella	f__Gemellaceae
+SGB_002080	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002081	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002082	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002083	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002084	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002085	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002086	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002087	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002088	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002089	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002090	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002091	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002092	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002093	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002094	s__	g__UBA7584	f__UBA1242
+SGB_002095	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002096	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002097	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002098	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002099	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002100	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002101	s__	g__UBA6382	f__Bacteroidaceae
+SGB_002102	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002103	s__Prevotella sp900543975	g__Prevotella	f__Bacteroidaceae
+SGB_002104	s__Prevotella sp017430675	g__Prevotella	f__Bacteroidaceae
+SGB_002105	s__	g__Amedibacterium	f__Erysipelotrichaceae
+SGB_002106	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002107	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002108	s__Prevotella sp000436915	g__Prevotella	f__Bacteroidaceae
+SGB_002109	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002110	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002111	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002112	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002113	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002114	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002115	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002116	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002117	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002118	s__	g__UBA7488	f__UBA3637
+SGB_002119	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002120	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002121	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002122	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002123	s__Prevotella sp002251295	g__Prevotella	f__Bacteroidaceae
+SGB_002124	s__Prevotella sp002479145	g__Prevotella	f__Bacteroidaceae
+SGB_002125	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002126	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002127	s__Prevotella sp900322035	g__Prevotella	f__Bacteroidaceae
+SGB_002128	s__Prevotella sp937907705	g__Prevotella	f__Bacteroidaceae
+SGB_002129	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002130	s__	g__Dyadobacter	f__Spirosomataceae
+SGB_002131	s__	g__UBA4372	f__Bacteroidaceae
+SGB_002132	s__	g__UBA6398	f__Bacteroidaceae
+SGB_002133	s__SIG710 sp934385225	g__SIG710	f__CAG-272
+SGB_002134	s__	g__UBA6398	f__Bacteroidaceae
+SGB_002135	s__	g__UBA6398	f__Bacteroidaceae
+SGB_002136	s__	g__UBA6398	f__Bacteroidaceae
+SGB_002137	s__	g__UBA6398	f__Bacteroidaceae
+SGB_002138	s__UBA6398 sp003150315	g__UBA6398	f__Bacteroidaceae
+SGB_002139	s__UBA6398 sp002437495	g__UBA6398	f__Bacteroidaceae
+SGB_002140	s__UBA6398 sp002451695	g__UBA6398	f__Bacteroidaceae
+SGB_002141	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002142	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002143	s__CAZU01 sp934271465	g__CAZU01	f__CAG-239
+SGB_002144	s__	g__UBA6398	f__Bacteroidaceae
+SGB_002145	s__	g__UBA6398	f__Bacteroidaceae
+SGB_002146	s__	g__Alloprevotella	f__Bacteroidaceae
+SGB_002147	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002148	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002149	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002150	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002151	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002152	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002153	s__	g__Prevotella	f__Bacteroidaceae
+SGB_002154	s__	g__UBA1786	f__Bacteroidaceae
+SGB_002155	s__	g__CAZU01	f__CAG-239
+SGB_002156	s__	g__UBA1786	f__Bacteroidaceae
+SGB_002157	s__	g__UBA1786	f__Bacteroidaceae
+SGB_002158	s__	g__UBA4334	f__Bacteroidaceae
+SGB_002159	s__	g__UBA1723	f__Paludibacteraceae
+SGB_002160	s__	g__UBA1723	f__Paludibacteraceae
+SGB_002161	s__Bacteroides fragilis	g__Bacteroides	f__Bacteroidaceae
+SGB_002162	s__	g__Acutalibacter	f__Acutalibacteraceae
+SGB_002163	s__	g__Phil12	f__P3
+SGB_002164	s__	g__UBA3839	f__Bacteroidaceae
+SGB_002165	s__	g__	f__Bacteroidaceae
+SGB_002166	s__	g__CAZU01	f__CAG-239
+SGB_002167	s__	g__Odoribacter	f__Marinifilaceae
+SGB_002168	s__Odoribacter massiliensis	g__Odoribacter	f__Marinifilaceae
+SGB_002169	s__Odoribacter sp900762515	g__Odoribacter	f__Marinifilaceae
+SGB_002170	s__	g__UBA6382	f__Bacteroidaceae
+SGB_002171	s__	g__Fimadaptatus	f__Aristaeellaceae
+SGB_002172	s__	g__Fimadaptatus	f__Aristaeellaceae
+SGB_002173	s__	g__Phocaeicola	f__Bacteroidaceae
+SGB_002174	s__	g__Enterocola	f__Paludibacteraceae
+SGB_002175	s__	g__UBA5399	f__Christensenellaceae
+SGB_002176	s__	g__JAJDJB01	f__Synergistaceae
+SGB_002177	s__	g__JAJDJB01	f__Synergistaceae
+SGB_002178	s__	g__CAZU01	f__CAG-239
+SGB_002179	s__Bacteroides intestinigallinarum	g__Bacteroides	f__Bacteroidaceae
+SGB_002180	s__Bacteroides sp902362375	g__Bacteroides	f__Bacteroidaceae
+SGB_002181	s__Bacteroides caccae	g__Bacteroides	f__Bacteroidaceae
+SGB_002182	s__Bacteroides faecis	g__Bacteroides	f__Bacteroidaceae
+SGB_002183	s__	g__Bacteroides	f__Bacteroidaceae
+SGB_002184	s__	g__Chryseobacterium	f__Weeksellaceae
+SGB_002185	s__	g__Chryseobacterium	f__Weeksellaceae
+SGB_002186	s__Phocaeicola faecalis	g__Phocaeicola	f__Bacteroidaceae
+SGB_002187	s__Phocaeicola dorei	g__Phocaeicola	f__Bacteroidaceae
+SGB_002188	s__	g__Phocaeicola	f__Bacteroidaceae
+SGB_002189	s__	g__Alistipes	f__Rikenellaceae
+SGB_002190	s__CAJLXD01 sp905210515	g__CAJLXD01	f__CAG-239
+SGB_002191	s__Avelusimicrobium sp002329395	g__Avelusimicrobium	f__Elusimicrobiaceae
+SGB_002192	s__Alistipes sp001941065	g__Alistipes	f__Rikenellaceae
+SGB_002193	s__Alistipes shahii	g__Alistipes	f__Rikenellaceae
+SGB_002194	s__Alistipes sp021204515	g__Alistipes	f__Rikenellaceae
+SGB_002195	s__Alistipes onderdonkii	g__Alistipes	f__Rikenellaceae
+SGB_002196	s__	g__Tidjanibacter	f__Rikenellaceae
+SGB_002197	s__	g__Tidjanibacter	f__Rikenellaceae
+SGB_002198	s__Tidjanibacter inops	g__Tidjanibacter	f__Rikenellaceae
+SGB_002199	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002200	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002201	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002202	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002203	s__	g__CAJLXD01	f__CAG-239
+SGB_002204	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002205	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002206	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002207	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002208	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002209	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002210	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002211	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002212	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002213	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002214	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002215	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002216	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002217	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002218	s__	g__W3P20-009	f__Marinilabiliaceae
+SGB_002219	s__CAZU01 sp000432275	g__CAZU01	f__CAG-239
+SGB_002220	s__	g__RF16	f__Paludibacteraceae
+SGB_002221	s__	g__RF16	f__Paludibacteraceae
+SGB_002222	s__	g__RF16	f__Paludibacteraceae
+SGB_002223	s__	g__RF16	f__Paludibacteraceae
+SGB_002224	s__	g__RF16	f__Paludibacteraceae
+SGB_002225	s__RF16 sp002477945	g__RF16	f__Paludibacteraceae
+SGB_002226	s__	g__RF16	f__Paludibacteraceae
+SGB_002227	s__RF16 sp900556095	g__RF16	f__Paludibacteraceae
+SGB_002228	s__RF16 sp002387325	g__RF16	f__Paludibacteraceae
+SGB_002229	s__RF16 sp002452095	g__RF16	f__Paludibacteraceae
+SGB_002230	s__	g__RF16	f__Paludibacteraceae
+SGB_002231	s__RF16 sp002440265	g__RF16	f__Paludibacteraceae
+SGB_002232	s__RF16 sp002479035	g__RF16	f__Paludibacteraceae
+SGB_002233	s__	g__RF16	f__Paludibacteraceae
+SGB_002234	s__	g__RF16	f__Paludibacteraceae
+SGB_002235	s__	g__CAZU01	f__CAG-239
+SGB_002236	s__	g__RF16	f__Paludibacteraceae
+SGB_002237	s__	g__RF16	f__Paludibacteraceae
+SGB_002238	s__	g__RF16	f__Paludibacteraceae
+SGB_002239	s__	g__RF16	f__Paludibacteraceae
+SGB_002240	s__	g__RF16	f__Paludibacteraceae
+SGB_002241	s__	g__RF16	f__Paludibacteraceae
+SGB_002242	s__	g__RF16	f__Paludibacteraceae
+SGB_002243	s__	g__RF16	f__Paludibacteraceae
+SGB_002244	s__	g__RF16	f__Paludibacteraceae
+SGB_002245	s__	g__RF16	f__Paludibacteraceae
+SGB_002246	s__	g__RF16	f__Paludibacteraceae
+SGB_002247	s__	g__RF16	f__Paludibacteraceae
+SGB_002248	s__	g__RF16	f__Paludibacteraceae
+SGB_002249	s__	g__RF16	f__Paludibacteraceae
+SGB_002250	s__	g__RF16	f__Paludibacteraceae
+SGB_002251	s__	g__CAZU01	f__CAG-239
+SGB_002252	s__	g__RF16	f__Paludibacteraceae
+SGB_002253	s__	g__RF16	f__Paludibacteraceae
+SGB_002254	s__	g__RF16	f__Paludibacteraceae
+SGB_002255	s__Dysgonomonas sp002482385	g__Dysgonomonas	f__Dysgonomonadaceae
+SGB_002256	s__	g__UBA1757	f__UBA1402
+SGB_002257	s__Parabacteroides distasonis	g__Parabacteroides	f__Tannerellaceae
+SGB_002258	s__Parabacteroides timonensis	g__Parabacteroides	f__Tannerellaceae
+SGB_002259	s__Parabacteroides gordonii	g__Parabacteroides	f__Tannerellaceae
+SGB_002260	s__Parabacteroides segnis	g__Parabacteroides	f__Tannerellaceae
+SGB_002261	s__	g__SFTJ01	f__Muribaculaceae
+SGB_002262	s__	g__RGIG4576	f__Muribaculaceae
+SGB_002263	s__	g__Dyadobacter	f__Spirosomataceae
+SGB_002264	s__	g__RUG410	f__CAG-239
+SGB_002265	s__	g__RUG410	f__CAG-239
+SGB_002266	s__RUG410 sp934271715	g__RUG410	f__CAG-239
+SGB_002267	s__	g__RUG410	f__CAG-239
+SGB_002268	s__	g__Dyadobacter	f__Spirosomataceae
+SGB_002269	s__	g__Paramuribaculum	f__Muribaculaceae
+SGB_002270	s__	g__Phocaeicola	f__Bacteroidaceae
+SGB_002271	s__	g__Phocaeicola	f__Bacteroidaceae
+SGB_002272	s__Sodaliphilus sp004557565	g__Sodaliphilus	f__Muribaculaceae
+SGB_002273	s__	g__Sodaliphilus	f__Muribaculaceae
+SGB_002274	s__Sodaliphilus sp002476625	g__Sodaliphilus	f__Muribaculaceae
+SGB_002275	s__	g__Sodaliphilus	f__Muribaculaceae
+SGB_002276	s__	g__Sodaliphilus	f__Muribaculaceae
+SGB_002277	s__	g__Sodaliphilus	f__Muribaculaceae
+SGB_002278	s__	g__Sodaliphilus	f__Muribaculaceae
+SGB_002279	s__	g__RUG410	f__CAG-239
+SGB_002280	s__	g__RUG410	f__CAG-239
+SGB_002281	s__	g__Sodaliphilus	f__Muribaculaceae
+SGB_002282	s__	g__Parabacteroides	f__Tannerellaceae
+SGB_002283	s__	g__Parabacteroides	f__Tannerellaceae
+SGB_002284	s__	g__Parabacteroides	f__Tannerellaceae
+SGB_002285	s__	g__Parabacteroides	f__Tannerellaceae
+SGB_002286	s__	g__Parabacteroides	f__Tannerellaceae
+SGB_002287	s__Parabacteroides sp022775005	g__Parabacteroides	f__Tannerellaceae
+SGB_002288	s__	g__CAG-873	f__Muribaculaceae
+SGB_002289	s__	g__CAG-873	f__Muribaculaceae
+SGB_002290	s__CAG-873 sp900554265	g__CAG-873	f__Muribaculaceae
+SGB_002291	s__	g__CAG-873	f__Muribaculaceae
+SGB_002292	s__	g__CAG-873	f__Muribaculaceae
+SGB_002293	s__	g__CAKQTH01	f__CAG-239
+SGB_002294	s__CAG-873 sp002478045	g__CAG-873	f__Muribaculaceae
+SGB_002295	s__CAG-873 sp001701165	g__CAG-873	f__Muribaculaceae
+SGB_002296	s__	g__CAG-873	f__Muribaculaceae
+SGB_002297	s__CAG-873 sp004553485	g__CAG-873	f__Muribaculaceae
+SGB_002298	s__	g__CAG-873	f__Muribaculaceae
+SGB_002299	s__	g__CAG-873	f__Muribaculaceae
+SGB_002300	s__	g__CAG-873	f__Muribaculaceae
+SGB_002301	s__	g__Duncaniella	f__Muribaculaceae
+SGB_002302	s__	g__Amulumruptor	f__Muribaculaceae
+SGB_002303	s__	g__Amulumruptor	f__Muribaculaceae
+SGB_002304	s__	g__JAGBWK01	f__Muribaculaceae
+SGB_002305	s__	g__JAGBWK01	f__Muribaculaceae
+SGB_002306	s__	g__JAFUYI01	f__CAG-239
+SGB_002307	s__	g__Lepagella	f__Muribaculaceae
+SGB_002308	s__Lepagella sp002361235	g__Lepagella	f__Muribaculaceae
+SGB_002309	s__	g__Parabacteroides	f__Tannerellaceae
+SGB_002310	s__Parabacteroides johnsonii	g__Parabacteroides	f__Tannerellaceae
+SGB_002311	s__Parabacteroides sp019417325	g__Parabacteroides	f__Tannerellaceae
+SGB_002312	s__	g__CALZFJ01	f__Muribaculaceae
+SGB_002313	s__	g__CALZFJ01	f__Muribaculaceae
+SGB_002314	s__Rikenella microfusus	g__Rikenella	f__Rikenellaceae
+SGB_002315	s__	g__Limisoma	f__Muribaculaceae
+SGB_002316	s__	g__Limisoma	f__Muribaculaceae
+SGB_002317	s__JAFUYI01 sp900762565	g__JAFUYI01	f__CAG-239
+SGB_002318	s__	g__Limisoma	f__Muribaculaceae
+SGB_002319	s__Limisoma sp000437795	g__Limisoma	f__Muribaculaceae
+SGB_002320	s__	g__CALZFJ01	f__Muribaculaceae
+SGB_002321	s__	g__CALZFJ01	f__Muribaculaceae
+SGB_002322	s__	g__CAJUPY01	f__Muribaculaceae
+SGB_002323	s__	g__UBA7173	f__Muribaculaceae
+SGB_002324	s__	g__UBA7173	f__Muribaculaceae
+SGB_002325	s__	g__UBA7173	f__Muribaculaceae
+SGB_002326	s__	g__Limisoma	f__Muribaculaceae
+SGB_002327	s__	g__JAJPXC01	f__Muribaculaceae
+SGB_002328	s__	g__JAJPXC01	f__Muribaculaceae
+SGB_002329	s__	g__WRDF01	f__Rikenellaceae
+SGB_002330	s__	g__JAFUYI01	f__CAG-239
+SGB_002331	s__Avelusimicrobium sp002432025	g__Avelusimicrobium	f__Elusimicrobiaceae
+SGB_002332	s__	g__Avelusimicrobium	f__Elusimicrobiaceae
+SGB_002333	s__UBA7173 sp900546835	g__UBA7173	f__Muribaculaceae
+SGB_002334	s__	g__Pyramidobacter	f__Dethiosulfovibrionaceae
+SGB_002335	s__	g__Pyramidobacter	f__Dethiosulfovibrionaceae
+SGB_002336	s__	g__Pyramidobacter	f__Dethiosulfovibrionaceae
+SGB_002337	s__	g__UBA1181	f__Paludibacteraceae
+SGB_002338	s__	g__UBA1181	f__Paludibacteraceae
+SGB_002339	s__	g__UBA1181	f__Paludibacteraceae
+SGB_002340	s__	g__UBA1181	f__Paludibacteraceae
+SGB_002341	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002342	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002343	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002344	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002345	s__CAAFZY01 sp900767645	g__CAAFZY01	f__CAG-239
+SGB_002346	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002347	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002348	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002349	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002350	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002351	s__	g__W0P28-013	f__Paludibacteraceae
+SGB_002352	s__	g__Egerieousia	f__UBA932
+SGB_002353	s__	g__Egerieousia	f__UBA932
+SGB_002354	s__	g__Egerieousia	f__UBA932
+SGB_002355	s__	g__Egerieousia	f__UBA932
+SGB_002356	s__Cryptobacteroides sp900760425	g__Cryptobacteroides	f__UBA932
+SGB_002357	s__Limimorpha sp947164955	g__Limimorpha	f__F082
+SGB_002358	s__	g__CALZFJ01	f__Muribaculaceae
+SGB_002359	s__	g__CALZFJ01	f__Muribaculaceae
+SGB_002360	s__	g__CAAFZY01	f__CAG-239
+SGB_002361	s__	g__CALZFJ01	f__Muribaculaceae
+SGB_002362	s__Bacteroides laotingensis	g__Bacteroides	f__Bacteroidaceae
+SGB_002363	s__Bacteroides clarus	g__Bacteroides	f__Bacteroidaceae
+SGB_002364	s__Bacteroides eggerthii	g__Bacteroides	f__Bacteroidaceae
+SGB_002365	s__Bacteroides cutis	g__Bacteroides	f__Bacteroidaceae
+SGB_002366	s__Bacteroides uniformis	g__Bacteroides	f__Bacteroidaceae
+SGB_002367	s__Bacteroides fluxus	g__Bacteroides	f__Bacteroidaceae
+SGB_002368	s__Bacteroides helcogenes	g__Bacteroides	f__Bacteroidaceae
+SGB_002369	s__Bacteroides sp900557355	g__Bacteroides	f__Bacteroidaceae
+SGB_002370	s__Alloprevotella sp902477365	g__Alloprevotella	f__Bacteroidaceae
+SGB_002371	s__	g__RUG410	f__CAG-239
+SGB_002372	s__	g__QVMH01	f__Paludibacteraceae
+SGB_002373	s__	g__Aphodosoma	f__Paludibacteraceae
+SGB_002374	s__UBA2834 sp004561445	g__UBA2834	f__Nanosyncoccaceae
+SGB_002375	s__	g__UBA2834	f__Nanosyncoccaceae
+SGB_002376	s__	g__UBA2834	f__Nanosyncoccaceae
+SGB_002377	s__	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002378	s__	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002379	s__	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002380	s__	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002381	s__	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002382	s__	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002383	s__	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002384	s__	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002385	s__Pseudomonas_E sp016650635	g__Pseudomonas_E	f__Pseudomonadaceae
+SGB_002386	s__	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002387	s__Nanosyncoccus sp934700415	g__Nanosyncoccus	f__Nanosyncoccaceae
+SGB_002388	s__Escherichia coli	g__Escherichia	f__Enterobacteriaceae
+SGB_002389	s__Escherichia marmotae	g__Escherichia	f__Enterobacteriaceae
+SGB_002390	s__Citrobacter_A sp019415335	g__Citrobacter_A	f__Enterobacteriaceae
+SGB_002391	s__Enterobacter hormaechei_B	g__Enterobacter	f__Enterobacteriaceae
+SGB_002392	s__	g__Tatumella	f__Enterobacteriaceae
+SGB_002393	s__Serratia marcescens	g__Serratia	f__Enterobacteriaceae
+SGB_002394	s__Serratia surfactantfaciens	g__Serratia	f__Enterobacteriaceae
+SGB_002395	s__	g__Erwinia	f__Enterobacteriaceae
+SGB_002396	s__	g__Pantoea	f__Enterobacteriaceae
+SGB_002397	s__	g__CAKQOE01	f__Anaerovoracaceae
+SGB_002398	s__	g__UBA2903	f__CAG-977
+SGB_002399	s__	g__CAKQOE01	f__Anaerovoracaceae
+SGB_002400	s__	g__CAKQOE01	f__Anaerovoracaceae
+SGB_002401	s__	g__UMGS973	f__Anaerovoracaceae
+SGB_002402	s__	g__UMGS973	f__Anaerovoracaceae
+SGB_002403	s__	g__UMGS973	f__Anaerovoracaceae
+SGB_002404	s__	g__UMGS973	f__Anaerovoracaceae
+SGB_002405	s__	g__UMGS973	f__Anaerovoracaceae
+SGB_002406	s__	g__UMGS973	f__Anaerovoracaceae
+SGB_002407	s__	g__Lentihominibacter	f__Anaerovoracaceae
+SGB_002408	s__	g__Lentihominibacter	f__Anaerovoracaceae
+SGB_002409	s__	g__	f__Anaerovoracaceae
+SGB_002410	s__UBA2903 sp002438565	g__UBA2903	f__CAG-977
+SGB_002411	s__Lentihominibacter sp902495595	g__Lentihominibacter	f__Anaerovoracaceae
+SGB_002412	s__	g__Lentihominibacter	f__Anaerovoracaceae
+SGB_002413	s__	g__Lentihominibacter	f__Anaerovoracaceae
+SGB_002414	s__	g__Emergencia	f__Anaerovoracaceae
+SGB_002415	s__JALEJU01 sp022769485	g__JALEJU01	f__Anaerovoracaceae
+SGB_002416	s__	g__UBA1739	f__Anaerovoracaceae
+SGB_002417	s__Yersinia enterocolitica	g__Yersinia	f__Enterobacteriaceae
+SGB_002418	s__CAG-238 sp002439735	g__CAG-238	f__Anaerovoracaceae
+SGB_002419	s__	g__CAG-238	f__Anaerovoracaceae
+SGB_002420	s__	g__CAG-238	f__Anaerovoracaceae
+SGB_002421	s__	g__CAG-238	f__Anaerovoracaceae
+SGB_002422	s__UBA11549 sp002440235	g__UBA11549	f__CAG-977
+SGB_002423	s__	g__CAG-238	f__Anaerovoracaceae
+SGB_002424	s__	g__CAG-238	f__Anaerovoracaceae
+SGB_002425	s__	g__CAG-238	f__Anaerovoracaceae
+SGB_002426	s__	g__CAG-238	f__Anaerovoracaceae
+SGB_002427	s__	g__Lentihominibacter	f__Anaerovoracaceae
+SGB_002428	s__	g__Gallibacter	f__Anaerovoracaceae
+SGB_002429	s__	g__Emergencia	f__Anaerovoracaceae
+SGB_002430	s__	g__Eubacterium_T	f__Anaerovoracaceae
+SGB_002431	s__	g__Gallibacter	f__Anaerovoracaceae
+SGB_002432	s__	g__Gallibacter	f__Anaerovoracaceae
+SGB_002433	s__	g__UBA11549	f__CAG-977
+SGB_002434	s__UBA11549 sp902777205	g__UBA11549	f__CAG-977
+SGB_002435	s__UBA11549 sp002439085	g__UBA11549	f__CAG-977
+SGB_002436	s__	g__Mogibacterium_A	f__Anaerovoracaceae
+SGB_002437	s__	g__	f__Sphaerochaetaceae
+SGB_002438	s__	g__Dielma	f__Erysipelotrichaceae
+SGB_002439	s__	g__	f__Erysipelotrichaceae
+SGB_002440	s__	g__	f__Erysipelotrichaceae
+SGB_002441	s__	g__Fimisoma	f__Anaerovoracaceae
+SGB_002442	s__	g__Spyradosoma	f__UBA953
+SGB_002443	s__	g__Spyradosoma	f__UBA953
+SGB_002444	s__	g__Spyradosoma	f__UBA953
+SGB_002445	s__	g__Spyradosoma	f__UBA953
+SGB_002446	s__	g__Spyradosoma	f__UBA953
+SGB_002447	s__	g__Spyradosoma	f__UBA953
+SGB_002448	s__UBA11549 sp900550445	g__UBA11549	f__CAG-977
+SGB_002449	s__	g__Thermophilibacter	f__Atopobiaceae
+SGB_002450	s__	g__Slackia	f__Eggerthellaceae
+SGB_002451	s__	g__Scatosoma	f__Borkfalkiaceae
+SGB_002452	s__Spyradenecus sp937892925	g__Spyradenecus	f__UBA1067
+SGB_002453	s__	g__CAKSIW01	f__Monoglobaceae
+SGB_002454	s__	g__RGIG4708	f__UMGS1810
+SGB_002455	s__	g__Qingrenia	f__UMGS1810
+SGB_002456	s__	g__RGIG1988	f__UBA1381
+SGB_002457	s__UBA4716 sp002438865	g__UBA4716	f__UBA1381
+SGB_002458	s__	g__Aphodoplasma	f__UMGS1253
+SGB_002459	s__	g__Agrobacterium	f__Rhizobiaceae
+SGB_002460	s__	g__Avelusimicrobium	f__Elusimicrobiaceae
+SGB_002461	s__	g__CAKSFT01	f__UBA1381
+SGB_002462	s__	g__UMGS1820	f__Monoglobaceae
+SGB_002463	s__	g__UMGS1820	f__Monoglobaceae
+SGB_002464	s__	g__UMGS1820	f__Monoglobaceae
+SGB_002465	s__	g__UMGS1820	f__Monoglobaceae
+SGB_002466	s__	g__	f__Acutalibacteraceae
+SGB_002467	s__	g__UMGS1810	f__UMGS1810
+SGB_002468	s__Fimivicinus sp900544375	g__Fimivicinus	f__Acutalibacteraceae
+SGB_002469	s__	g__	f__Desulfosudaceae
+SGB_002470	s__	g__	f__CAG-239
+SGB_002471	s__	g__Pseudochrobactrum	f__Rhizobiaceae
+SGB_002472	s__	g__Brochothrix	f__Listeriaceae
+SGB_002473	s__	g__Pseudotabrizicola	f__Rhodobacteraceae
+SGB_002474	s__	g__Pseudotabrizicola	f__Rhodobacteraceae
+SGB_002475	s__Enteromonas sp030537155	g__Enteromonas	f__CAG-826
+SGB_002476	s__	g__Rothia	f__Micrococcaceae
+SGB_002477	s__	g__Campylobacter_D	f__Campylobacteraceae
+SGB_002478	s__UBA1756 sp016290715	g__UBA1756	f__WCHB1-69
+SGB_002479	s__Pediococcus pentosaceus	g__Pediococcus	f__Lactobacillaceae
+SGB_002480	s__Enterococcus_B hirae	g__Enterococcus_B	f__Enterococcaceae
+SGB_002481	s__Enterococcus_B thailandicus	g__Enterococcus_B	f__Enterococcaceae
+SGB_002482	s__	g__	f__Fibrobacteraceae
+SGB_002483	s__	g__UBA1765	f__Fibrobacteraceae
+SGB_002484	s__Enterococcus faecalis	g__Enterococcus	f__Enterococcaceae
+SGB_002485	s__Enterococcus dunnyi	g__Enterococcus	f__Enterococcaceae
+SGB_002486	s__Vagococcus_D salmoninarum	g__Vagococcus_D	f__Vagococcaceae
+SGB_002487	s__Carnobacterium maltaromaticum	g__Carnobacterium	f__Carnobacteriaceae
+SGB_002488	s__Lactococcus sp009601055	g__Lactococcus	f__Streptococcaceae
+SGB_002489	s__Lactococcus lactis	g__Lactococcus	f__Streptococcaceae
+SGB_002490	s__Lactococcus garvieae	g__Lactococcus	f__Streptococcaceae
+SGB_002491	s__	g__Streptococcus	f__Streptococcaceae
+SGB_002492	s__	g__Streptococcus	f__Streptococcaceae
+SGB_002493	s__	g__Streptococcus	f__Streptococcaceae
+SGB_002494	s__	g__UBA1765	f__Fibrobacteraceae
+SGB_002495	s__	g__Streptococcus	f__Streptococcaceae
+SGB_002496	s__Streptococcus gallolyticus	g__Streptococcus	f__Streptococcaceae
+SGB_002497	s__	g__Streptococcus	f__Streptococcaceae
+SGB_002498	s__Streptococcus equinus	g__Streptococcus	f__Streptococcaceae
+SGB_002499	s__	g__Cryptobacteroides	f__UBA932
+SGB_002500	s__	g__Cryptobacteroides	f__UBA932
+SGB_002501	s__	g__Cryptobacteroides	f__UBA932
+SGB_002502	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002503	s__	g__	f__Lachnospiraceae
+SGB_002504	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002505	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002506	s__	g__UBA1765	f__Fibrobacteraceae
+SGB_002507	s__	g__	f__Fibrobacteraceae
+SGB_002508	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002509	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002510	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002511	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002512	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002513	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002514	s__	g__RGIG5612	f__Lachnospiraceae
+SGB_002515	s__	g__	f__Selenomonadaceae
+SGB_002516	s__	g__Coproplasma	f__Borkfalkiaceae
+SGB_002517	s__	g__	f__Lachnospiraceae
+SGB_002518	s__	g__UBA1081	f__Acutalibacteraceae
+SGB_002519	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002520	s__	g__UBA6857	f__Acutalibacteraceae
+SGB_002521	s__	g__Avilachnospira	f__Lachnospiraceae
+SGB_002522	s__	g__Avilachnospira	f__Lachnospiraceae
+SGB_002523	s__	g__Avilachnospira	f__Lachnospiraceae
+SGB_002524	s__	g__Avilachnospira	f__Lachnospiraceae
+SGB_002525	s__	g__Avilachnospira	f__Lachnospiraceae
+SGB_002526	s__	g__Alectryocaccobium	f__Lachnospiraceae
+SGB_002527	s__	g__Alectryocaccobium	f__Lachnospiraceae
+SGB_002528	s__	g__Alectryocaccobium	f__Lachnospiraceae
+SGB_002529	s__	g__Alectryocaccobium	f__Lachnospiraceae
+SGB_002530	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002531	s__	g__Alectryocaccobium	f__Lachnospiraceae
+SGB_002532	s__	g__Alectryocaccobium	f__Lachnospiraceae
+SGB_002533	s__	g__MGBC143606	f__Lachnospiraceae
+SGB_002534	s__	g__RGIG8767	f__Lachnospiraceae
+SGB_002535	s__	g__Limousia	f__Acutalibacteraceae
+SGB_002536	s__	g__Limousia	f__Acutalibacteraceae
+SGB_002537	s__	g__Ruminococcus	f__Ruminococcaceae
+SGB_002538	s__	g__Alitiscatomonas	f__Lachnospiraceae
+SGB_002539	s__	g__Choladousia	f__Lachnospiraceae
+SGB_002540	s__	g__Avilachnospira	f__Lachnospiraceae
+SGB_002541	s__UBA2810 sp002351705	g__UBA2810	f__Succinivibrionaceae
+SGB_002542	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002543	s__	g__Laedolimicola	f__Lachnospiraceae
+SGB_002544	s__	g__Laedolimicola	f__Lachnospiraceae
+SGB_002545	s__	g__Ventrisoma	f__Lachnospiraceae
+SGB_002546	s__	g__Alitiscatomonas	f__Lachnospiraceae
+SGB_002547	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002548	s__	g__Chordicoccus	f__Lachnospiraceae
+SGB_002549	s__	g__Muricoprocola	f__Lachnospiraceae
+SGB_002550	s__	g__Limivivens	f__Lachnospiraceae
+SGB_002551	s__	g__Limivivens	f__Lachnospiraceae
+SGB_002552	s__	g__Limivivens	f__Lachnospiraceae
+SGB_002553	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002554	s__	g__Alectryocaccobium	f__Lachnospiraceae
+SGB_002555	s__	g__CAKRHR01	f__Lachnospiraceae
+SGB_002556	s__	g__Eubacterium_I	f__Lachnospiraceae
+SGB_002557	s__	g__UBA11957	f__Lachnospiraceae
+SGB_002558	s__	g__Marvinbryantia	f__Lachnospiraceae
+SGB_002559	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002560	s__	g__Angelakisella	f__Ruminococcaceae
+SGB_002561	s__	g__Angelakisella	f__Ruminococcaceae
+SGB_002562	s__	g__UBA1740	f__CAG-272
+SGB_002563	s__	g__UBA1740	f__CAG-272
+SGB_002564	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002565	s__	g__UBA1740	f__CAG-272
+SGB_002566	s__	g__UMGS1696	f__CAG-272
+SGB_002567	s__	g__Otoolea	f__Lachnospiraceae
+SGB_002568	s__	g__Otoolea	f__Lachnospiraceae
+SGB_002569	s__	g__Choladousia	f__Lachnospiraceae
+SGB_002570	s__	g__Choladousia	f__Lachnospiraceae
+SGB_002571	s__	g__Choladousia	f__Lachnospiraceae
+SGB_002572	s__	g__Choladousia	f__Lachnospiraceae
+SGB_002573	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002574	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002575	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002576	s__RGIG4057 sp945836355	g__RGIG4057	f__Lachnospiraceae
+SGB_002577	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002578	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002579	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002580	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002581	s__	g__	f__UBA9783
+SGB_002582	s__	g__SIG307	f__Lachnospiraceae
+SGB_002583	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002584	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002585	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002586	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002587	s__	g__CAG-488	f__Acutalibacteraceae
+SGB_002588	s__	g__	f__Lachnospiraceae
+SGB_002589	s__	g__	f__Lachnospiraceae
+SGB_002590	s__	g__CAG-510	f__Lachnospiraceae
+SGB_002591	s__CAG-510 sp002432425	g__CAG-510	f__Lachnospiraceae
+SGB_002592	s__	g__CAG-510	f__Lachnospiraceae
+SGB_002593	s__Hallerella sp934700345	g__Hallerella	f__Fibrobacteraceae
+SGB_002594	s__CAG-510 sp945919075	g__CAG-510	f__Lachnospiraceae
+SGB_002595	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002596	s__	g__RGIG8767	f__Lachnospiraceae
+SGB_002597	s__	g__UBA7050	f__Lachnospiraceae
+SGB_002598	s__	g__UBA7050	f__Lachnospiraceae
+SGB_002599	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002600	s__Suilimivivens sp017622575	g__Suilimivivens	f__Lachnospiraceae
+SGB_002601	s__Suilimivivens aceti	g__Suilimivivens	f__Lachnospiraceae
+SGB_002602	s__	g__UBA3282	f__Lachnospiraceae
+SGB_002603	s__UBA3282 sp934385475	g__UBA3282	f__Lachnospiraceae
+SGB_002604	s__	g__UBA3282	f__Lachnospiraceae
+SGB_002605	s__	g__UBA3282	f__Lachnospiraceae
+SGB_002606	s__	g__Hallerella	f__Fibrobacteraceae
+SGB_002607	s__	g__CAG-510	f__Lachnospiraceae
+SGB_002608	s__CAG-510 sp900550475	g__CAG-510	f__Lachnospiraceae
+SGB_002609	s__	g__CAG-510	f__Lachnospiraceae
+SGB_002610	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002611	s__	g__Eubacterium_G	f__Lachnospiraceae
+SGB_002612	s__	g__SIG293	f__Lachnospiraceae
+SGB_002613	s__	g__Caccovivens	f__UBA1242
+SGB_002614	s__Caccovivens sp900753315	g__Caccovivens	f__UBA1242
+SGB_002615	s__	g__Caccovivens	f__UBA1242
+SGB_002616	s__	g__UBA7584	f__UBA1242
+SGB_002617	s__	g__RGIG3528	f__Lachnospiraceae
+SGB_002618	s__	g__	f__Lachnospiraceae
+SGB_002619	s__UBA6382 sp002439755	g__UBA6382	f__Bacteroidaceae
+SGB_002620	s__	g__UBA1258	f__Lachnospiraceae
+SGB_002621	s__	g__UBA1258	f__Lachnospiraceae
+SGB_002622	s__	g__Lachnospira	f__Lachnospiraceae
+SGB_002623	s__	g__Lachnospira	f__Lachnospiraceae
+SGB_002624	s__	g__Lachnospira	f__Lachnospiraceae
+SGB_002625	s__	g__Lachnospira	f__Lachnospiraceae
+SGB_002626	s__Lachnospira sp003451515	g__Lachnospira	f__Lachnospiraceae
+SGB_002627	s__	g__Lachnospira	f__Lachnospiraceae
+SGB_002628	s__	g__Lachnospira	f__Lachnospiraceae
+SGB_002629	s__	g__Lachnospira	f__Lachnospiraceae
+SGB_002630	s__Lachnospira sp002435585	g__Lachnospira	f__Lachnospiraceae
+SGB_002631	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002632	s__Suilimivivens sp000436115	g__Suilimivivens	f__Lachnospiraceae
+SGB_002633	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002634	s__	g__UBA1752	f__CAG-382
+SGB_002635	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002636	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002637	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002638	s__Suilimivivens sp021628825	g__Suilimivivens	f__Lachnospiraceae
+SGB_002639	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002640	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002641	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002642	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002643	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002644	s__	g__Suilimivivens	f__Lachnospiraceae
+SGB_002645	s__Suilimivivens sp030526045	g__Suilimivivens	f__Lachnospiraceae
+SGB_002646	s__Suilimivivens sp018384375	g__Suilimivivens	f__Lachnospiraceae
+SGB_002647	s__VSOB01 sp946061355	g__VSOB01	f__Lachnospiraceae
+SGB_002648	s__	g__VSOB01	f__Lachnospiraceae
+SGB_002649	s__	g__VSOB01	f__Lachnospiraceae
+SGB_002650	s__	g__VSOB01	f__Lachnospiraceae
+SGB_002651	s__UBA1752 sp900554405	g__UBA1752	f__CAG-382
+SGB_002652	s__	g__SY8519	f__Lachnospiraceae
+SGB_002653	s__	g__COE1	f__Lachnospiraceae
+SGB_002654	s__	g__	f__Lachnospiraceae
+SGB_002655	s__	g__	f__Lachnospiraceae
+SGB_002656	s__	g__Ruminococcus_G	f__Lachnospiraceae
+SGB_002657	s__UMGS775 sp900545325	g__UMGS775	f__Borkfalkiaceae
+SGB_002658	s__	g__Pararoseburia	f__Lachnospiraceae
+SGB_002659	s__	g__UBA1201	f__Lachnospiraceae
+SGB_002660	s__	g__RUG14243	f__Lachnospiraceae
+SGB_002661	s__	g__RUG14243	f__Lachnospiraceae
+SGB_002662	s__	g__	f__Lachnospiraceae
+SGB_002663	s__Cryptobacteroides sp002438635	g__Cryptobacteroides	f__UBA932
+SGB_002664	s__	g__Eubacterium_S	f__Lachnospiraceae
+SGB_002665	s__CAG-882 sp000435595	g__CAG-882	f__Lachnospiraceae
+SGB_002666	s__UBA2882 sp945919795	g__UBA2882	f__Lachnospiraceae
+SGB_002667	s__UBA2882 sp900549665	g__UBA2882	f__Lachnospiraceae
+SGB_002668	s__UBA2882 sp900317505	g__UBA2882	f__Lachnospiraceae
+SGB_002669	s__CAG-194 sp002441865	g__CAG-194	f__Lachnospiraceae
+SGB_002670	s__CAG-194 sp000432915	g__CAG-194	f__Lachnospiraceae
+SGB_002671	s__UBA2882 sp017936785	g__UBA2882	f__Lachnospiraceae
+SGB_002672	s__	g__Ruminococcus_G	f__Lachnospiraceae
+SGB_002673	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002674	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002675	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002676	s__	g__Cryptobacteroides	f__UBA932
+SGB_002677	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002678	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002679	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002680	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002681	s__	g__Butyrivibrio_A	f__Lachnospiraceae
+SGB_002682	s__	g__Butyrivibrio_A	f__Lachnospiraceae
+SGB_002683	s__	g__Butyrivibrio_A	f__Lachnospiraceae
+SGB_002684	s__	g__UBA11774	f__Lachnospiraceae
+SGB_002685	s__	g__Falcatimonas	f__Lachnospiraceae
+SGB_002686	s__	g__Coprococcus_A	f__Lachnospiraceae
+SGB_002687	s__	g__COE1	f__Lachnospiraceae
+SGB_002688	s__	g__Cryptobacteroides	f__UBA932
+SGB_002689	s__	g__COE1	f__Lachnospiraceae
+SGB_002690	s__COE1 sp900753305	g__COE1	f__Lachnospiraceae
+SGB_002691	s__	g__COE1	f__Lachnospiraceae
+SGB_002692	s__	g__Pseudobutyrivibrio	f__Lachnospiraceae
+SGB_002693	s__	g__Pseudobutyrivibrio	f__Lachnospiraceae
+SGB_002694	s__	g__Pseudobutyrivibrio	f__Lachnospiraceae
+SGB_002695	s__	g__FD2005	f__Lachnospiraceae
+SGB_002696	s__	g__W0P33-017	f__Lachnospiraceae
+SGB_002697	s__W0P33-017 sp934320655	g__W0P33-017	f__Lachnospiraceae
+SGB_002698	s__	g__W0P33-017	f__Lachnospiraceae
+SGB_002699	s__	g__W0P33-017	f__Lachnospiraceae
+SGB_002700	s__	g__Cryptobacteroides	f__UBA932
+SGB_002701	s__	g__SIG427	f__SIG427
+SGB_002702	s__	g__Agathobacter	f__Lachnospiraceae
+SGB_002703	s__Agathobacter sp029008875	g__Agathobacter	f__Lachnospiraceae
+SGB_002704	s__Agathobacter sp002474415	g__Agathobacter	f__Lachnospiraceae
+SGB_002705	s__	g__Agathobacter	f__Lachnospiraceae
+SGB_002706	s__	g__Agathobacter	f__Lachnospiraceae
+SGB_002707	s__	g__Agathobacter	f__Lachnospiraceae
+SGB_002708	s__Agathobacter sp900317585	g__Agathobacter	f__Lachnospiraceae
+SGB_002709	s__	g__Agathobacter	f__Lachnospiraceae
+SGB_002710	s__	g__Oliverpabstia	f__Lachnospiraceae
+SGB_002711	s__Petralouisia sp012519695	g__Petralouisia	f__Lachnospiraceae
+SGB_002712	s__	g__Cryptobacteroides	f__UBA932
+SGB_002713	s__	g__Telluria	f__Burkholderiaceae
+SGB_002714	s__Roseburia_D sp900771955	g__Roseburia_D	f__Lachnospiraceae
+SGB_002715	s__Roseburia_D yibonii	g__Roseburia_D	f__Lachnospiraceae
+SGB_002716	s__	g__Roseburia_D	f__Lachnospiraceae
+SGB_002717	s__	g__Roseburia	f__Lachnospiraceae
+SGB_002718	s__Roseburia_A porci	g__Roseburia_A	f__Lachnospiraceae
+SGB_002719	s__	g__Choladousia	f__Lachnospiraceae
+SGB_002720	s__	g__CAG-411	f__Lachnospiraceae
+SGB_002721	s__	g__CAG-411	f__Lachnospiraceae
+SGB_002722	s__	g__JAFRXK01	f__Lachnospiraceae
+SGB_002723	s__	g__Roseburia_B	f__Lachnospiraceae
+SGB_002724	s__	g__Anaerobutyricum	f__Lachnospiraceae
+SGB_002725	s__	g__Cryptobacteroides	f__UBA932
+SGB_002726	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002727	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002728	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002729	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002730	s__	g__CAG-510	f__Lachnospiraceae
+SGB_002731	s__	g__Alectryocaccobium	f__Lachnospiraceae
+SGB_002732	s__	g__CAG-303	f__Lachnospiraceae
+SGB_002733	s__TWA4 sp902496125	g__TWA4	f__Lachnospiraceae
+SGB_002734	s__	g__Blautia	f__Lachnospiraceae
+SGB_002735	s__	g__Brotonthovivens	f__Lachnospiraceae
+SGB_002736	s__	g__Cryptobacteroides	f__UBA932
+SGB_002737	s__	g__Cryptobacteroides	f__UBA932
+SGB_002738	s__	g__Cryptobacteroides	f__UBA932
+SGB_002739	s__Pararoseburia sp022768745	g__Pararoseburia	f__Lachnospiraceae
+SGB_002740	s__	g__Pararoseburia	f__Lachnospiraceae
+SGB_002741	s__	g__Merdiplasma	f__Lachnospiraceae
+SGB_002742	s__	g__	f__Lachnospiraceae
+SGB_002743	s__Avimicrobium sp900761965	g__Avimicrobium	f__Ruminococcaceae
+SGB_002744	s__	g__Hominifimenecus	f__Lachnospiraceae
+SGB_002745	s__	g__Hominifimenecus	f__Lachnospiraceae
+SGB_002746	s__	g__Mediterraneibacter	f__Lachnospiraceae
+SGB_002747	s__	g__Mediterraneibacter	f__Lachnospiraceae
+SGB_002748	s__	g__CHH4-2	f__Lachnospiraceae
+SGB_002749	s__Cryptobacteroides sp002451795	g__Cryptobacteroides	f__UBA932
+SGB_002750	s__Sellimonas intestinalis	g__Sellimonas	f__Lachnospiraceae
+SGB_002751	s__	g__Coprococcus	f__Lachnospiraceae
+SGB_002752	s__	g__Coprococcus	f__Lachnospiraceae
+SGB_002753	s__	g__Coprococcus	f__Lachnospiraceae
+SGB_002754	s__	g__Coprococcus	f__Lachnospiraceae
+SGB_002755	s__	g__Coprococcus	f__Lachnospiraceae
+SGB_002756	s__	g__Coprococcus	f__Lachnospiraceae
+SGB_002757	s__Coprococcus aceti	g__Coprococcus	f__Lachnospiraceae
+SGB_002758	s__Coprococcus sp934247115	g__Coprococcus	f__Lachnospiraceae
+SGB_002759	s__	g__RGIG8607	f__Lachnospiraceae
+SGB_002760	s__Wujia sp002476495	g__Wujia	f__Lachnospiraceae
+SGB_002761	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002762	s__	g__	f__CAG-274
+SGB_002763	s__CALWRD01 sp902495025	g__CALWRD01	f__CAG-274
+SGB_002764	s__	g__Cryptobacteroides	f__UBA932
+SGB_002765	s__	g__Cryptobacteroides	f__UBA932
+SGB_002766	s__	g__Wujia	f__Lachnospiraceae
+SGB_002767	s__Wujia sp002431865	g__Wujia	f__Lachnospiraceae
+SGB_002768	s__	g__Wujia	f__Lachnospiraceae
+SGB_002769	s__	g__Wujia	f__Lachnospiraceae
+SGB_002770	s__	g__CAG-632	f__Lachnospiraceae
+SGB_002771	s__CAG-632 sp002406015	g__CAG-632	f__Lachnospiraceae
+SGB_002772	s__	g__CAG-632	f__Lachnospiraceae
+SGB_002773	s__	g__CAG-632	f__Lachnospiraceae
+SGB_002774	s__	g__	f__Lachnospiraceae
+SGB_002775	s__	g__Chordicoccus	f__Lachnospiraceae
+SGB_002776	s__	g__JALENY01	f__Lachnospiraceae
+SGB_002777	s__	g__JALENY01	f__Lachnospiraceae
+SGB_002778	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002779	s__	g__RUG11257	f__UBA932
+SGB_002780	s__	g__RUG11257	f__UBA932
+SGB_002781	s__	g__RUG11257	f__UBA932
+SGB_002782	s__	g__RUG11257	f__UBA932
+SGB_002783	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002784	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002785	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002786	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002787	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002788	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002789	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002790	s__	g__Blautia_A	f__Lachnospiraceae
+SGB_002791	s__Mediterraneibacter sp934309415	g__Mediterraneibacter	f__Lachnospiraceae
+SGB_002792	s__Anaerostipes sp018918155	g__Anaerostipes	f__Lachnospiraceae
+SGB_002793	s__	g__Anaerostipes	f__Lachnospiraceae
+SGB_002794	s__	g__Cryptobacteroides	f__UBA932
+SGB_002795	s__	g__Anaerobutyricum	f__Lachnospiraceae
+SGB_002796	s__	g__Anaerobutyricum	f__Lachnospiraceae
+SGB_002797	s__	g__Anaerobutyricum	f__Lachnospiraceae
+SGB_002798	s__	g__Anaerobutyricum	f__Lachnospiraceae
+SGB_002799	s__	g__Anaerobutyricum	f__Lachnospiraceae
+SGB_002800	s__	g__Faecalimonas	f__Lachnospiraceae
+SGB_002801	s__	g__Faecalimonas	f__Lachnospiraceae
+SGB_002802	s__	g__Ruminococcus_B	f__Lachnospiraceae
+SGB_002803	s__	g__CAKRJP01	f__Lachnospiraceae
+SGB_002804	s__	g__CAKRJP01	f__Lachnospiraceae
+SGB_002805	s__	g__CAKRJP01	f__Lachnospiraceae
+SGB_002806	s__	g__Cryptobacteroides	f__UBA932
+SGB_002807	s__	g__CAKRJP01	f__Lachnospiraceae
+SGB_002808	s__	g__CAKRJP01	f__Lachnospiraceae
+SGB_002809	s__	g__MD308	f__Lachnospiraceae
+SGB_002810	s__	g__Dorea_A	f__Lachnospiraceae
+SGB_002811	s__	g__Dorea_A	f__Lachnospiraceae
+SGB_002812	s__	g__Dorea_A	f__Lachnospiraceae
+SGB_002813	s__	g__Dorea_A	f__Lachnospiraceae
+SGB_002814	s__Dorea_A sp934294775	g__Dorea_A	f__Lachnospiraceae
+SGB_002815	s__	g__Lachnoclostridium_B	f__Lachnospiraceae
+SGB_002816	s__	g__Fimimorpha	f__Lachnospiraceae
+SGB_002817	s__	g__An181	f__Lachnospiraceae
+SGB_002818	s__JAFBIX01 sp021531895	g__JAFBIX01	f__Lachnospiraceae
+SGB_002819	s__Bovifimicola sp900314555	g__Bovifimicola	f__Lachnospiraceae
+SGB_002820	s__Cryptobacteroides sp002439585	g__Cryptobacteroides	f__UBA932
+SGB_002821	s__	g__An181	f__Lachnospiraceae
+SGB_002822	s__Eubacterium_F sp002435545	g__Eubacterium_F	f__Lachnospiraceae
+SGB_002823	s__Eubacterium_F sp934316845	g__Eubacterium_F	f__Lachnospiraceae
+SGB_002824	s__Eubacterium_F sp002431395	g__Eubacterium_F	f__Lachnospiraceae
+SGB_002825	s__Eubacterium_F sp937902905	g__Eubacterium_F	f__Lachnospiraceae
+SGB_002826	s__Roseburia hominis	g__Roseburia	f__Lachnospiraceae
+SGB_002827	s__	g__Roseburia	f__Lachnospiraceae
+SGB_002828	s__	g__Roseburia	f__Lachnospiraceae
+SGB_002829	s__CAG-791 sp029224465	g__CAG-791	f__Lachnospiraceae
+SGB_002830	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002831	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002832	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002833	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002834	s__	g__Pullibacteroides	f__P3
+SGB_002835	s__	g__Alitiscatomonas	f__Lachnospiraceae
+SGB_002836	s__	g__Scatomonas	f__Lachnospiraceae
+SGB_002837	s__	g__Acetatifactor	f__Lachnospiraceae
+SGB_002838	s__	g__Morganella	f__Enterobacteriaceae
+SGB_002839	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002840	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002841	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002842	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002843	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002844	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002845	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002846	s__	g__UBA1711	f__P3
+SGB_002847	s__	g__JACKGP01	f__UBA1020
+SGB_002848	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002849	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002850	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002851	s__	g__Anthropogastromicrobium	f__Lachnospiraceae
+SGB_002852	s__	g__Anthropogastromicrobium	f__Lachnospiraceae
+SGB_002853	s__	g__Anthropogastromicrobium	f__Lachnospiraceae
+SGB_002854	s__	g__Anthropogastromicrobium	f__Lachnospiraceae
+SGB_002855	s__Anthropogastromicrobium sp934292725	g__Anthropogastromicrobium	f__Lachnospiraceae
+SGB_002856	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002857	s__CAG-791 sp000431495	g__CAG-791	f__Lachnospiraceae
+SGB_002858	s__CAG-791 sp937877165	g__CAG-791	f__Lachnospiraceae
+SGB_002859	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002860	s__	g__UBA1711	f__P3
+SGB_002861	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002862	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002863	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002864	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002865	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002866	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002867	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002868	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002869	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002870	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002871	s__	g__CAG-791	f__Lachnospiraceae
+SGB_002872	s__	g__Oribacterium	f__Lachnospiraceae
+SGB_002873	s__	g__Onthomorpha	f__P3
+SGB_002874	s__	g__Oribacterium	f__Lachnospiraceae
+SGB_002875	s__	g__Oribacterium	f__Lachnospiraceae
+SGB_002876	s__	g__Oribacterium	f__Lachnospiraceae
+SGB_002877	s__	g__Oribacterium	f__Lachnospiraceae
+SGB_002878	s__	g__Oribacterium	f__Lachnospiraceae
+SGB_002879	s__	g__Oribacterium	f__Lachnospiraceae
+SGB_002880	s__Oribacterium sp002431355	g__Oribacterium	f__Lachnospiraceae
+SGB_002881	s__	g__Oribacterium	f__Lachnospiraceae
+SGB_002882	s__	g__Oribacterium	f__Lachnospiraceae
+SGB_002883	s__	g__	f__Lachnospiraceae
+SGB_002884	s__	g__Hominiventricola	f__Lachnospiraceae
+SGB_002885	s__	g__Hominiventricola	f__Lachnospiraceae
+SGB_002886	s__	g__Hominiventricola	f__Lachnospiraceae
+SGB_002887	s__	g__Brotaphodocola	f__Lachnospiraceae
+SGB_002888	s__	g__Brotaphodocola	f__Lachnospiraceae
+SGB_002889	s__Onthomorpha sp900546465	g__Onthomorpha	f__P3
+SGB_002890	s__	g__Brotaphodocola	f__Lachnospiraceae
+SGB_002891	s__	g__Brotaphodocola	f__Lachnospiraceae
+SGB_002892	s__	g__Brotaphodocola	f__Lachnospiraceae
+SGB_002893	s__	g__Enterocloster	f__Lachnospiraceae
+SGB_002894	s__	g__Enterocloster	f__Lachnospiraceae
+SGB_002895	s__	g__Enterocloster	f__Lachnospiraceae
+SGB_002896	s__	g__UBA7702	f__UBA7702
+SGB_002897	s__	g__RUG14243	f__Lachnospiraceae
+SGB_002898	s__	g__RUG14243	f__Lachnospiraceae
+SGB_002899	s__	g__RUG14243	f__Lachnospiraceae
+SGB_002900	s__	g__RUG14243	f__Lachnospiraceae
+SGB_002901	s__	g__RUG14243	f__Lachnospiraceae
+SGB_002902	s__Coprococcus sp002437435	g__Coprococcus	f__Lachnospiraceae
+SGB_002903	s__Onthomorpha sp900545215	g__Onthomorpha	f__P3
+SGB_002904	s__	g__Brotonthovivens	f__Lachnospiraceae
+SGB_002905	s__	g__CAG-411	f__Lachnospiraceae
+SGB_002906	s__	g__CAG-411	f__Lachnospiraceae
+SGB_002907	s__	g__CAG-411	f__Lachnospiraceae
+SGB_002908	s__	g__Pseudobutyrivibrio	f__Lachnospiraceae
+SGB_002909	s__	g__Pseudobutyrivibrio	f__Lachnospiraceae
+SGB_002910	s__	g__Clostridium_AI	f__Lachnospiraceae
+SGB_002911	s__Clostridium_AI sp002297865	g__Clostridium_AI	f__Lachnospiraceae
+SGB_002912	s__	g__Clostridium_AI	f__Lachnospiraceae
+SGB_002913	s__	g__Fusicatenibacter	f__Lachnospiraceae
+SGB_002914	s__	g__Anthropogastromicrobium	f__Lachnospiraceae
+SGB_002915	s__UBA1711 sp900314925	g__UBA1711	f__P3
+SGB_002916	s__UBA1711 sp017522105	g__UBA1711	f__P3
+SGB_002917	s__	g__Fimimorpha	f__Lachnospiraceae
+SGB_002918	s__	g__	f__UBA1997
+SGB_002919	s__	g__CAKVBE01	f__UBA1997
+SGB_002920	s__	g__RGIG982	f__RGIG982
+SGB_002921	s__	g__RGIG982	f__RGIG982
+SGB_002922	s__	g__JAUUSJ01	f__Lachnospiraceae
+SGB_002923	s__	g__JAUUSJ01	f__Lachnospiraceae
+SGB_002924	s__UBA3839 sp900314125	g__UBA3839	f__Bacteroidaceae
+SGB_002925	s__	g__Novosphingobium	f__Sphingomonadaceae
+SGB_002926	s__	g__Cloacibacillus	f__Synergistaceae
+SGB_002927	s__	g__Caccocola	f__Synergistaceae
+SGB_002928	s__UBA1217 sp017429685	g__UBA1217	f__P3
+SGB_002929	s__	g__RUG14199	f__CAG-272
+SGB_002930	s__	g__RGIG6816	f__CAG-272
+SGB_002931	s__	g__	f__Acutalibacteraceae
+SGB_002932	s__	g__JAMPGF01	f__Oscillospiraceae
+SGB_002933	s__	g__JAMPGF01	f__Oscillospiraceae
+SGB_002934	s__	g__Alloscillospira	f__Oscillospiraceae
+SGB_002935	s__	g__Faecousia	f__Oscillospiraceae
+SGB_002936	s__	g__Faecousia	f__Oscillospiraceae
+SGB_002937	s__	g__RUG11130	f__CAG-272
+SGB_002938	s__	g__JAISYX01	f__Acutalibacteraceae
+SGB_002939	s__	g__Cryptobacteroides	f__UBA932
+SGB_002940	s__	g__Cryptobacteroides	f__UBA932
+SGB_002941	s__	g__CATZCM01	f__Acutalibacteraceae
+SGB_002942	s__	g__CAG-557	f__Acutalibacteraceae
+SGB_002943	s__DTU089 sp002440045	g__DTU089	f__Acutalibacteraceae
+SGB_002944	s__	g__DTU089	f__Acutalibacteraceae
+SGB_002945	s__	g__DTU064	f__CAG-272
+SGB_002946	s__	g__DTU064	f__CAG-272
+SGB_002947	s__	g__UBA1227	f__Acutalibacteraceae
+SGB_002948	s__	g__UBA1227	f__Acutalibacteraceae
+SGB_002949	s__UBA1227 sp900545655	g__UBA1227	f__Acutalibacteraceae
+SGB_002950	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_002951	s__	g__Cryptobacteroides	f__UBA932
+SGB_002952	s__	g__Cryptobacteroides	f__UBA932
+SGB_002953	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_002954	s__	g__Ornithospirochaeta	f__Sphaerochaetaceae
+SGB_002955	s__	g__Bullifex	f__Sphaerochaetaceae
+SGB_002956	s__	g__Anaerotignum	f__Anaerotignaceae
+SGB_002957	s__	g__UBA644	f__UBA644
+SGB_002958	s__	g__UBA1740	f__CAG-272
+SGB_002959	s__	g__UBA1740	f__CAG-272
+SGB_002960	s__	g__UBA1740	f__CAG-272
+SGB_002961	s__	g__UBA1740	f__CAG-272
+SGB_002962	s__	g__UBA1740	f__CAG-272
+SGB_002963	s__	g__Phaeovibrio	f__Rhodospirillaceae
+SGB_002964	s__Cryptobacteroides sp900545245	g__Cryptobacteroides	f__UBA932
+SGB_002965	s__	g__RUG099	f__Anaerovoracaceae
+SGB_002966	s__	g__RUG099	f__Anaerovoracaceae
+SGB_002967	s__	g__	f__Acutalibacteraceae
+SGB_002968	s__	g__	f__Acutalibacteraceae
+SGB_002969	s__	g__	f__Acutalibacteraceae
+SGB_002970	s__	g__	f__Acutalibacteraceae
+SGB_002971	s__	g__	f__Acutalibacteraceae
+SGB_002972	s__	g__	f__Acutalibacteraceae
+SGB_002973	s__	g__RUG806	f__Acutalibacteraceae
+SGB_002974	s__RUG806 sp016297645	g__RUG806	f__Acutalibacteraceae
+SGB_002975	s__RUG806 sp016297645	g__RUG806	f__Acutalibacteraceae
+SGB_002976	s__	g__RUG806	f__Acutalibacteraceae
+SGB_002977	s__Cryptobacteroides sp002439805	g__Cryptobacteroides	f__UBA932
+SGB_002978	s__	g__Vitreoscilla	f__Neisseriaceae

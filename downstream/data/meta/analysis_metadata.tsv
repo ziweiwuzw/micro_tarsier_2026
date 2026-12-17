@@ -1,0 +1,548 @@
+sample_id	diet	host_species	host_group	mapped_fragments
+S0001	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	3754106.003
+S0002	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	3472792.026
+S0003	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_verreauxi	other	3439810.917
+S0004	Frugivore	Chlorocebus_pygerythrus	other	3876550.006
+S0005	Other herbivores (Frug/Fol or Frug/Gum)	Colobus_guereza	other	2313287.961
+S0006	Frugivore	Chlorocebus_pygerythrus	other	4952457.921
+S0007	Frugivore	Pan_troglodytes	other	4202155.068
+S0008	Other herbivores (Frug/Fol or Frug/Gum)	Colobus_guereza	other	2512711.966
+S0009	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_verreauxi	other	4524862.948
+S0010	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_verreauxi	other	3212031
+S0011	Folivore	Prolemur_simus	other	3914198.987
+S0012	Folivore	Hapalemur_aureus	other	2241135.895
+S0013	Other herbivores (Frug/Fol or Frug/Gum)	Eulemur_rubriventer	other	1097582.021
+S0014	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_edwardsi	other	4792798.061
+S0015	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	3113136.99
+S0016	Folivore	Hapalemur_aureus	other	1990398.009
+S0017	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_edwardsi	other	4361715.978
+S0018	Omnivore	Microcebus_murinus	other	1455409.991
+S0019	Other herbivores (Frug/Fol or Frug/Gum)	Eulemur_rubriventer	other	1031732.927
+S0020	Folivore	Hapalemur_aureus	other	2359463.012
+S0021	Other herbivores (Frug/Fol or Frug/Gum)	Eulemur_rubriventer	other	1351696.018
+S0022	Frugivore	Chlorocebus_pygerythrus	other	3769431.94
+S0023	Frugivore	Pan_troglodytes	other	5309366.975
+S0024	Omnivore	Microcebus_murinus	other	844425.029
+S0025	Frugivore	Papio_anubis	other	3062528.037
+S0026	Frugivore	Papio_anubis	other	4194560.913
+S0027	Other herbivores (Frug/Fol or Frug/Gum)	Colobus_guereza	other	2443676.014
+S0028	Frugivore	Pan_troglodytes	other	3727175.997
+S0029	Other herbivores (Frug/Fol or Frug/Gum)	Colobus_guereza	other	3353339.868
+S0030	Folivore	Prolemur_simus	other	2652601.03
+S0031	Frugivore	Papio_anubis	other	4652347.953
+S0032	Frugivore	Pan_troglodytes	other	4573805.001
+S0033	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	28602275.97
+S0034	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	2113105.015
+S0035	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	3099277.932
+S0036	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	3035531.949
+S0037	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	12019315.106
+S0038	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	2084343.057
+S0039	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	2004871.97
+S0040	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	1747904.989
+S0041	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	1233398.002
+S0042	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	2064069.989
+S0043	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	3565242.028
+S0044	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	4954217.96
+S0045	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	5026571.94
+S0046	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	4339689.996
+S0047	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	2505330.982
+S0048	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	1360149.992
+S0049	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	1648841
+S0050	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	1157556.975
+S0051	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	32401614.93
+S0052	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	2338619.033
+S0053	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	3315649.031
+S0054	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	2027264.937
+S0055	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	2473889.014
+S0056	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	1439718.988
+S0057	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	17211573.936
+S0058	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	4927312.03
+S0059	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_fuscata	other	6311587.94
+S0060	Folivore	Indri_indri	other	11277019.99
+S0061	Folivore	Indri_indri	other	11509573.001
+S0062	Folivore	Indri_indri	other	14475509.996
+S0063	Folivore	Indri_indri	other	12487088.99
+S0064	Folivore	Indri_indri	other	6723226.999
+S0065	Folivore	Indri_indri	other	18195779.025
+S0066	Folivore	Indri_indri	other	6443405.014
+S0067	Folivore	Indri_indri	other	17909283.969
+S0068	Folivore	Indri_indri	other	6366467.006
+S0069	Folivore	Indri_indri	other	18992709.998
+S0070	Folivore	Indri_indri	other	41049475.997
+S0071	Folivore	Indri_indri	other	12011997.97
+S0072	Folivore	Indri_indri	other	14799500.015
+S0073	Folivore	Indri_indri	other	9977445.018
+S0074	Folivore	Indri_indri	other	10225621.996
+S0075	Folivore	Indri_indri	other	15876613.998
+S0076	Folivore	Indri_indri	other	27638747.981
+S0077	Frugivore	Nomascus_siki	other	361585.004
+S0078	Folivore	Trachypithecus_delacouri	other	98932.004
+S0079	Folivore	Pygathrix_nemaeus	other	260537.002
+S0080	Omnivore	Xanthonycticebus_pygmaeus	other	212028
+S0081	Omnivore	Xanthonycticebus_pygmaeus	other	220035.996
+S0082	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_gabriellae	other	527462.998
+S0083	Frugivore	Chlorocebus_pygerythrus	other	5964.993
+S0084	Frugivore	Chlorocebus_pygerythrus	other	245541.021
+S0085	Other herbivores (Frug/Fol or Frug/Gum)	Papio_ursinus	other	478487.018
+S0086	Folivore	Trachypithecus_hatinhensis	other	119992.997
+S0087	Omnivore	Xanthonycticebus_pygmaeus	other	140732.002
+FBGK1J	Insectivore	Cephalopachus_bancanus	focal	21718699
+FBGK2B	Insectivore	Cephalopachus_bancanus	focal	16934912.042
+FBGK7J	Insectivore	Cephalopachus_bancanus	focal	19917618.978
+FBGK8J	Insectivore	Cephalopachus_bancanus	focal	16708591.029
+S0088	Folivore	Indri_indri	other	10811135.991
+S0089	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_diadema	other	12036669.032
+S0090	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_diadema	other	10821913.978
+S0091	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_diadema	other	14981970.98
+S0092	Folivore	Indri_indri	other	12471274.98
+S0093	Folivore	Indri_indri	other	13523656.985
+S0094	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_diadema	other	14721426.032
+S0095	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_diadema	other	13916648.982
+S0096	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_diadema	other	10144285.945
+S0097	Folivore	Indri_indri	other	13457499.981
+S0098	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_diadema	other	13836941.031
+S0099	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_diadema	other	13395671.999
+S0100	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	5704556.057
+S0101	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	8030971.006
+S0102	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	8085476.984
+S0103	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	7332169.034
+S0104	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	9553874.01
+S0105	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	6418687.003
+S0106	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	8445688.991
+S0107	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	7340316.001
+S0108	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	1972698.036
+S0109	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	12674252.968
+S0110	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	6946661.918
+S0111	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	5861539.015
+S0112	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	5386664.037
+S0113	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	5435173.023
+S0114	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	8266213.015
+S0115	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	9855577.013
+S0116	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	7055241.02
+S0117	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	5817397.035
+S0118	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	7773221.991
+S0119	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	6663863.072
+S0120	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	8719593.001
+S0121	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	9267008.033
+S0122	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	5736159.955
+S0123	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_coquereli	other	282511.003
+S0124	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_coquereli	other	241691.996
+S0125	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_coquereli	other	383105.006
+S0126	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_coquereli	other	273908.007
+S0127	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_coquereli	other	276970.998
+S0128	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_coquereli	other	447056.999
+S0129	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_coquereli	other	529684.993
+S0130	Other herbivores (Frug/Fol or Frug/Gum)	Propithecus_coquereli	other	1460473.004
+S0131	Frugivore	Pan_troglodytes	other	11767751.917
+S0132	Frugivore	Pan_troglodytes	other	7492663.992
+S0133	Frugivore	Pan_troglodytes	other	8498079.973
+S0134	Frugivore	Pan_troglodytes	other	11318763.932
+S0135	Frugivore	Pan_troglodytes	other	8071837.97
+S0136	Frugivore	Pan_troglodytes	other	8111278.845
+S0137	Frugivore	Pan_troglodytes	other	9728273.923
+S0138	Frugivore	Pan_troglodytes	other	9794136.906
+S0139	Frugivore	Pan_troglodytes	other	1851596.068
+S0140	Frugivore	Pan_troglodytes	other	5670609.915
+S0141	Frugivore	Pan_troglodytes	other	6930283.949
+S0142	Frugivore	Pan_troglodytes	other	7769475.973
+S0143	Frugivore	Pan_troglodytes	other	8099373.88
+S0144	Frugivore	Pan_troglodytes	other	5535453.945
+S0145	Frugivore	Pan_troglodytes	other	7475341.9
+S0146	Frugivore	Pan_troglodytes	other	8964709.944
+S0147	Frugivore	Pan_troglodytes	other	8689037.938
+S0148	Frugivore	Pan_troglodytes	other	7887986.963
+S0149	Frugivore	Pan_troglodytes	other	11027860.967
+S0150	Frugivore	Pan_troglodytes	other	5332310.984
+S0151	Frugivore	Pan_troglodytes	other	3209436.964
+S0152	Frugivore	Pan_troglodytes	other	10040648.984
+S0153	Frugivore	Pan_troglodytes	other	5544157.01
+S0154	Frugivore	Pan_troglodytes	other	8470247.915
+S0155	Frugivore	Pan_troglodytes	other	7263894.909
+S0156	Frugivore	Pan_troglodytes	other	12505508.868
+S0157	Frugivore	Pan_troglodytes	other	11605936.912
+S0158	Frugivore	Pan_troglodytes	other	8523343.005
+S0159	Frugivore	Pan_troglodytes	other	10092918.973
+S0160	Frugivore	Pan_troglodytes	other	11078037.925
+S0161	Frugivore	Pan_troglodytes	other	9227128.918
+S0162	Frugivore	Pan_troglodytes	other	8304180.94
+S0163	Frugivore	Pan_troglodytes	other	9444462.905
+S0164	Frugivore	Pan_troglodytes	other	10231968.891
+S0165	Frugivore	Pan_troglodytes	other	10820614.789
+S0166	Frugivore	Pan_troglodytes	other	8510642.962
+S0167	Frugivore	Pan_troglodytes	other	10151628.835
+S0168	Frugivore	Pan_troglodytes	other	5391925.97
+S0169	Frugivore	Pan_troglodytes	other	4957231.998
+S0170	Frugivore	Pan_troglodytes	other	9123446.906
+S0171	Frugivore	Pan_troglodytes	other	9954703.96
+S0172	Frugivore	Pan_troglodytes	other	4171332.936
+S0173	Frugivore	Pan_troglodytes	other	11739042.988
+S0174	Frugivore	Pan_troglodytes	other	10175269.934
+S0175	Frugivore	Pan_troglodytes	other	13186087.059
+S0176	Frugivore	Pan_troglodytes	other	11138541.863
+S0177	Frugivore	Pan_troglodytes	other	7783789.921
+S0178	Frugivore	Pan_troglodytes	other	9845991.868
+S0179	Frugivore	Pan_troglodytes	other	9293202.901
+S0180	Frugivore	Pan_troglodytes	other	16142969.778
+S0181	Frugivore	Pan_troglodytes	other	11283020.896
+S0182	Frugivore	Pan_troglodytes	other	10043686.901
+S0183	Frugivore	Pan_troglodytes	other	9923203.908
+S0184	Frugivore	Pan_troglodytes	other	9529220.964
+S0185	Frugivore	Pan_troglodytes	other	10720231.872
+S0186	Frugivore	Pan_troglodytes	other	7998421.879
+S0187	Frugivore	Pan_troglodytes	other	14195293.821
+S0188	Frugivore	Pan_troglodytes	other	11281502.906
+S0189	Frugivore	Pan_troglodytes	other	14238112.784
+S0190	Frugivore	Pan_troglodytes	other	11324217.807
+S0191	Frugivore	Pan_troglodytes	other	6506697.903
+S0192	Frugivore	Pan_troglodytes	other	7326189.869
+S0193	Frugivore	Pan_troglodytes	other	9360024.927
+S0194	Frugivore	Pan_troglodytes	other	7210314.826
+S0195	Frugivore	Pan_troglodytes	other	8607267.864
+S0196	Frugivore	Pan_troglodytes	other	11320661.889
+S0197	Frugivore	Pan_troglodytes	other	6754602.994
+S0198	Frugivore	Pan_troglodytes	other	23003030.93
+S0199	Frugivore	Pan_troglodytes	other	6051285.861
+S0200	Frugivore	Pan_paniscus	other	10029967.983
+S0201	Frugivore	Pan_troglodytes	other	14951161.953
+S0202	Frugivore	Pan_troglodytes	other	3233517.001
+S0203	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	4235328.956
+S0204	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	3484416.915
+S0205	Frugivore	Pan_paniscus	other	17390415.938
+S0206	Frugivore	Pan_paniscus	other	20503980.9
+S0207	Frugivore	Pan_paniscus	other	12586330.955
+S0208	Frugivore	Pan_troglodytes	other	3003079.04
+S0209	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	1885592.044
+S0210	Frugivore	Pan_troglodytes	other	10914701.846
+S0211	Frugivore	Pan_troglodytes	other	20776410.922
+S0212	Frugivore	Pan_troglodytes	other	18471832.918
+S0213	Frugivore	Pan_troglodytes	other	10495871.959
+S0214	Frugivore	Pan_paniscus	other	408211.025
+S0215	Frugivore	Pan_troglodytes	other	16959566.846
+S0216	Frugivore	Pan_paniscus	other	18862463.843
+S0217	Frugivore	Pan_troglodytes	other	4337126.969
+S0218	Frugivore	Pan_troglodytes	other	14876126.848
+S0219	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	3170636.994
+S0220	Frugivore	Pan_troglodytes	other	5231974.973
+S0221	Frugivore	Pan_paniscus	other	10044102.936
+S0222	Frugivore	Pan_paniscus	other	11796828.022
+S0223	Frugivore	Pan_troglodytes	other	4834527.922
+S0224	Frugivore	Pan_troglodytes	other	2769291.955
+S0225	Frugivore	Pan_troglodytes	other	3756359.949
+S0226	Frugivore	Pan_paniscus	other	10917203.978
+S0227	Frugivore	Pan_paniscus	other	11904731.935
+S0228	Frugivore	Pan_paniscus	other	10761731.882
+S0229	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	2887916.018
+S0230	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	1903155.142
+S0231	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	3240666.997
+S0232	Frugivore	Pan_troglodytes	other	12825613.023
+S0233	Frugivore	Pan_troglodytes	other	11664721.953
+S0234	Frugivore	Pan_troglodytes	other	14501621.858
+S0235	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	10451249.941
+S0236	Frugivore	Pan_troglodytes	other	12123690.847
+S0237	Frugivore	Pan_troglodytes	other	15511135.98
+S0238	Frugivore	Pan_troglodytes	other	13172149.993
+S0239	Frugivore	Pan_troglodytes	other	16566974.935
+S0240	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	11587200.958
+S0241	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	7204178.011
+S0242	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	14145512.93
+S0243	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	10459774.018
+S0244	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	8368185.029
+S0245	Frugivore	Pan_troglodytes	other	12945486.919
+S0246	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	7458204.992
+S0247	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	11603096.906
+S0248	Frugivore	Pan_troglodytes	other	13442136.877
+S0249	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	2054225.005
+S0250	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	4475844.015
+S0251	Frugivore	Pan_troglodytes	other	6079531.841
+S0252	Frugivore	Pan_paniscus	other	7536381.112
+S0253	Frugivore	Pan_troglodytes	other	2191768.018
+S0254	Frugivore	Pan_paniscus	other	8885123.964
+S0255	Frugivore	Pan_troglodytes	other	12175950.947
+S0256	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_gorilla	other	6411413.935
+S0257	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	8672315.829
+S0258	Frugivore	Pan_troglodytes	other	16638620.895
+S0259	Frugivore	Pan_troglodytes	other	24718367.992
+S0260	Frugivore	Pan_troglodytes	other	19723123.925
+S0261	Frugivore	Pan_troglodytes	other	18903755
+S0262	Frugivore	Pan_troglodytes	other	12850256.861
+S0263	Frugivore	Pan_troglodytes	other	14896002.852
+S0264	Frugivore	Pan_troglodytes	other	11098552.935
+S0265	Frugivore	Pan_troglodytes	other	12631072.991
+S0266	Frugivore	Pan_troglodytes	other	14653226.948
+S0267	Frugivore	Pan_troglodytes	other	21417660.928
+S0268	Frugivore	Pan_troglodytes	other	5427603.941
+S0269	Frugivore	Pan_troglodytes	other	6818119.955
+S0270	Frugivore	Pan_troglodytes	other	6364107.958
+S0271	Frugivore	Pan_troglodytes	other	8777526.909
+S0272	Frugivore	Pan_troglodytes	other	7556621
+S0273	Frugivore	Pan_troglodytes	other	6181014.909
+S0274	Frugivore	Pan_troglodytes	other	6963416.961
+S0275	Frugivore	Pan_troglodytes	other	9147450.829
+S0276	Frugivore	Pan_troglodytes	other	3229063.046
+S0277	Frugivore	Pan_troglodytes	other	8996050.926
+S0278	Frugivore	Pan_troglodytes	other	8390740.938
+S0279	Frugivore	Pan_troglodytes	other	6277282.914
+S0280	Frugivore	Pan_troglodytes	other	13703023.862
+S0281	Frugivore	Pan_troglodytes	other	12772925.893
+S0282	Frugivore	Pan_troglodytes	other	7370105.915
+S0283	Frugivore	Pan_troglodytes	other	7945699.963
+S0284	Frugivore	Pan_troglodytes	other	6936604.929
+S0285	Frugivore	Pan_troglodytes	other	7050565.018
+S0286	Frugivore	Pan_troglodytes	other	8961671.969
+S0287	Frugivore	Pan_troglodytes	other	9339089.874
+S0288	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	43443142.999
+S0289	Folivore	Rhinopithecus_bieti	other	12912183.915
+S0290	Folivore	Rhinopithecus_bieti	other	25338723.993
+S0291	Folivore	Rhinopithecus_bieti	other	23071390.008
+S0292	Folivore	Rhinopithecus_bieti	other	21372343.965
+S0293	Folivore	Rhinopithecus_bieti	other	13670869.989
+S0294	Folivore	Rhinopithecus_bieti	other	7997012.998
+S0295	Folivore	Rhinopithecus_bieti	other	15835678.994
+S0296	Folivore	Rhinopithecus_bieti	other	14920801.905
+S0297	Frugivore	Papio_cynocephalus	other	34001099.965
+S0298	Frugivore	Papio_cynocephalus	other	9191211.947
+S0299	Frugivore	Papio_cynocephalus	other	10118619.914
+S0300	Frugivore	Papio_cynocephalus	other	26298484.048
+S0301	Frugivore	Papio_cynocephalus	other	14438725.92
+S0302	Frugivore	Papio_cynocephalus	other	5775647.974
+S0303	Frugivore	Papio_cynocephalus	other	12721277.954
+S0304	Frugivore	Papio_cynocephalus	other	8212747.918
+S0305	Frugivore	Papio_cynocephalus	other	5810272.996
+S0306	Frugivore	Papio_cynocephalus	other	4981446.982
+S0307	Frugivore	Papio_cynocephalus	other	15569266.964
+S0308	Frugivore	Papio_cynocephalus	other	7023735.014
+S0309	Frugivore	Papio_cynocephalus	other	5387954.004
+S0310	Frugivore	Papio_cynocephalus	other	2720951.982
+S0311	Frugivore	Papio_cynocephalus	other	3794207.074
+S0312	Frugivore	Papio_cynocephalus	other	5597533.042
+S0313	Frugivore	Papio_cynocephalus	other	4419967.975
+S0314	Frugivore	Papio_cynocephalus	other	5099847.972
+S0315	Frugivore	Papio_cynocephalus	other	4338279.883
+S0316	Frugivore	Papio_cynocephalus	other	3493769.069
+S0317	Frugivore	Papio_cynocephalus	other	3550480.046
+S0318	Frugivore	Papio_cynocephalus	other	2656055.95
+S0319	Frugivore	Papio_cynocephalus	other	5171627.018
+S0320	Frugivore	Papio_cynocephalus	other	5284828.05
+S0321	Frugivore	Papio_cynocephalus	other	2727361.929
+S0322	Frugivore	Papio_cynocephalus	other	3640077.037
+S0323	Frugivore	Papio_cynocephalus	other	4338755.03
+S0324	Frugivore	Papio_cynocephalus	other	3597113.924
+S0325	Frugivore	Papio_cynocephalus	other	3067497.047
+S0326	Frugivore	Papio_cynocephalus	other	6556731.013
+S0327	Frugivore	Papio_cynocephalus	other	6198030.908
+S0328	Frugivore	Papio_cynocephalus	other	6204649.988
+S0329	Frugivore	Papio_cynocephalus	other	5864050.95
+S0330	Frugivore	Papio_cynocephalus	other	4938012.945
+S0331	Frugivore	Papio_cynocephalus	other	4584954.032
+S0332	Frugivore	Papio_cynocephalus	other	4796543.015
+S0333	Frugivore	Papio_cynocephalus	other	5906695.071
+S0334	Frugivore	Papio_cynocephalus	other	4831417.007
+S0335	Frugivore	Papio_cynocephalus	other	6027199.896
+S0336	Frugivore	Papio_cynocephalus	other	5525667.015
+S0337	Frugivore	Papio_cynocephalus	other	5778228.978
+S0338	Frugivore	Papio_cynocephalus	other	9235665.94
+S0339	Frugivore	Papio_cynocephalus	other	1823875.968
+S0340	Frugivore	Papio_cynocephalus	other	24868911.831
+S0341	Frugivore	Papio_cynocephalus	other	20278768.008
+S0342	Frugivore	Papio_cynocephalus	other	4759792.954
+S0343	Frugivore	Papio_cynocephalus	other	3607038.03
+S0344	Frugivore	Papio_cynocephalus	other	11531016.022
+S0345	Folivore	Rhinopithecus_roxellanae	other	14771320.036
+S0346	Folivore	Rhinopithecus_roxellanae	other	15245619.001
+S0347	Folivore	Rhinopithecus_roxellanae	other	17669123.003
+S0348	Folivore	Rhinopithecus_roxellanae	other	18695380.015
+S0349	Folivore	Rhinopithecus_roxellanae	other	17175687.027
+S0350	Folivore	Rhinopithecus_roxellanae	other	16486844.078
+S0351	Folivore	Rhinopithecus_roxellanae	other	17795193.921
+S0352	Folivore	Rhinopithecus_roxellanae	other	18272930.999
+S0353	Folivore	Rhinopithecus_roxellanae	other	17068510.926
+S0354	Folivore	Rhinopithecus_roxellanae	other	15032754.969
+S0355	Folivore	Rhinopithecus_roxellanae	other	16891977.028
+S0356	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	13828470.971
+S0357	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	22689360.022
+S0358	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	19982927.066
+S0359	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	19749650.034
+S0360	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	18977263.928
+S0361	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	14988463.034
+S0362	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	19534395.101
+S0363	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	21386907.005
+S0364	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	20937253.969
+S0365	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	16635624.869
+S0366	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	12743253.031
+S0367	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	19091969.985
+S0368	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	12931248.936
+S0369	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	7439376.032
+S0370	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	9565843.969
+S0371	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	15537422.008
+S0372	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	26310425.96
+S0373	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	14071245.953
+S0374	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	17825939.959
+S0375	Frugivore	Pan_troglodytes	other	28539741.848
+S0376	Frugivore	Pan_paniscus	other	32831684.999
+S0377	Frugivore	Pan_troglodytes	other	43250122.956
+S0378	Frugivore	Pan_troglodytes	other	62289416.803
+S0379	Frugivore	Pan_paniscus	other	14518273.012
+S0380	Frugivore	Pan_paniscus	other	35262246.995
+S0381	Frugivore	Pan_troglodytes	other	7802380.942
+S0382	Frugivore	Pan_paniscus	other	13364889.992
+S0383	Frugivore	Pan_troglodytes	other	40636005.953
+S0384	Frugivore	Pan_troglodytes	other	25980521.944
+S0385	Frugivore	Pan_troglodytes	other	73920383.06
+S0386	Frugivore	Pan_troglodytes	other	46837547.994
+S0387	Frugivore	Pan_troglodytes	other	20736176.941
+S0388	Frugivore	Pan_troglodytes	other	36849512.996
+S0389	Frugivore	Pan_troglodytes	other	28380733.92
+S0390	Frugivore	Pan_paniscus	other	43430999.917
+S0391	Frugivore	Pan_troglodytes	other	25153105.96
+S0392	Frugivore	Pan_troglodytes	other	13314366.986
+S0393	Frugivore	Pan_troglodytes	other	18403742.984
+S0394	Frugivore	Pan_troglodytes	other	26472330.052
+S0395	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	47777402.02
+S0396	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	67192862.009
+S0397	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	62970441.053
+S0398	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	58299438.001
+S0399	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	65507139.967
+S0400	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	56156383.016
+S0401	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	61389893.049
+S0402	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	66515985.96
+S0403	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	75650696.949
+S0404	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	69315184.986
+S0405	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	52275796.049
+S0406	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	53502948.978
+S0407	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	45121306.967
+S0408	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	54338065.995
+S0409	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	68381628.016
+S0410	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	64554314.022
+S0411	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	56255241.88
+S0412	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	47202110.983
+S0413	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	57364026.033
+S0414	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	51901553.993
+S0415	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	66465179.02
+S0416	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	51867888.978
+S0417	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	46869644.931
+S0418	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	56048212.007
+S0419	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	48740444.081
+S0420	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	61996842.974
+S0421	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	59605978.935
+S0422	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	39873450.983
+S0423	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	53014174.046
+S0424	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	56345574.014
+S0425	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	55787988.03
+S0426	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	60056748.973
+S0427	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	60982568.043
+S0428	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	62023157.024
+S0429	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	76957987.915
+S0430	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	71326723.007
+S0431	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	61982340.005
+S0432	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	76867356.006
+S0433	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	74874239.974
+S0434	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	71357370.979
+S0435	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	89807480.017
+S0436	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	68374345.974
+S0437	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	40349308.963
+S0438	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	65249625.941
+S0439	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	72776923.932
+S0440	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	68970559.969
+S0441	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	69061228.92
+S0442	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	56609476.937
+S0443	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	67303190.949
+S0444	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	78384880.984
+S0445	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	70203992.02
+S0446	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	61417924.022
+S0447	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	68922544.993
+S0448	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	58589571.014
+S0449	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	60214916.028
+S0450	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	62145506.974
+S0451	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	62137754.063
+S0452	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	57140374.959
+S0453	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	66597272.001
+S0454	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	59155690.037
+S0455	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	51718172.006
+S0456	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	86337029.97
+S0457	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	74669490.004
+S0458	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	76687264.962
+S0459	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	84960323.007
+S0460	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	64571357.99
+S0461	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	67476128.997
+S0462	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_concolor	other	68965452.949
+S0463	Frugivore	Macaca_thibetana	other	10777413.017
+S0464	Frugivore	Macaca_thibetana	other	11217493.053
+S0465	Frugivore	Macaca_thibetana	other	10375198.01
+S0466	Frugivore	Macaca_thibetana	other	10632839.981
+S0467	Frugivore	Macaca_thibetana	other	13179749.993
+S0468	Frugivore	Macaca_thibetana	other	10053743.975
+S0469	Frugivore	Macaca_thibetana	other	10380519.03
+S0470	Frugivore	Macaca_thibetana	other	10619089.975
+S0471	Frugivore	Macaca_thibetana	other	11284716.052
+S0472	Frugivore	Macaca_thibetana	other	10622865.982
+S0473	Frugivore	Macaca_thibetana	other	12123096.018
+S0474	Frugivore	Macaca_thibetana	other	11637987.962
+S0475	Frugivore	Macaca_thibetana	other	12271679.005
+S0476	Frugivore	Macaca_thibetana	other	10589626.946
+S0477	Frugivore	Macaca_thibetana	other	12461573.936
+S0478	Frugivore	Macaca_thibetana	other	9998546.003
+S0479	Frugivore	Macaca_thibetana	other	12240257.938
+S0480	Frugivore	Macaca_thibetana	other	10066234.973
+S0481	Frugivore	Macaca_thibetana	other	8759683.033
+S0482	Frugivore	Macaca_thibetana	other	11895384.01
+S0483	Frugivore	Macaca_thibetana	other	10223965.071
+S0484	Frugivore	Macaca_thibetana	other	8441115.036
+S0485	Frugivore	Macaca_thibetana	other	9572807.946
+S0486	Frugivore	Macaca_thibetana	other	10820131.03
+S0487	Frugivore	Macaca_thibetana	other	10781154.97
+S0488	Frugivore	Macaca_thibetana	other	10009315.96
+S0489	Frugivore	Macaca_thibetana	other	9123039.044
+S0490	Frugivore	Macaca_thibetana	other	10320971.942
+S0491	Frugivore	Macaca_thibetana	other	10043154.006
+S0492	Frugivore	Macaca_thibetana	other	10870358.956
+S0493	Frugivore	Macaca_thibetana	other	10187641.921
+S0494	Frugivore	Macaca_thibetana	other	10007586.983
+S0495	Frugivore	Macaca_thibetana	other	11142162.934
+S0496	Frugivore	Macaca_thibetana	other	12242842.025
+S0497	Frugivore	Macaca_thibetana	other	13506259.993
+S0498	Frugivore	Macaca_thibetana	other	14938402.064
+S0499	Frugivore	Macaca_thibetana	other	9862805.946
+S0500	Frugivore	Macaca_thibetana	other	11251071.016
+S0501	Frugivore	Macaca_thibetana	other	10646171
+S0502	Frugivore	Macaca_thibetana	other	13576280.977
+S0503	Frugivore	Macaca_thibetana	other	11786723.009
+S0504	Frugivore	Macaca_thibetana	other	13098400.031
+S0505	Frugivore	Macaca_thibetana	other	10601569.02
+S0506	Frugivore	Macaca_thibetana	other	12328880.039
+S0507	Frugivore	Macaca_thibetana	other	17037445.007
+S0508	Frugivore	Macaca_thibetana	other	9831040.059
+S0509	Frugivore	Macaca_thibetana	other	14047188.015
+S0510	Frugivore	Macaca_thibetana	other	13270752.924
+S0511	Folivore	Rhinopithecus_roxellanae	other	22719306.013
+S0512	Folivore	Rhinopithecus_roxellanae	other	23983266.954
+S0513	Folivore	Rhinopithecus_roxellanae	other	21199515.02
+S0514	Folivore	Rhinopithecus_roxellanae	other	22965274.901
+S0515	Folivore	Rhinopithecus_roxellanae	other	25796675.954
+S0516	Folivore	Rhinopithecus_roxellanae	other	26667360.995
+S0517	Folivore	Rhinopithecus_roxellanae	other	21155909.93
+S0518	Folivore	Rhinopithecus_roxellanae	other	20196734.093
+S0519	Folivore	Rhinopithecus_roxellanae	other	23046754.974
+S0520	Folivore	Rhinopithecus_roxellanae	other	25036716.01
+S0521	Folivore	Rhinopithecus_roxellanae	other	30459300.929
+S0522	Folivore	Rhinopithecus_roxellanae	other	28975338.947
+S0523	Folivore	Rhinopithecus_roxellanae	other	25104408.007
+S0524	Folivore	Rhinopithecus_roxellanae	other	28447441.016
+S0525	Omnivore	Cebus_capucinus	other	2281656.973
+S0526	Omnivore	Cebus_capucinus	other	2778453.009
+S0527	Omnivore	Cebus_capucinus	other	3689633.999
+S0528	Omnivore	Cebus_capucinus	other	1336164.009
+S0529	Omnivore	Cebus_capucinus	other	988078.009
+S0530	Omnivore	Cebus_capucinus	other	2611104.02
+S0531	Omnivore	Cebus_capucinus	other	1834678.973
+S0532	Omnivore	Cebus_capucinus	other	1925895.983
+S0533	Omnivore	Cebus_capucinus	other	2047197.009
+S0534	Omnivore	Cebus_capucinus	other	2430866.02
+S0535	Omnivore	Cebus_capucinus	other	1661714.006
+S0536	Omnivore	Cebus_capucinus	other	3079270.001
+S0537	Omnivore	Cebus_capucinus	other	1981707.955
+S0538	Omnivore	Cebus_capucinus	other	2098018.992
+S0539	Omnivore	Cebus_capucinus	other	1994314.04
+S0540	Omnivore	Cebus_capucinus	other	2103822.996
+S0541	Omnivore	Cebus_capucinus	other	1115091.993
+S0542	Omnivore	Cebus_capucinus	other	2263543.02
+S0543	Omnivore	Cebus_capucinus	other	3409968.993
