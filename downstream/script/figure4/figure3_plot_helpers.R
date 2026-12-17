@@ -305,8 +305,6 @@ plot_ord <- function(x, title, mode, show_legend = FALSE, label_size = 5.5, high
     if (isTRUE(getOption("figure.plot.supp_spread_aitchison_labels", FALSE)) &&
         identical(as.character(x$metric[1]), "SGB_Aitchison"))
         cent$label_nudge_x[cent$host_species == "Hapalemur_aureus"] <- 0.08 * x_span
-    if (identical(as.character(x$metric[1]), "unweighted_UniFrac"))
-        cent$label_nudge_y[cent$host_species == "Xanthonycticebus_pygmaeus"] <- -0.18 * y_span
     cent$label_nudge_x[cent$is_focal] <- x_direction * 0.08 * x_span
     cent$label_nudge_y[cent$is_focal] <- y_direction * 0.08 * y_span
     if (ko_jaccard) {

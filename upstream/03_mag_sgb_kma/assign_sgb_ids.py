@@ -72,7 +72,6 @@ def main() -> None:
             "group_slug": source_meta.get("group_slug", "NA"),
             "completeness": source_meta.get("completeness", "NA"),
             "contamination": source_meta.get("contamination", "NA"),
-            "gunc_pass": source_meta.get("gunc_pass", "NA"),
         })
         for member in sorted(cluster_members[cluster]):
             member_key = stem(Path(member).name)

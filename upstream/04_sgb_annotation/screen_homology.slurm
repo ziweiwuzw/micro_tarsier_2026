@@ -31,12 +31,9 @@ diamond blastp --query "$faa" --db "$ANN_OUT/05_reference/vfdb_A" \
 diamond blastp --query "$faa" --db "$ANN_OUT/05_reference/vfdb_B" \
     --out "$tmp/raw/vfdb_B.tsv" --outfmt "${outfmt[@]}" --threads "${SLURM_CPUS_PER_TASK:-8}" \
     --very-sensitive --max-target-seqs 25 --id 70 --query-cover 70 --subject-cover 70 --evalue 1e-10
-diamond blastp --query "$faa" --db "$ANN_OUT/05_reference/toxinome" \
-    --out "$tmp/raw/toxinome.tsv" --outfmt "${outfmt[@]}" --threads "${SLURM_CPUS_PER_TASK:-8}" \
-    --sensitive --max-target-seqs 25 --id 40 --query-cover 90 --subject-cover 60 --evalue 0.001
 python3 "$SCRIPT_DIR/homology.py" parse --mag "$mag" --catalog "$ANN_OUT/05_reference/catalog.sqlite" \
     --raw-dir "$tmp/raw" --out "$tmp"
 require_file "$tmp/best_hits.tsv"
-printf 'vfdb=id70,qcov70,scov70,e1e-10\ntoxinome=id40,qcov90,scov60,e0.001\n' > "$tmp/.done"
+printf 'vfdb=id70,qcov70,scov70,e1e-10\n' > "$tmp/.done"
 mv "$tmp" "$final"
 echo "[SUCCESS] $final"
