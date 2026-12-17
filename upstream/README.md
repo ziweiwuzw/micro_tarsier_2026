@@ -9,4 +9,4 @@ These scripts cover the read-to-SGB workflow described in the Materials and Meth
 | 3. Quality, SGBs and abundance | [`03_mag_sgb_kma/submit.sh`](03_mag_sgb_kma/submit.sh) | CheckM2-filtered MAGs, dRep SGBs, GTDB-Tk assignments, KMA counts/TPM and rarefaction profiles |
 | 4. Gene and function annotation | [`04_sgb_annotation/submit.sh`](04_sgb_annotation/submit.sh) | Prodigal, DRAM2/KOfam, dbCAN, VFDB and FeGenie outputs |
 
-The two binning paths meet at refinement. KMA profiling and annotation begin after SGB construction. Software versions and main settings are in [SOFTWARE_AND_PARAMETERS.md](SOFTWARE_AND_PARAMETERS.md). The processed abundance and annotation matrices used for manuscript figures are in [`../downstream/data/`](../downstream/data/).
+Software versions and main settings are in [SOFTWARE_AND_PARAMETERS.md](SOFTWARE_AND_PARAMETERS.md). The processed abundance and annotation matrices used for manuscript figures are in [`../downstream/data/`](../downstream/data/).
