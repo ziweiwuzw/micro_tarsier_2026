@@ -19,9 +19,9 @@ local({
 
   x <- readRDS(file.path(data_dir, "aligned_raw_matrices.rds"))
   meta <- as.data.table(x$meta)
-  stopifnot(nrow(meta) == 547L, !anyDuplicated(meta$sample_id),
-            nrow(x$sgb) == 547L, ncol(x$sgb) == 2978L,
-            nrow(x$genus) == 547L, ncol(x$genus) == 708L)
+  stopifnot(nrow(meta) == 484L, !anyDuplicated(meta$sample_id),
+            nrow(x$sgb) == 484L, ncol(x$sgb) == 2978L,
+            nrow(x$genus) == 484L, ncol(x$genus) == 708L)
   meta[, pooled_group := fcase(
     host_species == "Cephalopachus_bancanus", "WesternOmnivores",
     diet == "Omnivore", "WesternOmnivores",
@@ -30,7 +30,7 @@ local({
     default = NA_character_)]
   stopifnot(!anyNA(meta$pooled_group),
             meta[pooled_group == "WesternOmnivores", .N] == 28L,
-            meta[pooled_group == "Herbivores", .N] == 519L,
+            meta[pooled_group == "Herbivores", .N] == 456L,
             meta[host_species == "Cephalopachus_bancanus", .N] == 4L,
             meta[diet == "Omnivore", .N] == 24L)
   group <- factor(meta$pooled_group, levels = c("Herbivores", "WesternOmnivores"))

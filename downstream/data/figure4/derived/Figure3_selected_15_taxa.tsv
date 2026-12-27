@@ -1,0 +1,16 @@
+feature_id	feature_name	rank	significant_group	cell
+SGB_001298	Akkermansia biwaensis	species	Western	1
+SGB_002195	Alistipes onderdonkii	species	Western	2
+SGB_002181	Bacteroides caccae	species	Western	3
+SGB_002364	Bacteroides eggerthii	species	Western	4
+Emergencia	Emergencia	genus	Western	5
+SGB_000903	Bilophila wadsworthia	species	Western	6
+SGB_002257	Parabacteroides distasonis	species	Western	7
+SGB_000777	Paraprevotella clara	species	Western	8
+SGB_001895	Sebaldella termitidis	species	Western	9
+Megamonas	Megamonas	genus	Omnivores	10
+SGB_000925	Bifidobacterium adolescentis	species	Omnivores	11
+SGB_000923	Bifidobacterium moukalabense	species	Omnivores	12
+SGB_002484	Enterococcus faecalis	species	Omnivores	13
+SGB_001481	Prevotella sp937895845	species	Herbivores	14
+Treponema_D	Treponema_D	genus	Herbivores	15

@@ -1,0 +1,13 @@
+feature_type	Feature ID	plot_label	limma_bonferroni_adjusted_P	ln_mean_difference	overall_limma_rank	selection_reason
+sgb	SGB_002168	Odoribacter massiliensis	2.038045404070690e-75	7.80088882846463	14	Top eight fully named species by Q1 limma Bonferroni P
+sgb	SGB_002198	Tidjanibacter inops	6.583754157642070e-50	7.54561420866367	29	Top eight fully named species by Q1 limma Bonferroni P
+sgb	SGB_002314	Rikenella microfusus	8.681458332652650e-45	7.50591519777662	36	Top eight fully named species by Q1 limma Bonferroni P
+sgb	SGB_002258	Parabacteroides timonensis	6.942043559874120e-43	8.61195441237091	39	Top eight fully named species by Q1 limma Bonferroni P
+sgb	SGB_002260	Parabacteroides segnis	3.805941637648740e-38	8.95597217397406	45	Top eight fully named species by Q1 limma Bonferroni P
+sgb	SGB_001298	Akkermansia biwaensis	3.806037152713370e-37	6.28435633567361	47	Top eight fully named species by Q1 limma Bonferroni P
+sgb	SGB_002195	Alistipes onderdonkii	3.015984857239570e-27	7.78238243567131	80	Top eight fully named species by Q1 limma Bonferroni P
+sgb	SGB_002181	Bacteroides caccae	4.635497881030050e-26	8.80226763719005	84	Top eight fully named species by Q1 limma Bonferroni P
+genus	Protoclostridium	Protoclostridium	8.684298796792050e-277	7.68502463355442	1	Top four formally named genera by Q1 limma Bonferroni P
+genus	Amedibacterium	Amedibacterium	1.901205635892380e-124	7.15321429142538	2	Top four formally named genera by Q1 limma Bonferroni P
+genus	Limadaptatus	Limadaptatus	2.874123488899720e-89	8.83897889936095	4	Top four formally named genera by Q1 limma Bonferroni P
+genus	Phascolarctobacterium	Phascolarctobacterium	1.186398307095580e-72	8.33479988535148	7	Top four formally named genera by Q1 limma Bonferroni P

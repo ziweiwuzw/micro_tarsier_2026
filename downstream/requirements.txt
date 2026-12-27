@@ -1,0 +1,2 @@
+# Used to assemble the multipage taxon supplements.
+PyMuPDF==1.26.5

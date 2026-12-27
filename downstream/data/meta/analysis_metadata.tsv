@@ -82,7 +82,6 @@ S0080	Omnivore	Xanthonycticebus_pygmaeus	other	212028
 S0081	Omnivore	Xanthonycticebus_pygmaeus	other	220035.996
 S0082	Other herbivores (Frug/Fol or Frug/Gum)	Nomascus_gabriellae	other	527462.998
 S0083	Frugivore	Chlorocebus_pygerythrus	other	5964.993
-S0084	Frugivore	Chlorocebus_pygerythrus	other	245541.021
 S0085	Other herbivores (Frug/Fol or Frug/Gum)	Papio_ursinus	other	478487.018
 S0086	Folivore	Trachypithecus_hatinhensis	other	119992.997
 S0087	Omnivore	Xanthonycticebus_pygmaeus	other	140732.002
@@ -151,58 +150,6 @@ S0145	Frugivore	Pan_troglodytes	other	7475341.9
 S0146	Frugivore	Pan_troglodytes	other	8964709.944
 S0147	Frugivore	Pan_troglodytes	other	8689037.938
 S0148	Frugivore	Pan_troglodytes	other	7887986.963
-S0149	Frugivore	Pan_troglodytes	other	11027860.967
-S0150	Frugivore	Pan_troglodytes	other	5332310.984
-S0151	Frugivore	Pan_troglodytes	other	3209436.964
-S0152	Frugivore	Pan_troglodytes	other	10040648.984
-S0153	Frugivore	Pan_troglodytes	other	5544157.01
-S0154	Frugivore	Pan_troglodytes	other	8470247.915
-S0155	Frugivore	Pan_troglodytes	other	7263894.909
-S0156	Frugivore	Pan_troglodytes	other	12505508.868
-S0157	Frugivore	Pan_troglodytes	other	11605936.912
-S0158	Frugivore	Pan_troglodytes	other	8523343.005
-S0159	Frugivore	Pan_troglodytes	other	10092918.973
-S0160	Frugivore	Pan_troglodytes	other	11078037.925
-S0161	Frugivore	Pan_troglodytes	other	9227128.918
-S0162	Frugivore	Pan_troglodytes	other	8304180.94
-S0163	Frugivore	Pan_troglodytes	other	9444462.905
-S0164	Frugivore	Pan_troglodytes	other	10231968.891
-S0165	Frugivore	Pan_troglodytes	other	10820614.789
-S0166	Frugivore	Pan_troglodytes	other	8510642.962
-S0167	Frugivore	Pan_troglodytes	other	10151628.835
-S0168	Frugivore	Pan_troglodytes	other	5391925.97
-S0169	Frugivore	Pan_troglodytes	other	4957231.998
-S0170	Frugivore	Pan_troglodytes	other	9123446.906
-S0171	Frugivore	Pan_troglodytes	other	9954703.96
-S0172	Frugivore	Pan_troglodytes	other	4171332.936
-S0173	Frugivore	Pan_troglodytes	other	11739042.988
-S0174	Frugivore	Pan_troglodytes	other	10175269.934
-S0175	Frugivore	Pan_troglodytes	other	13186087.059
-S0176	Frugivore	Pan_troglodytes	other	11138541.863
-S0177	Frugivore	Pan_troglodytes	other	7783789.921
-S0178	Frugivore	Pan_troglodytes	other	9845991.868
-S0179	Frugivore	Pan_troglodytes	other	9293202.901
-S0180	Frugivore	Pan_troglodytes	other	16142969.778
-S0181	Frugivore	Pan_troglodytes	other	11283020.896
-S0182	Frugivore	Pan_troglodytes	other	10043686.901
-S0183	Frugivore	Pan_troglodytes	other	9923203.908
-S0184	Frugivore	Pan_troglodytes	other	9529220.964
-S0185	Frugivore	Pan_troglodytes	other	10720231.872
-S0186	Frugivore	Pan_troglodytes	other	7998421.879
-S0187	Frugivore	Pan_troglodytes	other	14195293.821
-S0188	Frugivore	Pan_troglodytes	other	11281502.906
-S0189	Frugivore	Pan_troglodytes	other	14238112.784
-S0190	Frugivore	Pan_troglodytes	other	11324217.807
-S0191	Frugivore	Pan_troglodytes	other	6506697.903
-S0192	Frugivore	Pan_troglodytes	other	7326189.869
-S0193	Frugivore	Pan_troglodytes	other	9360024.927
-S0194	Frugivore	Pan_troglodytes	other	7210314.826
-S0195	Frugivore	Pan_troglodytes	other	8607267.864
-S0196	Frugivore	Pan_troglodytes	other	11320661.889
-S0197	Frugivore	Pan_troglodytes	other	6754602.994
-S0198	Frugivore	Pan_troglodytes	other	23003030.93
-S0199	Frugivore	Pan_troglodytes	other	6051285.861
-S0200	Frugivore	Pan_paniscus	other	10029967.983
 S0201	Frugivore	Pan_troglodytes	other	14951161.953
 S0202	Frugivore	Pan_troglodytes	other	3233517.001
 S0203	Other herbivores (Frug/Fol or Frug/Gum)	Gorilla_beringei	other	4235328.956
@@ -347,17 +294,7 @@ S0341	Frugivore	Papio_cynocephalus	other	20278768.008
 S0342	Frugivore	Papio_cynocephalus	other	4759792.954
 S0343	Frugivore	Papio_cynocephalus	other	3607038.03
 S0344	Frugivore	Papio_cynocephalus	other	11531016.022
-S0345	Folivore	Rhinopithecus_roxellanae	other	14771320.036
-S0346	Folivore	Rhinopithecus_roxellanae	other	15245619.001
-S0347	Folivore	Rhinopithecus_roxellanae	other	17669123.003
-S0348	Folivore	Rhinopithecus_roxellanae	other	18695380.015
-S0349	Folivore	Rhinopithecus_roxellanae	other	17175687.027
-S0350	Folivore	Rhinopithecus_roxellanae	other	16486844.078
-S0351	Folivore	Rhinopithecus_roxellanae	other	17795193.921
-S0352	Folivore	Rhinopithecus_roxellanae	other	18272930.999
-S0353	Folivore	Rhinopithecus_roxellanae	other	17068510.926
-S0354	Folivore	Rhinopithecus_roxellanae	other	15032754.969
-S0355	Folivore	Rhinopithecus_roxellanae	other	16891977.028
+S0355	Folivore	Rhinopithecus_roxellana	other	16891977.028
 S0356	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	13828470.971
 S0357	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	22689360.022
 S0358	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	19982927.066
@@ -367,16 +304,16 @@ S0361	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	14988463.034
 S0362	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	19534395.101
 S0363	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	21386907.005
 S0364	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	20937253.969
-S0365	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	16635624.869
+S0365	Folivore	Rhinopithecus_roxellana	other	16635624.869
 S0366	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	12743253.031
-S0367	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	19091969.985
-S0368	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	12931248.936
-S0369	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	7439376.032
-S0370	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	9565843.969
-S0371	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	15537422.008
-S0372	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	26310425.96
-S0373	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	14071245.953
-S0374	Other herbivores (Frug/Fol or Frug/Gum)	Macaca_mulatta	other	17825939.959
+S0367	Folivore	Rhinopithecus_roxellana	other	19091969.985
+S0368	Folivore	Rhinopithecus_roxellana	other	12931248.936
+S0369	Folivore	Rhinopithecus_roxellana	other	7439376.032
+S0370	Folivore	Rhinopithecus_roxellana	other	9565843.969
+S0371	Folivore	Rhinopithecus_roxellana	other	15537422.008
+S0372	Folivore	Rhinopithecus_roxellana	other	26310425.96
+S0373	Folivore	Rhinopithecus_roxellana	other	14071245.953
+S0374	Folivore	Rhinopithecus_roxellana	other	17825939.959
 S0375	Frugivore	Pan_troglodytes	other	28539741.848
 S0376	Frugivore	Pan_paniscus	other	32831684.999
 S0377	Frugivore	Pan_troglodytes	other	43250122.956
@@ -513,20 +450,20 @@ S0507	Frugivore	Macaca_thibetana	other	17037445.007
 S0508	Frugivore	Macaca_thibetana	other	9831040.059
 S0509	Frugivore	Macaca_thibetana	other	14047188.015
 S0510	Frugivore	Macaca_thibetana	other	13270752.924
-S0511	Folivore	Rhinopithecus_roxellanae	other	22719306.013
-S0512	Folivore	Rhinopithecus_roxellanae	other	23983266.954
-S0513	Folivore	Rhinopithecus_roxellanae	other	21199515.02
-S0514	Folivore	Rhinopithecus_roxellanae	other	22965274.901
-S0515	Folivore	Rhinopithecus_roxellanae	other	25796675.954
-S0516	Folivore	Rhinopithecus_roxellanae	other	26667360.995
-S0517	Folivore	Rhinopithecus_roxellanae	other	21155909.93
-S0518	Folivore	Rhinopithecus_roxellanae	other	20196734.093
-S0519	Folivore	Rhinopithecus_roxellanae	other	23046754.974
-S0520	Folivore	Rhinopithecus_roxellanae	other	25036716.01
-S0521	Folivore	Rhinopithecus_roxellanae	other	30459300.929
-S0522	Folivore	Rhinopithecus_roxellanae	other	28975338.947
-S0523	Folivore	Rhinopithecus_roxellanae	other	25104408.007
-S0524	Folivore	Rhinopithecus_roxellanae	other	28447441.016
+S0511	Folivore	Rhinopithecus_roxellana	other	22719306.013
+S0512	Folivore	Rhinopithecus_roxellana	other	23983266.954
+S0513	Folivore	Rhinopithecus_roxellana	other	21199515.02
+S0514	Folivore	Rhinopithecus_roxellana	other	22965274.901
+S0515	Folivore	Rhinopithecus_roxellana	other	25796675.954
+S0516	Folivore	Rhinopithecus_roxellana	other	26667360.995
+S0517	Folivore	Rhinopithecus_roxellana	other	21155909.93
+S0518	Folivore	Rhinopithecus_roxellana	other	20196734.093
+S0519	Folivore	Rhinopithecus_roxellana	other	23046754.974
+S0520	Folivore	Rhinopithecus_roxellana	other	25036716.01
+S0521	Folivore	Rhinopithecus_roxellana	other	30459300.929
+S0522	Folivore	Rhinopithecus_roxellana	other	28975338.947
+S0523	Folivore	Rhinopithecus_roxellana	other	25104408.007
+S0524	Folivore	Rhinopithecus_roxellana	other	28447441.016
 S0525	Omnivore	Cebus_capucinus	other	2281656.973
 S0526	Omnivore	Cebus_capucinus	other	2778453.009
 S0527	Omnivore	Cebus_capucinus	other	3689633.999

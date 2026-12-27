@@ -1,0 +1,39 @@
+continent	species	diet	nonhost_Gb	sample_n	included_n	nonincluded_n
+Africa	Chlorocebus_pygerythrus	Frugivore	4.292034	4	4	0
+Africa	Colobus_guereza	Other herbivores	5.867277	4	4	0
+Africa	Eulemur_rubriventer	Other herbivores	5.525062	3	3	0
+Africa	Gorilla_beringei	Other herbivores	58.652236	14	14	0
+Africa	Gorilla_gorilla	Other herbivores	122.510982	31	31	0
+Africa	Hapalemur_aureus	Folivore	5.350603	3	3	0
+Africa	Indri_indri	Folivore	125.892309	21	21	0
+Africa	Microcebus_murinus	Omnivore	2.519885	2	2	0
+Africa	Pan_paniscus	Frugivore	132.411318	17	17	0
+Africa	Pan_troglodytes	Frugivore	526.430902	93	93	0
+Africa	Papio_anubis	Frugivore	4.763643	3	3	0
+Africa	Papio_cynocephalus	Frugivore	116.256745	48	48	0
+Africa	Papio_ursinus	Other herbivores	0.350303	1	1	0
+Africa	Prolemur_simus	Folivore	3.663973	2	2	0
+Africa	Propithecus_coquereli	Other herbivores	4.331144	8	8	0
+Africa	Propithecus_diadema	Other herbivores	38.873236	8	8	0
+Africa	Propithecus_edwardsi	Other herbivores	2.914284	2	2	0
+Africa	Propithecus_verreauxi	Other herbivores	4.934968	3	3	0
+Asia	Cephalopachus_bancanus	Insectivore	46.780228	4	4	0
+Asia	Hylobates_pileatus	Frugivore	14.212706	2	0	2
+Asia	Macaca_fuscata	Other herbivores	82.608385	27	27	0
+Asia	Macaca_mulatta	Other herbivores	108.579991	11	11	0
+Asia	Macaca_thibetana	Frugivore	233.808384	48	48	0
+Asia	Nomascus_annamensis	Frugivore	35.669537	5	0	5
+Asia	Nomascus_concolor	Other herbivores	1706.044025	68	68	0
+Asia	Nomascus_gabriellae	Other herbivores	0.319526	1	1	0
+Asia	Nomascus_leucogenys	Other herbivores	22.310621	3	0	3
+Asia	Nomascus_siki	Frugivore	0.250301	1	1	0
+Asia	Pygathrix_nemaeus	Folivore	0.298754	1	1	0
+Asia	Rhinopithecus_bieti	Folivore	131.254736	8	8	0
+Asia	Rhinopithecus_roxellana	Folivore	213.407729	24	24	0
+Asia	Trachypithecus_delacouri	Folivore	0.217161	1	1	0
+Asia	Trachypithecus_hatinhensis	Folivore	0.29168	1	1	0
+Asia	Xanthonycticebus_pygmaeus	Omnivore	0.78813	3	3	0
+Central America	Cebus_capucinus	Omnivore	20.628052	19	19	0
+Europe	Chlorocebus_pygerythrus	Frugivore	0.175993	1	0	1
+Europe	Pan_paniscus	Frugivore	3.838881	1	0	1
+Europe	Pan_troglodytes	Frugivore	174.254161	51	0	51

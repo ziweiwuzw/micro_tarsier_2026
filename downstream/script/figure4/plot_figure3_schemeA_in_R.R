@@ -4,10 +4,10 @@
 figure3_settings <- list(
   # Set this once if the project is moved; RStudio Run/Source then works from any working directory.
   project_root = Sys.getenv("FIGURE3_PROJECT_ROOT",
-    "."),
+    normalizePath(Sys.getenv("TARSIER_ROOT", "."))),
   diet_palette = Sys.getenv("FIGURE3_DIET_PALETTE", "both"),
   width_mm = 190,
-  height_mm = 183,
+  height_mm = 174,
   top_height_mm = 73,
   legend_height_mm = 7,
   # Legend text and symbols can be sized independently for each diet.
@@ -23,7 +23,7 @@ figure3_settings <- list(
   top_widths = c(0.36, 0.64),
   a_inset_right = 0.43,
   a_inset_top = 0.89,
-  b_shift_right = 0.02,
+  b_shift_right = 0.05,
   pcoa_label_mm = 2.15,
   pcoa_label_padding_lines = 0.34,
   tree_label_mm = 2.05,
@@ -46,9 +46,9 @@ figure3_settings <- list(
 )
 
 sgb_ids <- c(
-  "SGB_001895", "SGB_000416", "SGB_002484", "SGB_000903",
+  "SGB_001895", "SGB_001298", "SGB_002484", "SGB_000903",
   "SGB_002257", "SGB_000925", "SGB_002364", "SGB_002181",
-  "SGB_000777", "SGB_000923", "SGB_001481", "SGB_002366")
+  "SGB_000777", "SGB_000923", "SGB_001481", "SGB_002195")
 genus_ids <- c("Emergencia", "Megamonas", "Treponema_D")
 
 render_figure3 <- function(palette) {
@@ -60,10 +60,12 @@ render_figure3 <- function(palette) {
   })
   project <- normalizePath(path.expand(figure3_settings$project_root),
                            mustWork = TRUE)
-  stopifnot(file.exists(file.path(project, "script/figure4/figure3_plot_helpers.R")))
-  out <- file.path(project, "Figure4")
-  derived <- file.path(project, "data/figure4/derived")
-  source_dir <- file.path(project, "script/figure4")
+  out <- getOption('figure4.output_dir', file.path(project, 'Figure4'))
+  derived <- getOption("figure4.derived_dir", file.path(project, "data/figure4/derived"))
+  source_dir <- getOption('figure4.source_dir',
+                           file.path(project, 'script/figure4'))
+  tables_out <- getOption('figure4.tables_output_dir', derived)
+  stopifnot(file.exists(file.path(source_dir, 'figure3_plot_helpers.R')))
   sgb_dir <- file.path(derived, "sgb")
   genus_dir <- file.path(derived, "genus")
   dir.create(out, recursive = TRUE, showWarnings = FALSE)
@@ -94,7 +96,7 @@ render_figure3 <- function(palette) {
                                     significant_group)]))
   selected[, cell := match(feature_id, feature_order)]
   setorder(selected, cell)
-  fwrite(selected, file.path(derived, "Figure3_selected_15_taxa.tsv"), sep = "\t")
+  fwrite(selected, file.path(tables_out, "Figure3_selected_15_taxa.tsv"), sep = "\t")
 
   s <- fread(file.path(sgb_dir, "plotted_189_sample_SGB_log_TPM_plus_1.tsv.gz"))[
     sgb_id %in% sgb_ids, .(sample_id, host_species, plot_group,
@@ -102,7 +104,7 @@ render_figure3 <- function(palette) {
   g <- fread(file.path(genus_dir, "plotted_93_sample_genus_log_TPM_plus_1.tsv.gz"))[
     genus_id %in% genus_ids, .(sample_id, host_species, plot_group,
                                feature_id = genus_id, TPM, log_TPM_plus_1)]
-  stopifnot(nrow(s) == 12L * 547L, nrow(g) == 3L * 547L)
+  stopifnot(nrow(s) == 12L * 484L, nrow(g) == 3L * 484L)
   d <- rbindlist(list(s, g))
   d[, feature := factor(feature_id, levels = feature_order)]
   groups <- c("Focal", "Folivore", "Other herbivores", "Frugivores", "Omnivores")
@@ -114,7 +116,7 @@ render_figure3 <- function(palette) {
                               c("Folivore", "Other herbivores", "Frugivores"),
                             "Herbivores", as.character(plot_group))]
   stopifnot(!anyNA(d$plot_group), all(is.finite(d$log_TPM_plus_1)))
-  fwrite(d, file.path(derived, "Figure3_plotted_15_taxa_sample_values.tsv.gz"), sep = "\t")
+  fwrite(d, file.path(tables_out, "Figure3_plotted_15_taxa_sample_values.tsv.gz"), sep = "\t")
 
   labels <- setNames(selected$feature_name, selected$feature_id)
   # Facet title colour records the group enriched in each limma comparison.
@@ -179,7 +181,7 @@ render_figure3 <- function(palette) {
           axis.ticks = element_line(linewidth = 0.20, colour = "#333333"),
           panel.spacing.x = unit(2.3, "mm"), panel.spacing.y = unit(2.5, "mm"),
           plot.title = element_text(size = 8, face = "bold", margin = margin(b = 2)),
-          plot.margin = margin(0, 1, 11, 1, "mm"))
+          plot.margin = margin(0, 1, 2, 1, "mm"))
   make_taxa_panel <- function(ids, letter, ncol) {
     z <- copy(d[feature_id %in% ids])
     z[, feature := factor(feature_id, levels = ids)]
@@ -210,23 +212,25 @@ render_figure3 <- function(palette) {
   p_c <- make_taxa_panel(si$feature_id, "c", 4L)
   p_d <- make_taxa_panel(gi$feature_id, "d", 1L)
   p_divider <- ggplot(data.frame(x = 0.5, y = 0.5), aes(x, y)) +
-    geom_vline(xintercept = 0.5, linetype = "dashed", linewidth = 0.25,
-               colour = "#A8A8A8") +
-    coord_cartesian(xlim = c(0, 1), ylim = c(0, 1), expand = FALSE) +
+    geom_segment(aes(x = 0.5, xend = 0.5, y = -0.03, yend = 1),
+                 linetype = "dashed", linewidth = 0.25,
+                 colour = "#A8A8A8") +
+    coord_cartesian(xlim = c(0, 1), ylim = c(0, 1),
+                    expand = FALSE, clip = "off") +
     theme_void(base_family = "Helvetica") +
     theme(plot.margin = margin(0, 0, 0, 0, "mm"))
 
   cache <- readRDS(file.path(derived, "figure_plot_cache.rds"))
   metric <- "SGB_Aitchison"
-  stopifnot(nrow(cache$ord[[metric]]) == 547L,
+  stopifnot(nrow(cache$ord[[metric]]) == 484L,
             length(cache$micro_trees[[metric]]$tip.label) == 23L)
   env <- new.env(parent = globalenv())
   for (name in c("figure_config", "meta", "host_tree", "host_names",
                  "ord", "micro_trees", "rf")) env[[name]] <- cache[[name]]
-  env$out <- derived
+  env$out <- tables_out
   required <- c("write_tsv", "focus_species", "representative_species",
                 "genus_cols", "diet_cols", "diet_symbols", "diet_symbol_pt",
-                "plot_ord", "tangle")
+                "plot_ord", "tangle", "shortest_microbiome_embedding")
   found <- character()
   for (expr in parse(file.path(source_dir, "figure3_plot_helpers.R"))) {
     if (is.call(expr) && identical(expr[[1]], as.name("<-")) &&
@@ -283,6 +287,11 @@ render_figure3 <- function(palette) {
                          "bold.italic", "italic")
   # Anchor each leader to an observed sample, rather than empty centroid space.
   ord_points <- cache$ord[[metric]]
+  pcoa_xlim <- c(-99.1, 70)
+  stopifnot(nrow(ord_points) == 484L,
+            min(ord_points$PCoA1) > pcoa_xlim[1] -
+              diff(pcoa_xlim) * 0.02,
+            max(ord_points$PCoA1) < pcoa_xlim[2])
   anchor_index <- vapply(seq_len(nrow(lab)), function(i) {
     hits <- which(ord_points$host_species == lab$host_species[i])
     hits[which.min((ord_points$PCoA1[hits] - lab$PCoA1[i])^2 +
@@ -313,9 +322,13 @@ render_figure3 <- function(palette) {
       aes(x = PCoA1, y = PCoA2), inherit.aes = FALSE,
       shape = 22, fill = "#E64B35", colour = "#222222",
       size = 1.35, stroke = 0.28, show.legend = FALSE) +
-    coord_cartesian(xlim = c(-90, 105), ylim = c(-83, 75),
+    scale_x_continuous(breaks = c(-50, 0, 50),
+                       expand = expansion(mult = c(0.02, 0))) +
+    scale_y_continuous(breaks = c(-50, 0, 50),
+                       expand = expansion(mult = 0)) +
+    coord_cartesian(xlim = pcoa_xlim, ylim = c(-83, 75),
                     clip = "off") +
-    annotate("text", x = -126, y = 100, label = "a", hjust = 0,
+    annotate("text", x = -126, y = 91.5, label = "a", hjust = 0,
              vjust = 1, size = 2.8, fontface = "bold", colour = "#222222") +
     labs(title = NULL) +
     theme(text = element_text(family = "Helvetica", colour = "#222222"),
@@ -324,6 +337,9 @@ render_figure3 <- function(palette) {
           axis.title = element_text(size = 6.8),
           axis.line = element_line(linewidth = 0.25),
           plot.margin = margin(0, 0, 0, 2, "mm"))
+  plotted_x_range <- ggplot_build(p_a)$layout$panel_params[[1]]$x.range
+  stopifnot(min(ord_points$PCoA1) > plotted_x_range[1],
+            max(ord_points$PCoA1) < plotted_x_range[2])
 
   p_b <- env$tangle(cache$micro_trees[[metric]], "diet",
                     inward_labels = TRUE, x_limits = c(-0.09, 1.04),
@@ -343,21 +359,34 @@ render_figure3 <- function(palette) {
   stopifnot(all(as.numeric(support_data$label) >=
                   figure3_settings$min_support_percent))
   # Keep each number close to its branch and separate the few crowded nodes.
-  support_y <- c(`25` = 0.545, `26` = 0.600,
-                 `29` = 0.855, `30` = 0.950,
-                 `31` = 0.885, `32` = 0.920,
-                 `33` = 0.545, `34` = 0.705,
-                 `35` = 0.580, `36` = 0.500,
-                 `37` = 0.625, `38` = 0.237, `39` = 0.076)
-  stopifnot(setequal(as.character(support_data$node), names(support_y)))
   support_data$x_label <- support_data$x + 0.040
-  support_data$y_label <- unname(support_y[as.character(support_data$node)])
+  support_data$y_label <- support_data$y
+  focal_clade_node <- ape::getMRCA(cache$micro_trees[[metric]],
+    c("Cephalopachus_bancanus", "Cebus_capucinus",
+      "Xanthonycticebus_pygmaeus"))
+  focal_clade_support <- cache$micro_trees[[metric]]$node.label[
+    focal_clade_node - length(cache$micro_trees[[metric]]$tip.label)]
+  stopifnot(sum(support_data$label == focal_clade_support) == 1L)
+  support_data$label_fill <- ifelse(support_data$label == focal_clade_support,
+                                    "#FFF0D9", "white")
+  support_data$label_face <- ifelse(support_data$label == focal_clade_support,
+                                    "bold", "plain")
+  ids <- order(support_data$y)
+  for (j in seq_along(ids)) {
+    i <- ids[j]
+    support_data$y_label[i] <- max(support_data$y_label[i], 0.035)
+    if (j > 1L)
+      support_data$y_label[i] <- max(support_data$y_label[i],
+                                     support_data$y_label[ids[j - 1L]] + 0.034)
+  }
+  overflow <- max(support_data$y_label) - 0.985
+  if (overflow > 0) support_data$y_label <- support_data$y_label - overflow
   fwrite(data.table(node = support_data$node,
                     support_percent = as.numeric(support_data$label),
                     branch_x = support_data$x, branch_y = support_data$y,
                     label_x = support_data$x_label,
                     label_y = support_data$y_label),
-         file.path(derived, "Figure3b_branch_support.tsv"), sep = "\t")
+         file.path(tables_out, "Figure3b_branch_support.tsv"), sep = "\t")
   p_b$layers <- p_b$layers[-support_layer]
   # Keep the grey dashed matches and diet-coloured tip symbols.
   short_host <- function(z) {
@@ -450,12 +479,14 @@ render_figure3 <- function(palette) {
       inherit.aes = FALSE, colour = "#888888", linewidth = 0.22,
       show.legend = FALSE) +
     geom_label(data = support_data,
-      aes(x = x_label, y = y_label, label = label),
+      aes(x = x_label, y = y_label, label = label,
+          fill = label_fill, fontface = label_face),
       inherit.aes = FALSE, size = figure3_settings$support_label_mm,
       hjust = 0, label.padding = unit(0.02, "lines"),
-      linewidth = 0, fill = "white", colour = "#222222",
+      linewidth = 0, colour = "#222222",
       family = "Helvetica",
       show.legend = FALSE) +
+    scale_fill_identity() +
     guides(shape = guide_legend(nrow = 1, byrow = TRUE,
       override.aes = list(colour = unname(env$diet_cols[sort(names(env$diet_cols))]),
                           size = 2.1, alpha = 1))) +
@@ -475,7 +506,10 @@ render_figure3 <- function(palette) {
         "Other_herbivores", "Frugivore", "Omnivore")]),
     x = c(.15, .28, .41, .52, .68, .81),
     colour = c("#333333", unname(env$diet_cols[["Insectivore"]]),
-               rep(title_colours[["Herbivores"]], 3),
+               if (five_diet_colours)
+                 unname(env$diet_cols[c("Folivore", "Other_herbivores",
+                                        "Frugivore")])
+               else rep(title_colours[["Herbivores"]], 3),
                unname(env$diet_cols[["Omnivore"]])),
     fontface = c("bold", rep("plain", 5)))
   legend_text$size_mm <- unname(figure3_settings$legend_text_mm[legend_text$key])
@@ -531,11 +565,8 @@ render_figure3 <- function(palette) {
   w <- figure3_settings$width_mm / 25.4
   h <- figure3_settings$height_mm / 25.4
   pdf_device <- function(filename, width, height, ...) {
-    if (isTRUE(capabilities("aqua")))
-      grDevices::quartz(file = filename, type = "pdf", width = width,
-                        height = height, family = "Helvetica", ...)
-    else grDevices::cairo_pdf(filename, width = width, height = height,
-                             family = "Helvetica", ...)
+    grDevices::cairo_pdf(filename, width = width, height = height,
+                         family = "Helvetica", ...)
   }
   export <- function(p, stem, width, height) {
     ggsave(file.path(out, paste0(stem, ".pdf")), p,
@@ -544,10 +575,18 @@ render_figure3 <- function(palette) {
            width = width, height = height, device = svglite::svglite)
     ggsave(file.path(out, paste0(stem, ".png")), p,
            width = width, height = height, dpi = figure3_settings$png_dpi)
+    if (stem == "Figure4_five_diet_colours")
+      ggsave(file.path(out, paste0(stem, ".jpg")), p,
+             width = width, height = height,
+             dpi = figure3_settings$png_dpi,
+             device = ragg::agg_jpeg, bg = "white")
   }
 
   if (five_diet_colours) {
     export(fig, "Figure4_five_diet_colours", w, h)
+    stopifnot(file.copy(file.path(out, "Figure4_five_diet_colours.pdf"),
+                        file.path(out, "Figure4_five_diet_small.pdf"),
+                        overwrite = TRUE))
     export(p_a, "Figure4a_SGB_Aitchison_five_diet_colours", 3.2, 3.1)
     export(p_b, "Figure4b_Aitchison_trees_five_diet_colours", 4.4, 3.2)
   } else {

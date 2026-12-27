@@ -1,0 +1,485 @@
+sample_id	host_species	host_genus	diet_group
+S0449	Nomascus_concolor	Nomascus	Other herbivores
+S0427	Nomascus_concolor	Nomascus	Other herbivores
+S0425	Nomascus_concolor	Nomascus	Other herbivores
+S0426	Nomascus_concolor	Nomascus	Other herbivores
+S0448	Nomascus_concolor	Nomascus	Other herbivores
+S0450	Nomascus_concolor	Nomascus	Other herbivores
+S0446	Nomascus_concolor	Nomascus	Other herbivores
+S0447	Nomascus_concolor	Nomascus	Other herbivores
+S0451	Nomascus_concolor	Nomascus	Other herbivores
+S0452	Nomascus_concolor	Nomascus	Other herbivores
+S0445	Nomascus_concolor	Nomascus	Other herbivores
+S0416	Nomascus_concolor	Nomascus	Other herbivores
+S0424	Nomascus_concolor	Nomascus	Other herbivores
+S0435	Nomascus_concolor	Nomascus	Other herbivores
+S0439	Nomascus_concolor	Nomascus	Other herbivores
+S0436	Nomascus_concolor	Nomascus	Other herbivores
+S0441	Nomascus_concolor	Nomascus	Other herbivores
+S0420	Nomascus_concolor	Nomascus	Other herbivores
+S0396	Nomascus_concolor	Nomascus	Other herbivores
+S0397	Nomascus_concolor	Nomascus	Other herbivores
+S0399	Nomascus_concolor	Nomascus	Other herbivores
+S0459	Nomascus_concolor	Nomascus	Other herbivores
+S0432	Nomascus_concolor	Nomascus	Other herbivores
+S0429	Nomascus_concolor	Nomascus	Other herbivores
+S0430	Nomascus_concolor	Nomascus	Other herbivores
+S0422	Nomascus_concolor	Nomascus	Other herbivores
+S0455	Nomascus_concolor	Nomascus	Other herbivores
+S0442	Nomascus_concolor	Nomascus	Other herbivores
+S0400	Nomascus_concolor	Nomascus	Other herbivores
+S0423	Nomascus_concolor	Nomascus	Other herbivores
+S0395	Nomascus_concolor	Nomascus	Other herbivores
+S0419	Nomascus_concolor	Nomascus	Other herbivores
+S0440	Nomascus_concolor	Nomascus	Other herbivores
+S0460	Nomascus_concolor	Nomascus	Other herbivores
+S0428	Nomascus_concolor	Nomascus	Other herbivores
+S0454	Nomascus_concolor	Nomascus	Other herbivores
+S0417	Nomascus_concolor	Nomascus	Other herbivores
+S0411	Nomascus_concolor	Nomascus	Other herbivores
+S0409	Nomascus_concolor	Nomascus	Other herbivores
+S0410	Nomascus_concolor	Nomascus	Other herbivores
+S0398	Nomascus_concolor	Nomascus	Other herbivores
+S0421	Nomascus_concolor	Nomascus	Other herbivores
+S0431	Nomascus_concolor	Nomascus	Other herbivores
+S0413	Nomascus_concolor	Nomascus	Other herbivores
+S0418	Nomascus_concolor	Nomascus	Other herbivores
+S0458	Nomascus_concolor	Nomascus	Other herbivores
+S0462	Nomascus_concolor	Nomascus	Other herbivores
+S0433	Nomascus_concolor	Nomascus	Other herbivores
+S0407	Nomascus_concolor	Nomascus	Other herbivores
+S0401	Nomascus_concolor	Nomascus	Other herbivores
+S0461	Nomascus_concolor	Nomascus	Other herbivores
+S0408	Nomascus_concolor	Nomascus	Other herbivores
+S0414	Nomascus_concolor	Nomascus	Other herbivores
+S0406	Nomascus_concolor	Nomascus	Other herbivores
+S0412	Nomascus_concolor	Nomascus	Other herbivores
+S0456	Nomascus_concolor	Nomascus	Other herbivores
+S0443	Nomascus_concolor	Nomascus	Other herbivores
+S0457	Nomascus_concolor	Nomascus	Other herbivores
+S0444	Nomascus_concolor	Nomascus	Other herbivores
+S0438	Nomascus_concolor	Nomascus	Other herbivores
+S0434	Nomascus_concolor	Nomascus	Other herbivores
+S0437	Nomascus_concolor	Nomascus	Other herbivores
+S0405	Nomascus_concolor	Nomascus	Other herbivores
+S0415	Nomascus_concolor	Nomascus	Other herbivores
+S0402	Nomascus_concolor	Nomascus	Other herbivores
+S0453	Nomascus_concolor	Nomascus	Other herbivores
+S0403	Nomascus_concolor	Nomascus	Other herbivores
+S0404	Nomascus_concolor	Nomascus	Other herbivores
+S0062	Indri_indri	Indri	Folivore
+S0066	Indri_indri	Indri	Folivore
+S0067	Indri_indri	Indri	Folivore
+S0092	Indri_indri	Indri	Folivore
+S0061	Indri_indri	Indri	Folivore
+S0065	Indri_indri	Indri	Folivore
+S0068	Indri_indri	Indri	Folivore
+S0075	Indri_indri	Indri	Folivore
+S0072	Indri_indri	Indri	Folivore
+S0076	Indri_indri	Indri	Folivore
+S0088	Indri_indri	Indri	Folivore
+S0060	Indri_indri	Indri	Folivore
+S0064	Indri_indri	Indri	Folivore
+S0071	Indri_indri	Indri	Folivore
+S0093	Indri_indri	Indri	Folivore
+S0097	Indri_indri	Indri	Folivore
+S0069	Indri_indri	Indri	Folivore
+S0070	Indri_indri	Indri	Folivore
+S0073	Indri_indri	Indri	Folivore
+S0063	Indri_indri	Indri	Folivore
+S0074	Indri_indri	Indri	Folivore
+S0009	Propithecus_verreauxi	Propithecus	Other herbivores
+S0003	Propithecus_verreauxi	Propithecus	Other herbivores
+S0010	Propithecus_verreauxi	Propithecus	Other herbivores
+S0128	Propithecus_coquereli	Propithecus	Other herbivores
+S0129	Propithecus_coquereli	Propithecus	Other herbivores
+S0125	Propithecus_coquereli	Propithecus	Other herbivores
+S0124	Propithecus_coquereli	Propithecus	Other herbivores
+S0126	Propithecus_coquereli	Propithecus	Other herbivores
+S0123	Propithecus_coquereli	Propithecus	Other herbivores
+S0130	Propithecus_coquereli	Propithecus	Other herbivores
+S0014	Propithecus_edwardsi	Propithecus	Other herbivores
+S0017	Propithecus_edwardsi	Propithecus	Other herbivores
+S0098	Propithecus_diadema	Propithecus	Other herbivores
+S0094	Propithecus_diadema	Propithecus	Other herbivores
+S0095	Propithecus_diadema	Propithecus	Other herbivores
+S0090	Propithecus_diadema	Propithecus	Other herbivores
+S0089	Propithecus_diadema	Propithecus	Other herbivores
+S0096	Propithecus_diadema	Propithecus	Other herbivores
+S0091	Propithecus_diadema	Propithecus	Other herbivores
+S0099	Propithecus_diadema	Propithecus	Other herbivores
+S0078	Trachypithecus_delacouri	Trachypithecus	Folivore
+S0086	Trachypithecus_hatinhensis	Trachypithecus	Folivore
+S0372	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0373	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0514	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0517	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0518	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0513	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0516	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0522	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0523	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0512	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0515	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0519	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0524	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0520	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0511	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0521	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0374	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0355	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0371	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0367	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0370	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0365	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0368	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0369	Rhinopithecus_roxellana	Rhinopithecus	Folivore
+S0079	Pygathrix_nemaeus	Pygathrix	Folivore
+S0293	Rhinopithecus_bieti	Rhinopithecus	Folivore
+S0290	Rhinopithecus_bieti	Rhinopithecus	Folivore
+S0289	Rhinopithecus_bieti	Rhinopithecus	Folivore
+S0291	Rhinopithecus_bieti	Rhinopithecus	Folivore
+S0294	Rhinopithecus_bieti	Rhinopithecus	Folivore
+S0295	Rhinopithecus_bieti	Rhinopithecus	Folivore
+S0292	Rhinopithecus_bieti	Rhinopithecus	Folivore
+S0296	Rhinopithecus_bieti	Rhinopithecus	Folivore
+S0022	Chlorocebus_pygerythrus	Chlorocebus	Frugivore
+S0077	Nomascus_siki	Nomascus	Frugivore
+S0082	Nomascus_gabriellae	Nomascus	Other herbivores
+S0314	Papio_cynocephalus	Papio	Frugivore
+S0336	Papio_cynocephalus	Papio	Frugivore
+S0339	Papio_cynocephalus	Papio	Frugivore
+S0310	Papio_cynocephalus	Papio	Frugivore
+S0320	Papio_cynocephalus	Papio	Frugivore
+S0338	Papio_cynocephalus	Papio	Frugivore
+S0318	Papio_cynocephalus	Papio	Frugivore
+S0329	Papio_cynocephalus	Papio	Frugivore
+S0334	Papio_cynocephalus	Papio	Frugivore
+S0325	Papio_cynocephalus	Papio	Frugivore
+S0326	Papio_cynocephalus	Papio	Frugivore
+S0309	Papio_cynocephalus	Papio	Frugivore
+S0305	Papio_cynocephalus	Papio	Frugivore
+S0307	Papio_cynocephalus	Papio	Frugivore
+S0323	Papio_cynocephalus	Papio	Frugivore
+S0344	Papio_cynocephalus	Papio	Frugivore
+S0312	Papio_cynocephalus	Papio	Frugivore
+S0316	Papio_cynocephalus	Papio	Frugivore
+S0324	Papio_cynocephalus	Papio	Frugivore
+S0302	Papio_cynocephalus	Papio	Frugivore
+S0343	Papio_cynocephalus	Papio	Frugivore
+S0331	Papio_cynocephalus	Papio	Frugivore
+S0311	Papio_cynocephalus	Papio	Frugivore
+S0304	Papio_cynocephalus	Papio	Frugivore
+S0332	Papio_cynocephalus	Papio	Frugivore
+S0308	Papio_cynocephalus	Papio	Frugivore
+S0306	Papio_cynocephalus	Papio	Frugivore
+S0319	Papio_cynocephalus	Papio	Frugivore
+S0333	Papio_cynocephalus	Papio	Frugivore
+S0340	Papio_cynocephalus	Papio	Frugivore
+S0342	Papio_cynocephalus	Papio	Frugivore
+S0328	Papio_cynocephalus	Papio	Frugivore
+S0330	Papio_cynocephalus	Papio	Frugivore
+S0313	Papio_cynocephalus	Papio	Frugivore
+S0298	Papio_cynocephalus	Papio	Frugivore
+S0300	Papio_cynocephalus	Papio	Frugivore
+S0322	Papio_cynocephalus	Papio	Frugivore
+S0335	Papio_cynocephalus	Papio	Frugivore
+S0315	Papio_cynocephalus	Papio	Frugivore
+S0317	Papio_cynocephalus	Papio	Frugivore
+S0303	Papio_cynocephalus	Papio	Frugivore
+S0321	Papio_cynocephalus	Papio	Frugivore
+S0337	Papio_cynocephalus	Papio	Frugivore
+S0341	Papio_cynocephalus	Papio	Frugivore
+S0297	Papio_cynocephalus	Papio	Frugivore
+S0299	Papio_cynocephalus	Papio	Frugivore
+S0301	Papio_cynocephalus	Papio	Frugivore
+S0327	Papio_cynocephalus	Papio	Frugivore
+S0085	Papio_ursinus	Papio	Other herbivores
+S0391	Pan_troglodytes	Pan	Frugivore
+S0031	Papio_anubis	Papio	Frugivore
+S0006	Chlorocebus_pygerythrus	Chlorocebus	Frugivore
+S0004	Chlorocebus_pygerythrus	Chlorocebus	Frugivore
+S0025	Papio_anubis	Papio	Frugivore
+S0026	Papio_anubis	Papio	Frugivore
+S0013	Eulemur_rubriventer	Eulemur	Other herbivores
+S0019	Eulemur_rubriventer	Eulemur	Other herbivores
+S0021	Eulemur_rubriventer	Eulemur	Other herbivores
+S0008	Colobus_guereza	Colobus	Other herbivores
+S0029	Colobus_guereza	Colobus	Other herbivores
+S0005	Colobus_guereza	Colobus	Other herbivores
+S0027	Colobus_guereza	Colobus	Other herbivores
+S0498	Macaca_thibetana	Macaca	Frugivore
+S0507	Macaca_thibetana	Macaca	Frugivore
+S0502	Macaca_thibetana	Macaca	Frugivore
+S0509	Macaca_thibetana	Macaca	Frugivore
+S0468	Macaca_thibetana	Macaca	Frugivore
+S0470	Macaca_thibetana	Macaca	Frugivore
+S0463	Macaca_thibetana	Macaca	Frugivore
+S0464	Macaca_thibetana	Macaca	Frugivore
+S0472	Macaca_thibetana	Macaca	Frugivore
+S0465	Macaca_thibetana	Macaca	Frugivore
+S0469	Macaca_thibetana	Macaca	Frugivore
+S0471	Macaca_thibetana	Macaca	Frugivore
+S0466	Macaca_thibetana	Macaca	Frugivore
+S0467	Macaca_thibetana	Macaca	Frugivore
+S0364	Macaca_mulatta	Macaca	Other herbivores
+S0366	Macaca_mulatta	Macaca	Other herbivores
+S0358	Macaca_mulatta	Macaca	Other herbivores
+S0362	Macaca_mulatta	Macaca	Other herbivores
+S0361	Macaca_mulatta	Macaca	Other herbivores
+S0359	Macaca_mulatta	Macaca	Other herbivores
+S0356	Macaca_mulatta	Macaca	Other herbivores
+S0360	Macaca_mulatta	Macaca	Other herbivores
+S0288	Macaca_mulatta	Macaca	Other herbivores
+S0357	Macaca_mulatta	Macaca	Other herbivores
+S0363	Macaca_mulatta	Macaca	Other herbivores
+S0477	Macaca_thibetana	Macaca	Frugivore
+S0504	Macaca_thibetana	Macaca	Frugivore
+S0497	Macaca_thibetana	Macaca	Frugivore
+S0500	Macaca_thibetana	Macaca	Frugivore
+S0473	Macaca_thibetana	Macaca	Frugivore
+S0510	Macaca_thibetana	Macaca	Frugivore
+S0496	Macaca_thibetana	Macaca	Frugivore
+S0480	Macaca_thibetana	Macaca	Frugivore
+S0475	Macaca_thibetana	Macaca	Frugivore
+S0476	Macaca_thibetana	Macaca	Frugivore
+S0503	Macaca_thibetana	Macaca	Frugivore
+S0508	Macaca_thibetana	Macaca	Frugivore
+S0485	Macaca_thibetana	Macaca	Frugivore
+S0489	Macaca_thibetana	Macaca	Frugivore
+S0478	Macaca_thibetana	Macaca	Frugivore
+S0506	Macaca_thibetana	Macaca	Frugivore
+S0486	Macaca_thibetana	Macaca	Frugivore
+S0491	Macaca_thibetana	Macaca	Frugivore
+S0493	Macaca_thibetana	Macaca	Frugivore
+S0484	Macaca_thibetana	Macaca	Frugivore
+S0492	Macaca_thibetana	Macaca	Frugivore
+S0499	Macaca_thibetana	Macaca	Frugivore
+S0481	Macaca_thibetana	Macaca	Frugivore
+S0488	Macaca_thibetana	Macaca	Frugivore
+S0490	Macaca_thibetana	Macaca	Frugivore
+S0479	Macaca_thibetana	Macaca	Frugivore
+S0482	Macaca_thibetana	Macaca	Frugivore
+S0474	Macaca_thibetana	Macaca	Frugivore
+S0494	Macaca_thibetana	Macaca	Frugivore
+S0495	Macaca_thibetana	Macaca	Frugivore
+S0501	Macaca_thibetana	Macaca	Frugivore
+S0505	Macaca_thibetana	Macaca	Frugivore
+S0483	Macaca_thibetana	Macaca	Frugivore
+S0487	Macaca_thibetana	Macaca	Frugivore
+S0059	Macaca_fuscata	Macaca	Other herbivores
+S0034	Macaca_fuscata	Macaca	Other herbivores
+S0040	Macaca_fuscata	Macaca	Other herbivores
+S0042	Macaca_fuscata	Macaca	Other herbivores
+S0036	Macaca_fuscata	Macaca	Other herbivores
+S0043	Macaca_fuscata	Macaca	Other herbivores
+S0037	Macaca_fuscata	Macaca	Other herbivores
+S0044	Macaca_fuscata	Macaca	Other herbivores
+S0038	Macaca_fuscata	Macaca	Other herbivores
+S0033	Macaca_fuscata	Macaca	Other herbivores
+S0039	Macaca_fuscata	Macaca	Other herbivores
+S0041	Macaca_fuscata	Macaca	Other herbivores
+S0057	Macaca_fuscata	Macaca	Other herbivores
+S0055	Macaca_fuscata	Macaca	Other herbivores
+S0045	Macaca_fuscata	Macaca	Other herbivores
+S0051	Macaca_fuscata	Macaca	Other herbivores
+S0053	Macaca_fuscata	Macaca	Other herbivores
+S0052	Macaca_fuscata	Macaca	Other herbivores
+S0054	Macaca_fuscata	Macaca	Other herbivores
+S0046	Macaca_fuscata	Macaca	Other herbivores
+S0047	Macaca_fuscata	Macaca	Other herbivores
+S0035	Macaca_fuscata	Macaca	Other herbivores
+S0048	Macaca_fuscata	Macaca	Other herbivores
+S0049	Macaca_fuscata	Macaca	Other herbivores
+S0056	Macaca_fuscata	Macaca	Other herbivores
+S0050	Macaca_fuscata	Macaca	Other herbivores
+S0058	Macaca_fuscata	Macaca	Other herbivores
+S0134	Pan_troglodytes	Pan	Frugivore
+S0146	Pan_troglodytes	Pan	Frugivore
+S0139	Pan_troglodytes	Pan	Frugivore
+S0278	Pan_troglodytes	Pan	Frugivore
+S0261	Pan_troglodytes	Pan	Frugivore
+S0281	Pan_troglodytes	Pan	Frugivore
+S0145	Pan_troglodytes	Pan	Frugivore
+S0272	Pan_troglodytes	Pan	Frugivore
+S0236	Pan_troglodytes	Pan	Frugivore
+S0285	Pan_troglodytes	Pan	Frugivore
+S0238	Pan_troglodytes	Pan	Frugivore
+S0284	Pan_troglodytes	Pan	Frugivore
+S0140	Pan_troglodytes	Pan	Frugivore
+S0274	Pan_troglodytes	Pan	Frugivore
+S0282	Pan_troglodytes	Pan	Frugivore
+S0135	Pan_troglodytes	Pan	Frugivore
+S0258	Pan_troglodytes	Pan	Frugivore
+S0263	Pan_troglodytes	Pan	Frugivore
+S0260	Pan_troglodytes	Pan	Frugivore
+S0286	Pan_troglodytes	Pan	Frugivore
+S0287	Pan_troglodytes	Pan	Frugivore
+S0280	Pan_troglodytes	Pan	Frugivore
+S0143	Pan_troglodytes	Pan	Frugivore
+S0239	Pan_troglodytes	Pan	Frugivore
+S0142	Pan_troglodytes	Pan	Frugivore
+S0245	Pan_troglodytes	Pan	Frugivore
+S0137	Pan_troglodytes	Pan	Frugivore
+S0136	Pan_troglodytes	Pan	Frugivore
+S0237	Pan_troglodytes	Pan	Frugivore
+S0147	Pan_troglodytes	Pan	Frugivore
+S0148	Pan_troglodytes	Pan	Frugivore
+S0131	Pan_troglodytes	Pan	Frugivore
+S0133	Pan_troglodytes	Pan	Frugivore
+S0275	Pan_troglodytes	Pan	Frugivore
+S0138	Pan_troglodytes	Pan	Frugivore
+S0144	Pan_troglodytes	Pan	Frugivore
+S0283	Pan_troglodytes	Pan	Frugivore
+S0141	Pan_troglodytes	Pan	Frugivore
+S0267	Pan_troglodytes	Pan	Frugivore
+S0262	Pan_troglodytes	Pan	Frugivore
+S0276	Pan_troglodytes	Pan	Frugivore
+S0279	Pan_troglodytes	Pan	Frugivore
+S0266	Pan_troglodytes	Pan	Frugivore
+S0268	Pan_troglodytes	Pan	Frugivore
+S0269	Pan_troglodytes	Pan	Frugivore
+S0273	Pan_troglodytes	Pan	Frugivore
+S0265	Pan_troglodytes	Pan	Frugivore
+S0277	Pan_troglodytes	Pan	Frugivore
+S0264	Pan_troglodytes	Pan	Frugivore
+S0270	Pan_troglodytes	Pan	Frugivore
+S0132	Pan_troglodytes	Pan	Frugivore
+S0271	Pan_troglodytes	Pan	Frugivore
+S0386	Pan_troglodytes	Pan	Frugivore
+S0381	Pan_troglodytes	Pan	Frugivore
+S0376	Pan_paniscus	Pan	Frugivore
+S0383	Pan_troglodytes	Pan	Frugivore
+S0387	Pan_troglodytes	Pan	Frugivore
+S0207	Pan_paniscus	Pan	Frugivore
+S0254	Pan_paniscus	Pan	Frugivore
+S0384	Pan_troglodytes	Pan	Frugivore
+S0385	Pan_troglodytes	Pan	Frugivore
+S0221	Pan_paniscus	Pan	Frugivore
+S0222	Pan_paniscus	Pan	Frugivore
+S0216	Pan_paniscus	Pan	Frugivore
+S0227	Pan_paniscus	Pan	Frugivore
+S0252	Pan_paniscus	Pan	Frugivore
+S0205	Pan_paniscus	Pan	Frugivore
+S0226	Pan_paniscus	Pan	Frugivore
+S0228	Pan_paniscus	Pan	Frugivore
+S0206	Pan_paniscus	Pan	Frugivore
+S0214	Pan_paniscus	Pan	Frugivore
+S0390	Pan_paniscus	Pan	Frugivore
+S0393	Pan_troglodytes	Pan	Frugivore
+S0392	Pan_troglodytes	Pan	Frugivore
+S0388	Pan_troglodytes	Pan	Frugivore
+S0394	Pan_troglodytes	Pan	Frugivore
+S0023	Pan_troglodytes	Pan	Frugivore
+S0007	Pan_troglodytes	Pan	Frugivore
+S0028	Pan_troglodytes	Pan	Frugivore
+S0211	Pan_troglodytes	Pan	Frugivore
+S0213	Pan_troglodytes	Pan	Frugivore
+S0212	Pan_troglodytes	Pan	Frugivore
+S0255	Pan_troglodytes	Pan	Frugivore
+S0218	Pan_troglodytes	Pan	Frugivore
+S0220	Pan_troglodytes	Pan	Frugivore
+S0233	Pan_troglodytes	Pan	Frugivore
+S0210	Pan_troglodytes	Pan	Frugivore
+S0248	Pan_troglodytes	Pan	Frugivore
+S0215	Pan_troglodytes	Pan	Frugivore
+S0232	Pan_troglodytes	Pan	Frugivore
+S0234	Pan_troglodytes	Pan	Frugivore
+S0377	Pan_troglodytes	Pan	Frugivore
+S0379	Pan_paniscus	Pan	Frugivore
+S0378	Pan_troglodytes	Pan	Frugivore
+S0375	Pan_troglodytes	Pan	Frugivore
+S0389	Pan_troglodytes	Pan	Frugivore
+S0380	Pan_paniscus	Pan	Frugivore
+S0382	Pan_paniscus	Pan	Frugivore
+S0223	Pan_troglodytes	Pan	Frugivore
+S0201	Pan_troglodytes	Pan	Frugivore
+S0251	Pan_troglodytes	Pan	Frugivore
+S0202	Pan_troglodytes	Pan	Frugivore
+S0253	Pan_troglodytes	Pan	Frugivore
+S0208	Pan_troglodytes	Pan	Frugivore
+S0217	Pan_troglodytes	Pan	Frugivore
+S0224	Pan_troglodytes	Pan	Frugivore
+S0225	Pan_troglodytes	Pan	Frugivore
+S0016	Hapalemur_aureus	Hapalemur	Folivore
+S0012	Hapalemur_aureus	Hapalemur	Folivore
+S0020	Hapalemur_aureus	Hapalemur	Folivore
+S0011	Prolemur_simus	Prolemur	Folivore
+S0030	Prolemur_simus	Prolemur	Folivore
+S0083	Chlorocebus_pygerythrus	Chlorocebus	Frugivore
+S0015	Gorilla_beringei	Gorilla	Other herbivores
+S0001	Gorilla_beringei	Gorilla	Other herbivores
+S0002	Gorilla_beringei	Gorilla	Other herbivores
+S0204	Gorilla_beringei	Gorilla	Other herbivores
+S0240	Gorilla_beringei	Gorilla	Other herbivores
+S0244	Gorilla_beringei	Gorilla	Other herbivores
+S0246	Gorilla_beringei	Gorilla	Other herbivores
+S0247	Gorilla_beringei	Gorilla	Other herbivores
+S0241	Gorilla_beringei	Gorilla	Other herbivores
+S0242	Gorilla_beringei	Gorilla	Other herbivores
+S0257	Gorilla_beringei	Gorilla	Other herbivores
+S0235	Gorilla_beringei	Gorilla	Other herbivores
+S0203	Gorilla_beringei	Gorilla	Other herbivores
+S0243	Gorilla_beringei	Gorilla	Other herbivores
+S0103	Gorilla_gorilla	Gorilla	Other herbivores
+S0105	Gorilla_gorilla	Gorilla	Other herbivores
+S0102	Gorilla_gorilla	Gorilla	Other herbivores
+S0106	Gorilla_gorilla	Gorilla	Other herbivores
+S0107	Gorilla_gorilla	Gorilla	Other herbivores
+S0101	Gorilla_gorilla	Gorilla	Other herbivores
+S0108	Gorilla_gorilla	Gorilla	Other herbivores
+S0109	Gorilla_gorilla	Gorilla	Other herbivores
+S0113	Gorilla_gorilla	Gorilla	Other herbivores
+S0110	Gorilla_gorilla	Gorilla	Other herbivores
+S0111	Gorilla_gorilla	Gorilla	Other herbivores
+S0112	Gorilla_gorilla	Gorilla	Other herbivores
+S0118	Gorilla_gorilla	Gorilla	Other herbivores
+S0121	Gorilla_gorilla	Gorilla	Other herbivores
+S0122	Gorilla_gorilla	Gorilla	Other herbivores
+S0100	Gorilla_gorilla	Gorilla	Other herbivores
+S0104	Gorilla_gorilla	Gorilla	Other herbivores
+S0119	Gorilla_gorilla	Gorilla	Other herbivores
+S0114	Gorilla_gorilla	Gorilla	Other herbivores
+S0117	Gorilla_gorilla	Gorilla	Other herbivores
+S0120	Gorilla_gorilla	Gorilla	Other herbivores
+S0115	Gorilla_gorilla	Gorilla	Other herbivores
+S0116	Gorilla_gorilla	Gorilla	Other herbivores
+S0256	Gorilla_gorilla	Gorilla	Other herbivores
+S0230	Gorilla_gorilla	Gorilla	Other herbivores
+S0249	Gorilla_gorilla	Gorilla	Other herbivores
+S0250	Gorilla_gorilla	Gorilla	Other herbivores
+S0229	Gorilla_gorilla	Gorilla	Other herbivores
+S0231	Gorilla_gorilla	Gorilla	Other herbivores
+S0209	Gorilla_gorilla	Gorilla	Other herbivores
+S0219	Gorilla_gorilla	Gorilla	Other herbivores
+S0032	Pan_troglodytes	Pan	Frugivore
+S0536	Cebus_capucinus	Cebus	Omnivore
+S0535	Cebus_capucinus	Cebus	Omnivore
+S0534	Cebus_capucinus	Cebus	Omnivore
+S0532	Cebus_capucinus	Cebus	Omnivore
+S0541	Cebus_capucinus	Cebus	Omnivore
+S0543	Cebus_capucinus	Cebus	Omnivore
+S0525	Cebus_capucinus	Cebus	Omnivore
+S0528	Cebus_capucinus	Cebus	Omnivore
+S0538	Cebus_capucinus	Cebus	Omnivore
+S0539	Cebus_capucinus	Cebus	Omnivore
+S0531	Cebus_capucinus	Cebus	Omnivore
+S0527	Cebus_capucinus	Cebus	Omnivore
+S0530	Cebus_capucinus	Cebus	Omnivore
+S0529	Cebus_capucinus	Cebus	Omnivore
+S0537	Cebus_capucinus	Cebus	Omnivore
+S0540	Cebus_capucinus	Cebus	Omnivore
+S0533	Cebus_capucinus	Cebus	Omnivore
+S0526	Cebus_capucinus	Cebus	Omnivore
+S0542	Cebus_capucinus	Cebus	Omnivore
+S0127	Propithecus_coquereli	Propithecus	Other herbivores
+S0259	Pan_troglodytes	Pan	Frugivore
+FBGK8J	Cephalopachus_bancanus	Cephalopachus	Insectivore
+FBGK7J	Cephalopachus_bancanus	Cephalopachus	Insectivore
+FBGK1J	Cephalopachus_bancanus	Cephalopachus	Insectivore
+FBGK2B	Cephalopachus_bancanus	Cephalopachus	Insectivore
+S0081	Xanthonycticebus_pygmaeus	Xanthonycticebus	Omnivore
+S0080	Xanthonycticebus_pygmaeus	Xanthonycticebus	Omnivore
+S0087	Xanthonycticebus_pygmaeus	Xanthonycticebus	Omnivore
+S0018	Microcebus_murinus	Microcebus	Omnivore
+S0024	Microcebus_murinus	Microcebus	Omnivore

@@ -15,21 +15,21 @@ stopifnot(nrow(catalogue) == 744L, nrow(binary) == 2978L,
 group <- membership$binary_limma_group[match(binary$sgb_id, membership$sgb_id)]
 animal <- which(group == "Animal-inclusive")
 plant <- which(group == "Plant-dominated")
-stopifnot(length(animal) == 238L, length(plant) == 512L)
+stopifnot(length(animal) == 239L, length(plant) == 475L)
 one_trait <- function(j) {
   z <- binary[[catalogue$matrix_column[[j]]]]
   stopifnot(all(z %in% 0:1))
   a <- sum(z[animal] == 1L)
   b <- sum(z[plant] == 1L)
-  p <- fisher.test(matrix(c(a, 238L-a, b, 512L-b), nrow=2L, byrow=TRUE),
+  p <- fisher.test(matrix(c(a, 239L-a, b, 475L-b), nrow=2L, byrow=TRUE),
                    alternative="two.sided")$p.value
   data.table(resource=catalogue$resource[[j]], trait=catalogue$endpoint[[j]],
              trait_label=catalogue$label[[j]],
              matrix_column=catalogue$matrix_column[[j]],
-             animal_present=a, animal_absent=238L-a,
-             plant_present=b, plant_absent=512L-b,
-             animal_prevalence=a/238, plant_prevalence=b/512,
-             prevalence_difference_pp=100*(a/238-b/512), fisher_p=p)
+             animal_present=a, animal_absent=239L-a,
+             plant_present=b, plant_absent=475L-b,
+             animal_prevalence=a/239, plant_prevalence=b/475,
+             prevalence_difference_pp=100*(a/239-b/475), fisher_p=p)
 }
 result <- rbindlist(lapply(seq_len(nrow(catalogue)), one_trait))
 result[, bh_q_by_resource := p.adjust(fisher_p, "BH"), by=resource]

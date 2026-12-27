@@ -1,0 +1,548 @@
+sample_id	species	continent	diet	country	inclusion	s1_Gb	nonhost_size_Gb
+S0001	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	1.290101	1.290101
+S0002	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	1.276463	1.276463
+S0003	Propithecus_verreauxi	Africa	Other herbivores	Madagascar	Include	1.672842	1.672842
+S0004	Chlorocebus_pygerythrus	Africa	Frugivore	Uganda	Include	1.38058	1.38058
+S0005	Colobus_guereza	Africa	Other herbivores	Uganda	Include	1.21169	1.21169
+S0006	Chlorocebus_pygerythrus	Africa	Frugivore	Uganda	Include	1.406224	1.406224
+S0007	Pan_troglodytes	Africa	Frugivore	Uganda	Include	1.043876	1.043876
+S0008	Colobus_guereza	Africa	Other herbivores	Uganda	Include	1.421636	1.421636
+S0009	Propithecus_verreauxi	Africa	Other herbivores	Madagascar	Include	1.815008	1.815008
+S0010	Propithecus_verreauxi	Africa	Other herbivores	Madagascar	Include	1.447118	1.447118
+S0011	Prolemur_simus	Africa	Folivore	Madagascar	Include	1.901973	1.901973
+S0012	Hapalemur_aureus	Africa	Folivore	Madagascar	Include	1.632145	1.632145
+S0013	Eulemur_rubriventer	Africa	Other herbivores	Madagascar	Include	1.838499	1.838499
+S0014	Propithecus_edwardsi	Africa	Other herbivores	Madagascar	Include	1.548958	1.548958
+S0015	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	1.121123	1.121123
+S0016	Hapalemur_aureus	Africa	Folivore	Madagascar	Include	1.779735	1.779735
+S0017	Propithecus_edwardsi	Africa	Other herbivores	Madagascar	Include	1.365326	1.365326
+S0018	Microcebus_murinus	Africa	Omnivore	Madagascar	Include	1.476377	1.476377
+S0019	Eulemur_rubriventer	Africa	Other herbivores	Madagascar	Include	1.763941	1.763941
+S0020	Hapalemur_aureus	Africa	Folivore	Madagascar	Include	1.938723	1.938723
+S0021	Eulemur_rubriventer	Africa	Other herbivores	Madagascar	Include	1.922622	1.922622
+S0022	Chlorocebus_pygerythrus	Africa	Frugivore	Uganda	Include	1.328517	1.328517
+S0023	Pan_troglodytes	Africa	Frugivore	Uganda	Include	1.35181	1.35181
+S0024	Microcebus_murinus	Africa	Omnivore	Madagascar	Include	1.043508	1.043508
+S0025	Papio_anubis	Africa	Frugivore	Uganda	Include	1.27357	1.27357
+S0026	Papio_anubis	Africa	Frugivore	Uganda	Include	1.613754	1.613754
+S0027	Colobus_guereza	Africa	Other herbivores	Uganda	Include	1.404214	1.404214
+S0028	Pan_troglodytes	Africa	Frugivore	Uganda	Include	1.023031	1.023031
+S0029	Colobus_guereza	Africa	Other herbivores	Uganda	Include	1.829737	1.829737
+S0030	Prolemur_simus	Africa	Folivore	Madagascar	Include	1.762	1.762
+S0031	Papio_anubis	Africa	Frugivore	Uganda	Include	1.876319	1.876319
+S0032	Pan_troglodytes	Africa	Frugivore	Uganda	Include	2.03	2.03
+S0033	Macaca_fuscata	Asia	Other herbivores	Japan	Include	15.147441	15.147441
+S0034	Macaca_fuscata	Asia	Other herbivores	Japan	Include	3.432336	3.432336
+S0035	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.86429	1.86429
+S0036	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.529426	1.529426
+S0037	Macaca_fuscata	Asia	Other herbivores	Japan	Include	5.273811	5.273811
+S0038	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.274667	1.274667
+S0039	Macaca_fuscata	Asia	Other herbivores	Japan	Include	0.89088	0.89088
+S0040	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.841595	1.841595
+S0041	Macaca_fuscata	Asia	Other herbivores	Japan	Include	0.643878	0.643878
+S0042	Macaca_fuscata	Asia	Other herbivores	Japan	Include	2.567658	2.567658
+S0043	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.604812	1.604812
+S0044	Macaca_fuscata	Asia	Other herbivores	Japan	Include	4.377105	4.377105
+S0045	Macaca_fuscata	Asia	Other herbivores	Japan	Include	2.568465	2.568465
+S0046	Macaca_fuscata	Asia	Other herbivores	Japan	Include	2.177494	2.177494
+S0047	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.125551	1.125551
+S0048	Macaca_fuscata	Asia	Other herbivores	Japan	Include	0.565334	0.565334
+S0049	Macaca_fuscata	Asia	Other herbivores	Japan	Include	0.641026	0.641026
+S0050	Macaca_fuscata	Asia	Other herbivores	Japan	Include	0.506818	0.506818
+S0051	Macaca_fuscata	Asia	Other herbivores	Japan	Include	14.358778	14.358778
+S0052	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.294973	1.294973
+S0053	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.626019	1.626019
+S0054	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.252046	1.252046
+S0055	Macaca_fuscata	Asia	Other herbivores	Japan	Include	1.207611	1.207611
+S0056	Macaca_fuscata	Asia	Other herbivores	Japan	Include	0.720429	0.720429
+S0057	Macaca_fuscata	Asia	Other herbivores	Japan	Include	7.798147	7.798147
+S0058	Macaca_fuscata	Asia	Other herbivores	Japan	Include	2.570416	2.570416
+S0059	Macaca_fuscata	Asia	Other herbivores	Japan	Include	3.747379	3.747379
+S0060	Indri_indri	Africa	Folivore	Madagascar	Include	4.598627	4.598627
+S0061	Indri_indri	Africa	Folivore	Madagascar	Include	4.351101	4.351101
+S0062	Indri_indri	Africa	Folivore	Madagascar	Include	6.554227	6.554227
+S0063	Indri_indri	Africa	Folivore	Madagascar	Include	4.876508	4.876508
+S0064	Indri_indri	Africa	Folivore	Madagascar	Include	2.740947	2.740947
+S0065	Indri_indri	Africa	Folivore	Madagascar	Include	6.944535	6.944535
+S0066	Indri_indri	Africa	Folivore	Madagascar	Include	3.073351	3.073351
+S0067	Indri_indri	Africa	Folivore	Madagascar	Include	9.076839	9.076839
+S0068	Indri_indri	Africa	Folivore	Madagascar	Include	2.735064	2.735064
+S0069	Indri_indri	Africa	Folivore	Madagascar	Include	8.747935	8.747935
+S0070	Indri_indri	Africa	Folivore	Madagascar	Include	16.817349	16.817349
+S0071	Indri_indri	Africa	Folivore	Madagascar	Include	5.123792	5.123792
+S0072	Indri_indri	Africa	Folivore	Madagascar	Include	6.65583	6.65583
+S0073	Indri_indri	Africa	Folivore	Madagascar	Include	3.902045	3.902045
+S0074	Indri_indri	Africa	Folivore	Madagascar	Include	4.208852	4.208852
+S0075	Indri_indri	Africa	Folivore	Madagascar	Include	6.559151	6.559151
+S0076	Indri_indri	Africa	Folivore	Madagascar	Include	11.595623	11.595623
+S0077	Nomascus_siki	Asia	Frugivore	Vietnam	Include	0.250301	0.250301
+S0078	Trachypithecus_delacouri	Asia	Folivore	Vietnam	Include	0.217161	0.217161
+S0079	Pygathrix_nemaeus	Asia	Folivore	Vietnam	Include	0.298754	0.298754
+S0080	Xanthonycticebus_pygmaeus	Asia	Omnivore	Vietnam	Include	0.274188	0.274188
+S0081	Xanthonycticebus_pygmaeus	Asia	Omnivore	Vietnam	Include	0.326747	0.326747
+S0082	Nomascus_gabriellae	Asia	Other herbivores	Vietnam	Include	0.319526	0.319526
+S0083	Chlorocebus_pygerythrus	Africa	Frugivore	South Africa	Include	0.176713	0.176713
+S0084	Chlorocebus_pygerythrus	Europe	Frugivore	Austria	Non-include	0.175993	0.175993
+S0085	Papio_ursinus	Africa	Other herbivores	South Africa	Include	0.350303	0.350303
+S0086	Trachypithecus_hatinhensis	Asia	Folivore	Vietnam	Include	0.29168	0.29168
+S0087	Xanthonycticebus_pygmaeus	Asia	Omnivore	Vietnam	Include	0.187195	0.187195
+FBGK1J	Cephalopachus_bancanus	Asia	Insectivore	Indonesia	Include	13.076564	13.076564
+FBGK2B	Cephalopachus_bancanus	Asia	Insectivore	Indonesia	Include	9.954994	9.954994
+FBGK7J	Cephalopachus_bancanus	Asia	Insectivore	Indonesia	Include	12.22528	12.22528
+FBGK8J	Cephalopachus_bancanus	Asia	Insectivore	Indonesia	Include	11.52339	11.52339
+S0088	Indri_indri	Africa	Folivore	Madagascar	Include	4.058694	4.058694
+S0089	Propithecus_diadema	Africa	Other herbivores	Madagascar	Include	4.058864	4.058864
+S0090	Propithecus_diadema	Africa	Other herbivores	Madagascar	Include	4.174982	4.174982
+S0091	Propithecus_diadema	Africa	Other herbivores	Madagascar	Include	5.580603	5.580603
+S0092	Indri_indri	Africa	Folivore	Madagascar	Include	4.585617	4.585617
+S0093	Indri_indri	Africa	Folivore	Madagascar	Include	4.219599	4.219599
+S0094	Propithecus_diadema	Africa	Other herbivores	Madagascar	Include	5.347238	5.347238
+S0095	Propithecus_diadema	Africa	Other herbivores	Madagascar	Include	5.112771	5.112771
+S0096	Propithecus_diadema	Africa	Other herbivores	Madagascar	Include	3.929401	3.929401
+S0097	Indri_indri	Africa	Folivore	Madagascar	Include	4.466623	4.466623
+S0098	Propithecus_diadema	Africa	Other herbivores	Madagascar	Include	5.21705	5.21705
+S0099	Propithecus_diadema	Africa	Other herbivores	Madagascar	Include	5.452327	5.452327
+S0100	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	3.805158	3.805158
+S0101	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.665777	4.665777
+S0102	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.708799	4.708799
+S0103	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	3.984464	3.984464
+S0104	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	5.384943	5.384943
+S0105	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	3.951578	3.951578
+S0106	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.739107	4.739107
+S0107	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.512982	4.512982
+S0108	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	1.249484	1.249484
+S0109	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	7.763117	7.763117
+S0110	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.622474	4.622474
+S0111	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.825167	4.825167
+S0112	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.176064	4.176064
+S0113	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	3.752621	3.752621
+S0114	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	5.711617	5.711617
+S0115	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	5.639673	5.639673
+S0116	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.328206	4.328206
+S0117	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	3.931788	3.931788
+S0118	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	5.079258	5.079258
+S0119	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	3.853342	3.853342
+S0120	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.812942	4.812942
+S0121	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	5.125678	5.125678
+S0122	Gorilla_gorilla	Africa	Other herbivores	Central African Republic	Include	4.094758	4.094758
+S0123	Propithecus_coquereli	Africa	Other herbivores	Madagascar	Include	0.349636	0.349636
+S0124	Propithecus_coquereli	Africa	Other herbivores	Madagascar	Include	0.357958	0.357958
+S0125	Propithecus_coquereli	Africa	Other herbivores	Madagascar	Include	0.467753	0.467753
+S0126	Propithecus_coquereli	Africa	Other herbivores	Madagascar	Include	0.352684	0.352684
+S0127	Propithecus_coquereli	Africa	Other herbivores	Madagascar	Include	0.425549	0.425549
+S0128	Propithecus_coquereli	Africa	Other herbivores	Madagascar	Include	0.544773	0.544773
+S0129	Propithecus_coquereli	Africa	Other herbivores	Madagascar	Include	0.614876	0.614876
+S0130	Propithecus_coquereli	Africa	Other herbivores	Madagascar	Include	1.217915	1.217915
+S0131	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	3.643413	3.643413
+S0132	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	3.030814	3.030814
+S0133	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	3.584106	3.584106
+S0134	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	4.275676	4.275676
+S0135	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.901294	2.901294
+S0136	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.706696	2.706696
+S0137	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	3.379228	3.379228
+S0138	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	3.202056	3.202056
+S0139	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	0.587384	0.587384
+S0140	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	1.894152	1.894152
+S0141	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.414031	2.414031
+S0142	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.680347	2.680347
+S0143	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.637252	2.637252
+S0144	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	1.941481	1.941481
+S0145	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.981054	2.981054
+S0146	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	3.356856	3.356856
+S0147	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	3.009463	3.009463
+S0148	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.5646	2.5646
+S0149	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.425449	4.425449
+S0150	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.035322	2.035322
+S0151	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	1.191937	1.191937
+S0152	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.468899	3.468899
+S0153	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	1.764396	1.764396
+S0154	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.213709	3.213709
+S0155	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.496512	2.496512
+S0156	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	5.118157	5.118157
+S0157	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.916293	3.916293
+S0158	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.979698	2.979698
+S0159	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.074531	4.074531
+S0160	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.684345	3.684345
+S0161	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.251978	3.251978
+S0162	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.122421	3.122421
+S0163	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.436626	3.436626
+S0164	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.767867	3.767867
+S0165	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.887021	3.887021
+S0166	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.194885	3.194885
+S0167	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.23193	4.23193
+S0168	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	1.504621	1.504621
+S0169	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	1.787339	1.787339
+S0170	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.575922	3.575922
+S0171	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.160275	4.160275
+S0172	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	1.434537	1.434537
+S0173	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.055952	4.055952
+S0174	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.526924	3.526924
+S0175	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.116179	4.116179
+S0176	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.659384	3.659384
+S0177	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.858656	2.858656
+S0178	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.263672	3.263672
+S0179	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.213479	3.213479
+S0180	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	5.226578	5.226578
+S0181	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.411093	4.411093
+S0182	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.594853	3.594853
+S0183	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.287616	3.287616
+S0184	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.558497	3.558497
+S0185	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.594178	3.594178
+S0186	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.418207	2.418207
+S0187	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.966065	4.966065
+S0188	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.855163	3.855163
+S0189	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.457401	4.457401
+S0190	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	4.02992	4.02992
+S0191	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.39705	2.39705
+S0192	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.533314	2.533314
+S0193	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.244338	3.244338
+S0194	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.412335	2.412335
+S0195	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.366205	3.366205
+S0196	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	3.913419	3.913419
+S0197	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.353591	2.353591
+S0198	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	8.105174	8.105174
+S0199	Pan_troglodytes	Europe	Frugivore	Germany	Non-include	2.110248	2.110248
+S0200	Pan_paniscus	Europe	Frugivore	Germany	Non-include	3.838881	3.838881
+S0201	Pan_troglodytes	Africa	Frugivore	Gabon	Include	7.43569	7.43569
+S0202	Pan_troglodytes	Africa	Frugivore	Gabon	Include	1.645915	1.645915
+S0203	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	1.896429	1.896429
+S0204	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	1.731829	1.731829
+S0205	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	8.156551	8.156551
+S0206	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	9.114676	9.114676
+S0207	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	7.070038	7.070038
+S0208	Pan_troglodytes	Africa	Frugivore	Gabon	Include	1.529729	1.529729
+S0209	Gorilla_gorilla	Africa	Other herbivores	Gabon	Include	1.380532	1.380532
+S0210	Pan_troglodytes	Africa	Frugivore	Uganda	Include	4.744816	4.744816
+S0211	Pan_troglodytes	Africa	Frugivore	Uganda	Include	8.810721	8.810721
+S0212	Pan_troglodytes	Africa	Frugivore	Uganda	Include	8.460505	8.460505
+S0213	Pan_troglodytes	Africa	Frugivore	Uganda	Include	4.577821	4.577821
+S0214	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	0.188816	0.188816
+S0215	Pan_troglodytes	Africa	Frugivore	Uganda	Include	8.103228	8.103228
+S0216	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	8.593376	8.593376
+S0217	Pan_troglodytes	Africa	Frugivore	Gabon	Include	2.794229	2.794229
+S0218	Pan_troglodytes	Africa	Frugivore	Uganda	Include	6.805842	6.805842
+S0219	Gorilla_gorilla	Africa	Other herbivores	Gabon	Include	1.50553	1.50553
+S0220	Pan_troglodytes	Africa	Frugivore	Uganda	Include	1.196763	1.196763
+S0221	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	4.256042	4.256042
+S0222	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	5.3128	5.3128
+S0223	Pan_troglodytes	Africa	Frugivore	Gabon	Include	3.979231	3.979231
+S0224	Pan_troglodytes	Africa	Frugivore	Gabon	Include	1.7133	1.7133
+S0225	Pan_troglodytes	Africa	Frugivore	Gabon	Include	2.913527	2.913527
+S0226	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	5.099164	5.099164
+S0227	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	5.431175	5.431175
+S0228	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	5.68123	5.68123
+S0229	Gorilla_gorilla	Africa	Other herbivores	Gabon	Include	1.721438	1.721438
+S0230	Gorilla_gorilla	Africa	Other herbivores	Gabon	Include	1.489686	1.489686
+S0231	Gorilla_gorilla	Africa	Other herbivores	Gabon	Include	1.871677	1.871677
+S0232	Pan_troglodytes	Africa	Frugivore	Uganda	Include	5.992961	5.992961
+S0233	Pan_troglodytes	Africa	Frugivore	Uganda	Include	5.049367	5.049367
+S0234	Pan_troglodytes	Africa	Frugivore	Uganda	Include	6.743519	6.743519
+S0235	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	5.396157	5.396157
+S0236	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	4.502116	4.502116
+S0237	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	5.742502	5.742502
+S0238	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	5.345255	5.345255
+S0239	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	6.009581	6.009581
+S0240	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	5.892423	5.892423
+S0241	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	5.530876	5.530876
+S0242	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	7.646478	7.646478
+S0243	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	5.575372	5.575372
+S0244	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	5.431615	5.431615
+S0245	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	4.916199	4.916199
+S0246	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	5.245284	5.245284
+S0247	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	6.538242	6.538242
+S0248	Pan_troglodytes	Africa	Frugivore	Uganda	Include	6.447772	6.447772
+S0249	Gorilla_gorilla	Africa	Other herbivores	Gabon	Include	1.070545	1.070545
+S0250	Gorilla_gorilla	Africa	Other herbivores	Gabon	Include	3.211823	3.211823
+S0251	Pan_troglodytes	Africa	Frugivore	Gabon	Include	2.593117	2.593117
+S0252	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	3.772553	3.772553
+S0253	Pan_troglodytes	Africa	Frugivore	Gabon	Include	0.809843	0.809843
+S0254	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	4.786638	4.786638
+S0255	Pan_troglodytes	Africa	Frugivore	Uganda	Include	5.467931	5.467931
+S0256	Gorilla_gorilla	Africa	Other herbivores	Gabon	Include	5.540754	5.540754
+S0257	Gorilla_beringei	Africa	Other herbivores	Uganda	Include	4.079844	4.079844
+S0258	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	5.569298	5.569298
+S0259	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	8.255246	8.255246
+S0260	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	6.904113	6.904113
+S0261	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	6.58072	6.58072
+S0262	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	5.339554	5.339554
+S0263	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	5.305588	5.305588
+S0264	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	4.590531	4.590531
+S0265	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	4.857627	4.857627
+S0266	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	5.022852	5.022852
+S0267	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	6.89799	6.89799
+S0268	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.886142	2.886142
+S0269	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.93621	2.93621
+S0270	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.66224	2.66224
+S0271	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	3.346597	3.346597
+S0272	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.931322	2.931322
+S0273	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.485297	2.485297
+S0274	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.431061	2.431061
+S0275	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.953434	2.953434
+S0276	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	1.37674	1.37674
+S0277	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.9144	2.9144
+S0278	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.742484	2.742484
+S0279	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.155632	2.155632
+S0280	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	4.359178	4.359178
+S0281	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	5.266127	5.266127
+S0282	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.903519	2.903519
+S0283	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.749728	2.749728
+S0284	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.514431	2.514431
+S0285	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.539707	2.539707
+S0286	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	2.965839	2.965839
+S0287	Pan_troglodytes	Africa	Frugivore	Côte d'Ivoire	Include	3.187034	3.187034
+S0288	Macaca_mulatta	Asia	Other herbivores	China	Include	23.688692	23.688692
+S0289	Rhinopithecus_bieti	Asia	Folivore	China	Include	16.867373	16.867373
+S0290	Rhinopithecus_bieti	Asia	Folivore	China	Include	15.396128	15.396128
+S0291	Rhinopithecus_bieti	Asia	Folivore	China	Include	21.35327	21.35327
+S0292	Rhinopithecus_bieti	Asia	Folivore	China	Include	18.786428	18.786428
+S0293	Rhinopithecus_bieti	Asia	Folivore	China	Include	17.143502	17.143502
+S0294	Rhinopithecus_bieti	Asia	Folivore	China	Include	10.710545	10.710545
+S0295	Rhinopithecus_bieti	Asia	Folivore	China	Include	14.59724	14.59724
+S0296	Rhinopithecus_bieti	Asia	Folivore	China	Include	16.40025	16.40025
+S0297	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	9.50528	9.50528
+S0298	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	2.643683	2.643683
+S0299	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	2.863541	2.863541
+S0300	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	8.768703	8.768703
+S0301	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	4.116289	4.116289
+S0302	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.806639	1.806639
+S0303	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	3.883455	3.883455
+S0304	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	2.439998	2.439998
+S0305	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.723706	1.723706
+S0306	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.726954	1.726954
+S0307	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	4.156831	4.156831
+S0308	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	2.202262	2.202262
+S0309	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.927945	1.927945
+S0310	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.043745	1.043745
+S0311	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.43183	1.43183
+S0312	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.78077	1.78077
+S0313	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.645941	1.645941
+S0314	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.496256	1.496256
+S0315	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.327316	1.327316
+S0316	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.091778	1.091778
+S0317	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.262479	1.262479
+S0318	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	0.998128	0.998128
+S0319	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.717481	1.717481
+S0320	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.586244	1.586244
+S0321	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	0.914605	0.914605
+S0322	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.455418	1.455418
+S0323	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.316408	1.316408
+S0324	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.36261	1.36261
+S0325	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.201224	1.201224
+S0326	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	3.092929	3.092929
+S0327	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.98074	1.98074
+S0328	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.873214	1.873214
+S0329	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	2.123009	2.123009
+S0330	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.602696	1.602696
+S0331	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	2.260177	2.260177
+S0332	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.622579	1.622579
+S0333	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.912156	1.912156
+S0334	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.792008	1.792008
+S0335	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	2.149849	2.149849
+S0336	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.800948	1.800948
+S0337	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.750492	1.750492
+S0338	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	2.821351	2.821351
+S0339	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	0.836997	0.836997
+S0340	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	7.269745	7.269745
+S0341	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	5.663617	5.663617
+S0342	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.566391	1.566391
+S0343	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	1.29999	1.29999
+S0344	Papio_cynocephalus	Africa	Frugivore	Kenya	Include	3.440338	3.440338
+S0345	Nomascus_annamensis	Asia	Frugivore	China	Non-include	6.177873	6.177873
+S0346	Nomascus_annamensis	Asia	Frugivore	China	Non-include	7.029412	7.029412
+S0347	Hylobates_pileatus	Asia	Frugivore	China	Non-include	7.527803	7.527803
+S0348	Nomascus_annamensis	Asia	Frugivore	China	Non-include	7.622809	7.622809
+S0349	Nomascus_leucogenys	Asia	Other herbivores	China	Non-include	6.9972	6.9972
+S0350	Nomascus_annamensis	Asia	Frugivore	China	Non-include	7.289661	7.289661
+S0351	Nomascus_leucogenys	Asia	Other herbivores	China	Non-include	7.728256	7.728256
+S0352	Nomascus_leucogenys	Asia	Other herbivores	China	Non-include	7.585165	7.585165
+S0353	Nomascus_annamensis	Asia	Frugivore	China	Non-include	7.549782	7.549782
+S0354	Hylobates_pileatus	Asia	Frugivore	China	Non-include	6.684903	6.684903
+S0355	Rhinopithecus_roxellana	Asia	Folivore	China	Include	7.616559	7.616559
+S0356	Macaca_mulatta	Asia	Other herbivores	China	Include	7.227549	7.227549
+S0357	Macaca_mulatta	Asia	Other herbivores	China	Include	9.809899	9.809899
+S0358	Macaca_mulatta	Asia	Other herbivores	China	Include	8.87056	8.87056
+S0359	Macaca_mulatta	Asia	Other herbivores	China	Include	8.645171	8.645171
+S0360	Macaca_mulatta	Asia	Other herbivores	China	Include	9.203008	9.203008
+S0361	Macaca_mulatta	Asia	Other herbivores	China	Include	7.081433	7.081433
+S0362	Macaca_mulatta	Asia	Other herbivores	China	Include	8.523222	8.523222
+S0363	Macaca_mulatta	Asia	Other herbivores	China	Include	10.138989	10.138989
+S0364	Macaca_mulatta	Asia	Other herbivores	China	Include	9.611309	9.611309
+S0365	Rhinopithecus_roxellana	Asia	Folivore	China	Include	7.650018	7.650018
+S0366	Macaca_mulatta	Asia	Other herbivores	China	Include	5.780159	5.780159
+S0367	Rhinopithecus_roxellana	Asia	Folivore	China	Include	8.766214	8.766214
+S0368	Rhinopithecus_roxellana	Asia	Folivore	China	Include	6.396339	6.396339
+S0369	Rhinopithecus_roxellana	Asia	Folivore	China	Include	4.00487	4.00487
+S0370	Rhinopithecus_roxellana	Asia	Folivore	China	Include	5.032775	5.032775
+S0371	Rhinopithecus_roxellana	Asia	Folivore	China	Include	7.388028	7.388028
+S0372	Rhinopithecus_roxellana	Asia	Folivore	China	Include	9.756259	9.756259
+S0373	Rhinopithecus_roxellana	Asia	Folivore	China	Include	6.476109	6.476109
+S0374	Rhinopithecus_roxellana	Asia	Folivore	China	Include	7.803333	7.803333
+S0375	Pan_troglodytes	Africa	Frugivore	Gabon	Include	14.085629	14.085629
+S0376	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	14.633922	14.633922
+S0377	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	17.079524	17.079524
+S0378	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	27.508021	27.508021
+S0379	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	6.948041	6.948041
+S0380	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	16.211332	16.211332
+S0381	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	3.462868	3.462868
+S0382	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	7.066834	7.066834
+S0383	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	23.356072	23.356072
+S0384	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	12.527541	12.527541
+S0385	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	34.294122	34.294122
+S0386	Pan_troglodytes	Africa	Frugivore	Gabon	Include	19.628849	19.628849
+S0387	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	10.307511	10.307511
+S0388	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	15.043453	15.043453
+S0389	Pan_troglodytes	Africa	Frugivore	Gabon	Include	12.718029	12.718029
+S0390	Pan_paniscus	Africa	Frugivore	Democratic Republic of the Congo	Include	20.08813	20.08813
+S0391	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	13.410631	13.410631
+S0392	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	5.395123	5.395123
+S0393	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	8.080092	8.080092
+S0394	Pan_troglodytes	Africa	Frugivore	Tanzania	Include	11.332696	11.332696
+S0395	Nomascus_concolor	Asia	Other herbivores	China	Include	23.302381	23.302381
+S0396	Nomascus_concolor	Asia	Other herbivores	China	Include	25.980449	25.980449
+S0397	Nomascus_concolor	Asia	Other herbivores	China	Include	25.04786	25.04786
+S0398	Nomascus_concolor	Asia	Other herbivores	China	Include	24.334905	24.334905
+S0399	Nomascus_concolor	Asia	Other herbivores	China	Include	25.99715	25.99715
+S0400	Nomascus_concolor	Asia	Other herbivores	China	Include	23.99082	23.99082
+S0401	Nomascus_concolor	Asia	Other herbivores	China	Include	24.123165	24.123165
+S0402	Nomascus_concolor	Asia	Other herbivores	China	Include	25.206296	25.206296
+S0403	Nomascus_concolor	Asia	Other herbivores	China	Include	27.955986	27.955986
+S0404	Nomascus_concolor	Asia	Other herbivores	China	Include	27.960895	27.960895
+S0405	Nomascus_concolor	Asia	Other herbivores	China	Include	26.350899	26.350899
+S0406	Nomascus_concolor	Asia	Other herbivores	China	Include	24.122202	24.122202
+S0407	Nomascus_concolor	Asia	Other herbivores	China	Include	17.207303	17.207303
+S0408	Nomascus_concolor	Asia	Other herbivores	China	Include	23.260601	23.260601
+S0409	Nomascus_concolor	Asia	Other herbivores	China	Include	26.627139	26.627139
+S0410	Nomascus_concolor	Asia	Other herbivores	China	Include	23.746508	23.746508
+S0411	Nomascus_concolor	Asia	Other herbivores	China	Include	22.123726	22.123726
+S0412	Nomascus_concolor	Asia	Other herbivores	China	Include	24.23452	24.23452
+S0413	Nomascus_concolor	Asia	Other herbivores	China	Include	24.544399	24.544399
+S0414	Nomascus_concolor	Asia	Other herbivores	China	Include	22.527834	22.527834
+S0415	Nomascus_concolor	Asia	Other herbivores	China	Include	27.03153	27.03153
+S0416	Nomascus_concolor	Asia	Other herbivores	China	Include	21.696476	21.696476
+S0417	Nomascus_concolor	Asia	Other herbivores	China	Include	21.411797	21.411797
+S0418	Nomascus_concolor	Asia	Other herbivores	China	Include	22.688972	22.688972
+S0419	Nomascus_concolor	Asia	Other herbivores	China	Include	22.050703	22.050703
+S0420	Nomascus_concolor	Asia	Other herbivores	China	Include	24.340336	24.340336
+S0421	Nomascus_concolor	Asia	Other herbivores	China	Include	23.512992	23.512992
+S0422	Nomascus_concolor	Asia	Other herbivores	China	Include	21.712105	21.712105
+S0423	Nomascus_concolor	Asia	Other herbivores	China	Include	22.121723	22.121723
+S0424	Nomascus_concolor	Asia	Other herbivores	China	Include	23.399891	23.399891
+S0425	Nomascus_concolor	Asia	Other herbivores	China	Include	21.745342	21.745342
+S0426	Nomascus_concolor	Asia	Other herbivores	China	Include	22.895156	22.895156
+S0427	Nomascus_concolor	Asia	Other herbivores	China	Include	23.34542	23.34542
+S0428	Nomascus_concolor	Asia	Other herbivores	China	Include	27.545079	27.545079
+S0429	Nomascus_concolor	Asia	Other herbivores	China	Include	28.411878	28.411878
+S0430	Nomascus_concolor	Asia	Other herbivores	China	Include	26.380968	26.380968
+S0431	Nomascus_concolor	Asia	Other herbivores	China	Include	24.345317	24.345317
+S0432	Nomascus_concolor	Asia	Other herbivores	China	Include	29.092255	29.092255
+S0433	Nomascus_concolor	Asia	Other herbivores	China	Include	28.160885	28.160885
+S0434	Nomascus_concolor	Asia	Other herbivores	China	Include	29.129092	29.129092
+S0435	Nomascus_concolor	Asia	Other herbivores	China	Include	31.988592	31.988592
+S0436	Nomascus_concolor	Asia	Other herbivores	China	Include	24.556456	24.556456
+S0437	Nomascus_concolor	Asia	Other herbivores	China	Include	16.465938	16.465938
+S0438	Nomascus_concolor	Asia	Other herbivores	China	Include	25.502288	25.502288
+S0439	Nomascus_concolor	Asia	Other herbivores	China	Include	25.530583	25.530583
+S0440	Nomascus_concolor	Asia	Other herbivores	China	Include	24.771091	24.771091
+S0441	Nomascus_concolor	Asia	Other herbivores	China	Include	24.15231	24.15231
+S0442	Nomascus_concolor	Asia	Other herbivores	China	Include	22.924222	22.924222
+S0443	Nomascus_concolor	Asia	Other herbivores	China	Include	24.771214	24.771214
+S0444	Nomascus_concolor	Asia	Other herbivores	China	Include	29.148851	29.148851
+S0445	Nomascus_concolor	Asia	Other herbivores	China	Include	27.034065	27.034065
+S0446	Nomascus_concolor	Asia	Other herbivores	China	Include	23.071232	23.071232
+S0447	Nomascus_concolor	Asia	Other herbivores	China	Include	26.159611	26.159611
+S0448	Nomascus_concolor	Asia	Other herbivores	China	Include	22.391462	22.391462
+S0449	Nomascus_concolor	Asia	Other herbivores	China	Include	23.870308	23.870308
+S0450	Nomascus_concolor	Asia	Other herbivores	China	Include	24.435467	24.435467
+S0451	Nomascus_concolor	Asia	Other herbivores	China	Include	24.577388	24.577388
+S0452	Nomascus_concolor	Asia	Other herbivores	China	Include	22.623276	22.623276
+S0453	Nomascus_concolor	Asia	Other herbivores	China	Include	25.083287	25.083287
+S0454	Nomascus_concolor	Asia	Other herbivores	China	Include	24.424201	24.424201
+S0455	Nomascus_concolor	Asia	Other herbivores	China	Include	22.407284	22.407284
+S0456	Nomascus_concolor	Asia	Other herbivores	China	Include	32.68356	32.68356
+S0457	Nomascus_concolor	Asia	Other herbivores	China	Include	28.46946	28.46946
+S0458	Nomascus_concolor	Asia	Other herbivores	China	Include	31.610119	31.610119
+S0459	Nomascus_concolor	Asia	Other herbivores	China	Include	32.297339	32.297339
+S0460	Nomascus_concolor	Asia	Other herbivores	China	Include	27.469372	27.469372
+S0461	Nomascus_concolor	Asia	Other herbivores	China	Include	27.945064	27.945064
+S0462	Nomascus_concolor	Asia	Other herbivores	China	Include	30.01703	30.01703
+S0463	Macaca_thibetana	Asia	Frugivore	China	Include	4.960949	4.960949
+S0464	Macaca_thibetana	Asia	Frugivore	China	Include	5.072387	5.072387
+S0465	Macaca_thibetana	Asia	Frugivore	China	Include	5.02329	5.02329
+S0466	Macaca_thibetana	Asia	Frugivore	China	Include	4.704793	4.704793
+S0467	Macaca_thibetana	Asia	Frugivore	China	Include	5.708134	5.708134
+S0468	Macaca_thibetana	Asia	Frugivore	China	Include	4.6059	4.6059
+S0469	Macaca_thibetana	Asia	Frugivore	China	Include	5.059422	5.059422
+S0470	Macaca_thibetana	Asia	Frugivore	China	Include	4.893433	4.893433
+S0471	Macaca_thibetana	Asia	Frugivore	China	Include	5.441851	5.441851
+S0472	Macaca_thibetana	Asia	Frugivore	China	Include	5.230247	5.230247
+S0473	Macaca_thibetana	Asia	Frugivore	China	Include	4.77683	4.77683
+S0474	Macaca_thibetana	Asia	Frugivore	China	Include	4.903034	4.903034
+S0475	Macaca_thibetana	Asia	Frugivore	China	Include	5.098848	5.098848
+S0476	Macaca_thibetana	Asia	Frugivore	China	Include	4.611667	4.611667
+S0477	Macaca_thibetana	Asia	Frugivore	China	Include	5.045973	5.045973
+S0478	Macaca_thibetana	Asia	Frugivore	China	Include	4.394039	4.394039
+S0479	Macaca_thibetana	Asia	Frugivore	China	Include	5.049464	5.049464
+S0480	Macaca_thibetana	Asia	Frugivore	China	Include	4.605444	4.605444
+S0481	Macaca_thibetana	Asia	Frugivore	China	Include	4.38674	4.38674
+S0482	Macaca_thibetana	Asia	Frugivore	China	Include	5.100005	5.100005
+S0483	Macaca_thibetana	Asia	Frugivore	China	Include	4.813933	4.813933
+S0484	Macaca_thibetana	Asia	Frugivore	China	Include	4.403669	4.403669
+S0485	Macaca_thibetana	Asia	Frugivore	China	Include	4.369817	4.369817
+S0486	Macaca_thibetana	Asia	Frugivore	China	Include	4.770488	4.770488
+S0487	Macaca_thibetana	Asia	Frugivore	China	Include	4.836605	4.836605
+S0488	Macaca_thibetana	Asia	Frugivore	China	Include	4.547444	4.547444
+S0489	Macaca_thibetana	Asia	Frugivore	China	Include	4.477235	4.477235
+S0490	Macaca_thibetana	Asia	Frugivore	China	Include	4.836842	4.836842
+S0491	Macaca_thibetana	Asia	Frugivore	China	Include	4.75188	4.75188
+S0492	Macaca_thibetana	Asia	Frugivore	China	Include	4.828188	4.828188
+S0493	Macaca_thibetana	Asia	Frugivore	China	Include	4.844245	4.844245
+S0494	Macaca_thibetana	Asia	Frugivore	China	Include	4.225917	4.225917
+S0495	Macaca_thibetana	Asia	Frugivore	China	Include	4.857522	4.857522
+S0496	Macaca_thibetana	Asia	Frugivore	China	Include	5.034542	5.034542
+S0497	Macaca_thibetana	Asia	Frugivore	China	Include	5.052525	5.052525
+S0498	Macaca_thibetana	Asia	Frugivore	China	Include	5.416618	5.416618
+S0499	Macaca_thibetana	Asia	Frugivore	China	Include	4.279313	4.279313
+S0500	Macaca_thibetana	Asia	Frugivore	China	Include	4.709375	4.709375
+S0501	Macaca_thibetana	Asia	Frugivore	China	Include	4.775118	4.775118
+S0502	Macaca_thibetana	Asia	Frugivore	China	Include	4.741495	4.741495
+S0503	Macaca_thibetana	Asia	Frugivore	China	Include	4.904591	4.904591
+S0504	Macaca_thibetana	Asia	Frugivore	China	Include	4.790881	4.790881
+S0505	Macaca_thibetana	Asia	Frugivore	China	Include	4.656906	4.656906
+S0506	Macaca_thibetana	Asia	Frugivore	China	Include	5.311105	5.311105
+S0507	Macaca_thibetana	Asia	Frugivore	China	Include	5.549764	5.549764
+S0508	Macaca_thibetana	Asia	Frugivore	China	Include	5.034591	5.034591
+S0509	Macaca_thibetana	Asia	Frugivore	China	Include	5.0654	5.0654
+S0510	Macaca_thibetana	Asia	Frugivore	China	Include	5.249925	5.249925
+S0511	Rhinopithecus_roxellana	Asia	Folivore	China	Include	8.935234	8.935234
+S0512	Rhinopithecus_roxellana	Asia	Folivore	China	Include	9.814041	9.814041
+S0513	Rhinopithecus_roxellana	Asia	Folivore	China	Include	9.507353	9.507353
+S0514	Rhinopithecus_roxellana	Asia	Folivore	China	Include	11.05439	11.05439
+S0515	Rhinopithecus_roxellana	Asia	Folivore	China	Include	10.106453	10.106453
+S0516	Rhinopithecus_roxellana	Asia	Folivore	China	Include	11.635374	11.635374
+S0517	Rhinopithecus_roxellana	Asia	Folivore	China	Include	9.904652	9.904652
+S0518	Rhinopithecus_roxellana	Asia	Folivore	China	Include	9.589451	9.589451
+S0519	Rhinopithecus_roxellana	Asia	Folivore	China	Include	9.279285	9.279285
+S0520	Rhinopithecus_roxellana	Asia	Folivore	China	Include	9.369879	9.369879
+S0521	Rhinopithecus_roxellana	Asia	Folivore	China	Include	12.180483	12.180483
+S0522	Rhinopithecus_roxellana	Asia	Folivore	China	Include	11.110572	11.110572
+S0523	Rhinopithecus_roxellana	Asia	Folivore	China	Include	9.725542	9.725542
+S0524	Rhinopithecus_roxellana	Asia	Folivore	China	Include	10.304516	10.304516
+S0525	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	0.954602	0.954602
+S0526	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.334939	1.334939
+S0527	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.442733	1.442733
+S0528	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	0.811214	0.811214
+S0529	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	0.83958	0.83958
+S0530	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.318386	1.318386
+S0531	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	0.73961	0.73961
+S0532	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	0.9253	0.9253
+S0533	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	0.839126	0.839126
+S0534	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.182275	1.182275
+S0535	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.022241	1.022241
+S0536	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.367266	1.367266
+S0537	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	0.990485	0.990485
+S0538	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.187098	1.187098
+S0539	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.080916	1.080916
+S0540	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	0.886717	0.886717
+S0541	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.027691	1.027691
+S0542	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.224645	1.224645
+S0543	Cebus_capucinus	Central America	Omnivore	Costa Rica	Include	1.453228	1.453228

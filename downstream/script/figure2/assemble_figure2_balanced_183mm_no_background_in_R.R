@@ -1,15 +1,18 @@
 # Alternate Figure 2: source this file directly in R.
-# a/b across the top; eight SGBs in c (left), four genera in d (right).
+# Main figure: a = composition (left), b = phylogeny/PD (right).
+# Set option figure2_pd_as_panel_a=TRUE for the retained original layout:
+# a = phylogeny/PD on the left; b = composition on the right.
 local({
   # All sizes below refer to the FINAL exported figure, not an enlarged canvas.
   add_family_donut <- isTRUE(getOption("figure2_add_family_donut", FALSE))
+  pd_as_panel_a <- isTRUE(getOption("figure2_pd_as_panel_a", FALSE))
   point_colour <- "#BDBDBD"  # Other primates: hollow grey points; preserve point sizes
   focal_point_colour <- "#E64B35"  # restore C. bancanus point outlines
   family_top_n <- 8L
-  genus_height_mm <- 51  # slightly taller Genus panel; retain bottom whitespace
-  family_height_mm <- 30  # smaller Family donut; remaining space stays blank below Genus
+  family_height_mm <- 30  # smaller Family donut above the full-height Genus block
   genus_top_n <- 15L  # genus categories shown in the family-donut alternate
-  genus_family_gap_mm <- 3.5  # move Genus slightly down from Family
+  genus_family_gap_mm <- 3.5
+  stacked_plot_height_fraction <- 6 / 7  # shorten the complete four-sample plot by one seventh
   # C: Modern scientific; Top8 families followed by Other families.
   family_colours <- c(
     "Lachnospiraceae" = "#80A1BE",
@@ -21,9 +24,14 @@ local({
     "Acutalibacteraceae" = "#C79EB2",
     "Gastranaerophilaceae" = "#ACB6C6",
     "Other families" = "#DDDEE1")
-  layout <- list(width_mm = 183, height_mm = 170, outer_mm = 1.5,
-                 top_height_mm = 98, a_width_mm = 114, column_gap_mm = 3,
-                 lower_height_mm = 66, c_width_mm = 117, tag_band_mm = 3)
+  layout <- list(width_mm = 183, height_mm = 160, outer_mm = 1.5,
+                 top_height_mm = 90.5,
+                 a_width_mm = 114, column_gap_mm = 3,
+                 lower_height_mm = 66, c_width_mm = 117, tag_band_mm = 3,
+                 row_gap_mm = 0.5)
+  genus_full_height_mm <- layout$top_height_mm - layout$tag_band_mm -
+    family_height_mm - genus_family_gap_mm
+  genus_height_mm <- genus_full_height_mm * stacked_plot_height_fraction
   fonts <- list(family = "Helvetica", panel = 8, species = 6.0, group = 5.1,
                 axis_text = 5.2, axis_title = 6,
                 genus_legend = 5.1, feature_title = 5.4, feature_axis = 5.2)
@@ -31,16 +39,15 @@ local({
     if (is.null(f$ofile)) NA_character_ else as.character(f$ofile)
   }, character(1))
   source_paths <- source_paths[!is.na(source_paths)]
-  script_args <- grep("^--file=", commandArgs(FALSE), value = TRUE)
-  source_dir <- if (length(source_paths)) dirname(normalizePath(tail(source_paths, 1)))
-    else if (length(script_args)) dirname(normalizePath(sub("^--file=", "", script_args[[1L]])))
-    else getwd()
+  source_dir <- if (length(source_paths)) dirname(normalizePath(tail(source_paths, 1))) else getwd()
   project <- Sys.getenv("FIGURE1_PROJECT_ROOT", normalizePath(file.path(source_dir, "../..")))
   scripts <- Sys.getenv("FIGURE2_BALANCED_SCRIPT_DIR", file.path(project, "script/figure2"))
   data_dir <- file.path(project, "data/figure2")
   output <- Sys.getenv("FIGURE2_BALANCED_OUTPUT_DIR", file.path(project, "Figure2"))
   dir.create(output, recursive = TRUE, showWarnings = FALSE)
-  stem <- file.path(output, if (add_family_donut) "Figure2" else "Figure2_genus_only")
+  stem <- file.path(output, if (add_family_donut) {
+    if (pd_as_panel_a) "Figure2_a_PD_previous" else "Figure2"
+  } else "Figure2_genus_only")
   for (pkg in c("ggplot2", "ggh4x", "data.table", "grid", "ragg", "svglite", "jsonlite"))
     if (!requireNamespace(pkg, quietly = TRUE)) stop("Missing package: ", pkg)
 
@@ -178,9 +185,17 @@ local({
   d_info <- examples$d_info
   values <- examples$values
   stopifnot(nrow(c_info)==8L, nrow(d_info)==4L)
+  # Select by limma rank, then display names alphabetically within each panel.
+  # Facets fill left to right and then top to bottom.
+  c_info <- c_info[base::order(tolower(c_info$plot_label), c_info[["Feature ID"]], method="radix")]
+  d_info <- d_info[base::order(tolower(d_info$plot_label), d_info[["Feature ID"]], method="radix")]
   c_info[, `:=`(panel="c", panel_order=seq_len(.N))]
   d_info[, `:=`(panel="d", panel_order=seq_len(.N))]
-  data.table::fwrite(examples$selected,paste0(stem,"_selected_features.tsv"),sep="\t")
+  selected <- data.table::copy(examples$selected)
+  selected[, panel_display_order := ifelse(feature_type == "sgb",
+    match(`Feature ID`, c_info[["Feature ID"]]), match(`Feature ID`, d_info[["Feature ID"]]))]
+  stopifnot(!anyNA(selected$panel_display_order))
+  data.table::fwrite(selected,paste0(stem,"_selected_features.tsv"),sep="\t")
   meta <- readRDS(file.path(project,"data/statiscal/aligned_raw_matrices.rds"))$meta
   diet_key <- c(Folivore="Folivore",Frugivore="Frugivore",Omnivore="Omnivore",
     Insectivore="C. bancanus",`Other herbivores (Frug/Fol or Frug/Gum)`="Other herbivores")
@@ -189,14 +204,14 @@ local({
   make_features <- function(type, info) {
     ids <- info[["Feature ID"]]
     dat <- data.table::copy(values[feature_type==type & feature_id %in% ids])
-    stopifnot(nrow(dat)==length(ids)*547L,
+    stopifnot(nrow(dat)==length(ids)*484L,
               max(abs(dat$ln_tpm_plus_1-log1p(dat$TPM)))<1e-9)
     # Full species/genus titles stay on one line in both rows.
     titles <- info$plot_label
     dat[, label:=factor(titles[match(feature_id,ids)],levels=titles)]
     dat[, display_group:=factor(display_group,levels=c("C. bancanus","Other primates"))]
     dat[, diet:=unname(diet_key[meta$diet[match(sample_id,meta$sample_id)]])]
-    stopifnot(!anyNA(dat$diet),all(table(dat$feature_id)==547))
+    stopifnot(!anyNA(dat$diet),all(table(dat$feature_id)==484))
     ggplot2::ggplot(dat,ggplot2::aes(display_group,ln_tpm_plus_1,fill=display_group)) +
       ggplot2::geom_boxplot(width=.34,outlier.shape=NA,linewidth=.25,alpha=.23,
         colour="#3B4045",show.legend=FALSE) +
@@ -240,13 +255,19 @@ local({
   for (i in ad) gd$widths[i] <- shared_axis_width
   mm_to_pt <- 72/25.4
   lower_y <- layout$outer_mm
-  top_y <- lower_y + layout$lower_height_mm + layout$column_gap_mm
+  top_y <- lower_y + layout$lower_height_mm + layout$row_gap_mm
   content_width <- layout$width_mm - 2*layout$outer_mm
   stopifnot(top_y + layout$top_height_mm <= layout$height_mm-layout$outer_mm+1e-6)
+  b_width_mm <- content_width-layout$a_width_mm-layout$column_gap_mm
+  a_x_mm <- if (pd_as_panel_a) layout$outer_mm else
+    layout$outer_mm+b_width_mm+layout$column_gap_mm
+  b_x_mm <- if (pd_as_panel_a)
+    layout$outer_mm+layout$a_width_mm+layout$column_gap_mm else layout$outer_mm
   rects <- list(
-    a=c(layout$outer_mm, top_y, layout$a_width_mm, layout$top_height_mm-layout$tag_band_mm),
-    b=c(layout$outer_mm+layout$a_width_mm+layout$column_gap_mm, top_y,
-        content_width-layout$a_width_mm-layout$column_gap_mm, layout$top_height_mm-layout$tag_band_mm),
+    a=c(a_x_mm, top_y, layout$a_width_mm,
+        layout$top_height_mm-layout$tag_band_mm),
+    b=c(b_x_mm, top_y, b_width_mm,
+        layout$top_height_mm-layout$tag_band_mm),
     c=c(layout$outer_mm, lower_y, layout$c_width_mm,
         layout$lower_height_mm-layout$tag_band_mm),
     d=c(layout$outer_mm+layout$c_width_mm+layout$column_gap_mm, lower_y,
@@ -257,8 +278,9 @@ local({
     old_b <- rects$b
     family_height <- family_height_mm
     genus_bottom_space_mm <- old_b[4]-family_height-genus_height_mm-genus_family_gap_mm
-    stopifnot(family_height>=25, genus_bottom_space_mm>=0)
-    # Anchor the smaller Family block at the top; leave unused space below Genus.
+    stopifnot(family_height>=25, genus_bottom_space_mm>=0,
+              abs(genus_bottom_space_mm - genus_full_height_mm / 7) < 1e-8)
+    # Keep the stacked plot's upper edge below the donut; shorten from the bottom.
     rects$b <- c(old_b[1],old_b[2]+genus_bottom_space_mm,old_b[3],genus_height_mm)
     rects$family <- c(old_b[1],old_b[2]+genus_bottom_space_mm+genus_height_mm+genus_family_gap_mm,old_b[3],family_height)
     grobs$family <- ggplot2::ggplotGrob(family_plot)
@@ -294,10 +316,13 @@ local({
         }
       }
       grid::popViewport()
-      # Keep the shared b tag above the complete Family/Genus block.
+      # Keep the composition tag above the complete Family/Genus block.
       tag_top <- if (id == "b" && add_family_donut)
         rects$family[2]+rects$family[4] else r[2]+r[4]
-      if (id != "family") grid::grid.text(id,x=grid::unit(r[1],"mm"),y=grid::unit(tag_top+3.0,"mm"),
+      panel_tag <- if (pd_as_panel_a) c(a="a", b="b", c="c", d="d")
+        else c(a="b", b="a", c="c", d="d")
+      if (id != "family") grid::grid.text(panel_tag[[id]],x=grid::unit(r[1],"mm"),
+        y=grid::unit(tag_top+3.0,"mm"),
         just=c("left","top"),gp=grid::gpar(fontfamily=fonts$family,fontsize=fonts$panel,fontface="bold"))
     }
     boxes

@@ -83,7 +83,7 @@ tangle <- function(micro_tree, colour_mode, inward_labels = TRUE, x_limits = c(-
         }
         tr
     }
-    micro_tree <- rotate_micro_for_host(ape::rotateConstr(micro_tree, host_order))
+    micro_tree <- shortest_microbiome_embedding(micro_tree, host_order)
     m <- as.data.frame(ggtree::ggtree(micro_tree, branch.length = "none", ladderize = FALSE)$data)
     tree_span <- if (inward_labels)
         0.14
@@ -224,7 +224,7 @@ tangle <- function(micro_tree, colour_mode, inward_labels = TRUE, x_limits = c(-
             5
         else 20, direction = "both", max.overlaps = Inf, min.segment.length = 0, segment.colour = NA, seed = 20261110, show.legend = FALSE)
     }
-    p <- ggplot2::ggplot() + ggplot2::geom_segment(data = conn, ggplot2::aes(x_host, y_host, xend = x_micro, yend = y_micro), linetype = "dashed", colour = "#B8B8B8", linewidth = 0.25) + ggplot2::geom_segment(data = host_segments, ggplot2::aes(x, y, xend = xend, yend = yend, colour = category), linewidth = 0.55, show.legend = FALSE) + ggplot2::geom_segment(data = segments(m), ggplot2::aes(x, y, xend = xend, yend = yend), colour = "#333333", linewidth = 0.3) + support_layer + ggplot2::geom_point(data = host_tips, ggplot2::aes(x, y, colour = colour_key, shape = shape_key), size = 3.2, show.legend = FALSE) + ggplot2::geom_point(data = micro_tips, ggplot2::aes(x = x + if (host_left) -0.006 else 0.006, y, colour = colour_key, shape = shape_key), size = 3.2) + ggplot2::geom_point(data = tips[tips$label == focus_species & tips$x > 0.5, , drop = FALSE], ggplot2::aes(x,
+    p <- ggplot2::ggplot() + ggplot2::geom_segment(data = conn, ggplot2::aes(x_host, y_host, xend = x_micro, yend = y_micro), linetype = "dashed", colour = "#C4C4C4", linewidth = 0.22) + ggplot2::geom_segment(data = host_segments, ggplot2::aes(x, y, xend = xend, yend = yend, colour = category), linewidth = 0.55, show.legend = FALSE) + ggplot2::geom_segment(data = segments(m), ggplot2::aes(x, y, xend = xend, yend = yend), colour = "#333333", linewidth = 0.3) + support_layer + ggplot2::geom_point(data = host_tips, ggplot2::aes(x, y, colour = colour_key, shape = shape_key), size = 3.2, show.legend = FALSE) + ggplot2::geom_point(data = micro_tips, ggplot2::aes(x = x + if (host_left) -0.006 else 0.006, y, colour = colour_key, shape = shape_key), size = 3.2) + ggplot2::geom_point(data = tips[tips$label == focus_species & tips$x > 0.5, , drop = FALSE], ggplot2::aes(x,
         y, colour = colour_key, shape = shape_key), size = 4.2, show.legend = FALSE) + ggplot2::geom_label(data = transform(tips[tips$label == focus_species & tips$x < 0.5, , drop = FALSE], label_x = x + 0.022, label_hjust = 0), ggplot2::aes(x = label_x, y, label = gsub("_", " ", label), hjust = label_hjust, colour = colour_key), size = tree_font_mm, nudge_y = 0.012, fontface = "bold.italic", label.size = NA, label.padding = grid::unit(0.05, "lines"), fill = "#FFF0D9", show.legend = FALSE) + ggplot2::geom_label(data = transform(tips[tips$label ==
         focus_species & tips$x > 0.5, , drop = FALSE], label_x = if (inward_labels)
         x - if (host_left) 0.022 else 0.012
@@ -305,6 +305,8 @@ plot_ord <- function(x, title, mode, show_legend = FALSE, label_size = 5.5, high
     if (isTRUE(getOption("figure.plot.supp_spread_aitchison_labels", FALSE)) &&
         identical(as.character(x$metric[1]), "SGB_Aitchison"))
         cent$label_nudge_x[cent$host_species == "Hapalemur_aureus"] <- 0.08 * x_span
+    if (identical(as.character(x$metric[1]), "unweighted_UniFrac"))
+        cent$label_nudge_y[cent$host_species == "Xanthonycticebus_pygmaeus"] <- -0.18 * y_span
     cent$label_nudge_x[cent$is_focal] <- x_direction * 0.08 * x_span
     cent$label_nudge_y[cent$is_focal] <- y_direction * 0.08 * y_span
     if (ko_jaccard) {
@@ -333,4 +335,165 @@ plot_ord <- function(x, title, mode, show_legend = FALSE, label_size = 5.5, high
     if (!show_legend)
         p <- p + ggplot2::guides(colour = "none")
     p
+}
+
+# Rotate only the microbiome consensus tree to shorten host--microbiome
+# connectors. The host tree and every clade of the microbiome tree stay fixed.
+shortest_microbiome_embedding <- function(tree, host_order) {
+  stopifnot(inherits(tree, "phylo"), setequal(tree$tip.label, host_order),
+            !anyDuplicated(host_order))
+  n <- length(tree$tip.label)
+  root <- setdiff(tree$edge[, 1], tree$edge[, 2])
+  stopifnot(length(root) == 1L)
+  children <- split(tree$edge[, 2], tree$edge[, 1])
+  rank <- stats::setNames(seq_along(host_order), host_order)
+  descendants <- vector("list", n + tree$Nnode)
+  get_descendants <- function(node) {
+    if (!is.null(descendants[[node]])) return(descendants[[node]])
+    ans <- if (node <= n) unname(rank[tree$tip.label[node]]) else
+      unlist(lapply(children[[as.character(node)]], get_descendants),
+             use.names = FALSE)
+    descendants[[node]] <<- ans
+    ans
+  }
+  get_descendants(root)
+  memo <- new.env(parent = emptyenv())
+  better <- function(a, b) {
+    for (j in seq_along(a)) {
+      if (a[j] < b[j]) return(TRUE)
+      if (a[j] > b[j]) return(FALSE)
+    }
+    FALSE
+  }
+  solve <- function(node, start) {
+    key <- paste(node, start, sep = ":")
+    if (exists(key, memo, inherits = FALSE)) return(get(key, memo))
+    if (node <= n) {
+      diff <- start - unname(rank[tree$tip.label[node]])
+      ans <- list(score = c(abs(diff), diff^2, 0),
+                  newick = tree$tip.label[node],
+                  tip_order = tree$tip.label[node])
+      assign(key, ans, memo)
+      return(ans)
+    }
+    kids <- children[[as.character(node)]]
+    k <- length(kids)
+    stopifnot(k >= 2L, k <= 20L)
+    sizes <- lengths(descendants[kids])
+    if (k >= 18L) {
+      # Unit-size child subtrees can be kept in host order in an optimum.
+      # This reduces the KO tree's 20-way root to a tiny subset program over
+      # its three non-singleton child subtrees.
+      singles <- which(sizes == 1L)
+      singles <- singles[order(vapply(singles, function(j)
+        descendants[[kids[j]]][1L], numeric(1)))]
+      blocks <- which(sizes > 1L)
+      nb <- length(blocks)
+      ns <- length(singles)
+      masks <- bitwShiftL(1L, nb)
+      state <- function(mask, s) mask * (ns + 1L) + s + 1L
+      sums <- matrix(Inf, nrow = masks * (ns + 1L), ncol = 3L)
+      prev_mask <- prev_s <- prev_kid <- rep(NA_integer_, nrow(sums))
+      sums[state(0L, 0L), ] <- 0
+      for (mask in 0:(masks - 1L)) for (s in 0:ns) {
+        at <- state(mask, s)
+        if (!is.finite(sums[at, 1L])) next
+        present_blocks <- which(vapply(seq_len(nb), function(j)
+          bitwAnd(mask, bitwShiftL(1L, j - 1L)) != 0L, logical(1)))
+        placed <- c(singles[seq_len(s)], blocks[present_blocks])
+        used <- s + if (length(present_blocks))
+          sum(sizes[blocks[present_blocks]]) else 0L
+        placed_ranks <- if (length(placed))
+          unlist(descendants[kids[placed]], use.names = FALSE) else integer()
+        choices <- c(if (s < ns) singles[s + 1L],
+                     blocks[setdiff(seq_len(nb), present_blocks)])
+        for (j in choices) {
+          child_ans <- solve(kids[j], start + used)
+          inversions <- if (length(placed_ranks))
+            sum(outer(placed_ranks, descendants[[kids[j]]], `>`)) else 0L
+          candidate <- sums[at, ] + child_ans$score + c(0, 0, inversions)
+          next_s <- s + as.integer(j %in% singles)
+          next_mask <- mask
+          if (j %in% blocks)
+            next_mask <- bitwOr(mask, bitwShiftL(1L, match(j, blocks) - 1L))
+          dest <- state(next_mask, next_s)
+          if (better(candidate, sums[dest, ])) {
+            sums[dest, ] <- candidate
+            prev_mask[dest] <- mask
+            prev_s[dest] <- s
+            prev_kid[dest] <- j
+          }
+        }
+      }
+      mask <- masks - 1L
+      s <- ns
+      final_score <- sums[state(mask, s), ]
+      order <- integer()
+      while (mask != 0L || s != 0L) {
+        at <- state(mask, s)
+        order <- c(prev_kid[at], order)
+        next_mask <- prev_mask[at]
+        s <- prev_s[at]
+        mask <- next_mask
+      }
+    } else {
+      all_masks <- bitwShiftL(1L, k)
+      sums <- matrix(Inf, nrow = all_masks, ncol = 3L)
+      prev_mask <- rep(NA_integer_, all_masks)
+      prev_kid <- rep(NA_integer_, all_masks)
+      sums[1L, ] <- 0
+      for (mask in 0:(all_masks - 2L)) {
+        if (!is.finite(sums[mask + 1L, 1L])) next
+        present <- which(vapply(seq_len(k), function(j)
+          bitwAnd(mask, bitwShiftL(1L, j - 1L)) != 0L, logical(1)))
+        used <- if (length(present)) sum(sizes[present]) else 0L
+        placed_ranks <- if (length(present))
+          unlist(descendants[kids[present]], use.names = FALSE) else integer()
+        for (j in setdiff(seq_len(k), present)) {
+          child_ans <- solve(kids[j], start + used)
+          inversions <- if (length(placed_ranks))
+            sum(outer(placed_ranks, descendants[[kids[j]]], `>`)) else 0L
+          candidate <- sums[mask + 1L, ] + child_ans$score +
+            c(0, 0, inversions)
+          next_mask <- bitwOr(mask, bitwShiftL(1L, j - 1L))
+          if (better(candidate, sums[next_mask + 1L, ])) {
+            sums[next_mask + 1L, ] <- candidate
+            prev_mask[next_mask + 1L] <- mask
+            prev_kid[next_mask + 1L] <- j
+          }
+        }
+      }
+      mask <- all_masks - 1L
+      final_score <- sums[all_masks, ]
+      order <- integer()
+      while (mask != 0L) {
+        order <- c(prev_kid[mask + 1L], order)
+        mask <- prev_mask[mask + 1L]
+      }
+    }
+    pos <- start
+    parts <- character(k)
+    tips <- character()
+    for (a in seq_along(order)) {
+      j <- order[a]
+      child_ans <- solve(kids[j], pos)
+      parts[a] <- child_ans$newick
+      tips <- c(tips, child_ans$tip_order)
+      pos <- pos + sizes[j]
+    }
+    label <- tree$node.label[node - n]
+    if (is.na(label)) label <- ""
+    ans <- list(score = final_score,
+                newick = paste0("(", paste(parts, collapse = ","), ")", label),
+                tip_order = tips)
+    assign(key, ans, memo)
+    ans
+  }
+  optimum <- solve(root, 1L)
+  rotated <- ape::read.tree(text = paste0(optimum$newick, ";"))
+  stopifnot(isTRUE(ape::all.equal.phylo(tree, rotated,
+                                      use.edge.length = FALSE)),
+            setequal(tree$tip.label, rotated$tip.label))
+  attr(rotated, "embedding_score") <- optimum$score
+  rotated
 }

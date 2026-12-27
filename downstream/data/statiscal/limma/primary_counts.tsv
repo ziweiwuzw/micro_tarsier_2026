@@ -1,0 +1,3 @@
+data_type	n_features	q1_focal_higher	q1_others_higher	q2_focal_higher_both	q2_focal_higher_vs_herbivores	q2_focal_higher_vs_omnivores
+sgb	2978	176	3	154	182	162
+genus	708	93	2	79	96	92

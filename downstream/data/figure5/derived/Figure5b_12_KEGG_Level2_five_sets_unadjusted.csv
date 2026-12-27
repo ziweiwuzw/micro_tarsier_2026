@@ -1,0 +1,61 @@
+set,category,n_KOs,n_set,proportion_pct,set_order,category_order
+Western tarsier,Carbohydrate metabolism,9,76,11.8421052631579,1,1
+Western tarsier,Membrane transport,4,76,5.26315789473684,1,2
+Western tarsier,Amino acid metabolism,4,76,5.26315789473684,1,3
+Western tarsier,Signal transduction,6,76,7.89473684210526,1,4
+Western tarsier,Metabolism of cofactors and vitamins,16,76,21.0526315789474,1,5
+Western tarsier,Energy metabolism,3,76,3.94736842105263,1,6
+Western tarsier,Glycan biosynthesis and metabolism,3,76,3.94736842105263,1,7
+Western tarsier,Xenobiotics biodegradation and metabolism,2,76,2.63157894736842,1,8
+Western tarsier,Lipid metabolism,2,76,2.63157894736842,1,9
+Western tarsier,Metabolism of other amino acids,1,76,1.31578947368421,1,10
+Western tarsier,Drug resistance: antimicrobial,0,76,0,1,11
+Western tarsier,Biosynthesis of other secondary metabolites,0,76,0,1,12
+Omnivores,Carbohydrate metabolism,2,70,2.85714285714286,2,1
+Omnivores,Membrane transport,4,70,5.71428571428571,2,2
+Omnivores,Amino acid metabolism,9,70,12.8571428571429,2,3
+Omnivores,Signal transduction,5,70,7.14285714285714,2,4
+Omnivores,Metabolism of cofactors and vitamins,1,70,1.42857142857143,2,5
+Omnivores,Energy metabolism,2,70,2.85714285714286,2,6
+Omnivores,Glycan biosynthesis and metabolism,6,70,8.57142857142857,2,7
+Omnivores,Xenobiotics biodegradation and metabolism,2,70,2.85714285714286,2,8
+Omnivores,Lipid metabolism,1,70,1.42857142857143,2,9
+Omnivores,Metabolism of other amino acids,0,70,0,2,10
+Omnivores,Drug resistance: antimicrobial,0,70,0,2,11
+Omnivores,Biosynthesis of other secondary metabolites,0,70,0,2,12
+Tarsier and omnivores,Carbohydrate metabolism,14,249,5.62248995983936,3,1
+Tarsier and omnivores,Membrane transport,32,249,12.85140562249,3,2
+Tarsier and omnivores,Amino acid metabolism,17,249,6.82730923694779,3,3
+Tarsier and omnivores,Signal transduction,20,249,8.03212851405623,3,4
+Tarsier and omnivores,Metabolism of cofactors and vitamins,9,249,3.6144578313253,3,5
+Tarsier and omnivores,Energy metabolism,7,249,2.81124497991968,3,6
+Tarsier and omnivores,Glycan biosynthesis and metabolism,9,249,3.6144578313253,3,7
+Tarsier and omnivores,Xenobiotics biodegradation and metabolism,3,249,1.20481927710843,3,8
+Tarsier and omnivores,Lipid metabolism,5,249,2.00803212851406,3,9
+Tarsier and omnivores,Metabolism of other amino acids,9,249,3.6144578313253,3,10
+Tarsier and omnivores,Drug resistance: antimicrobial,7,249,2.81124497991968,3,11
+Tarsier and omnivores,Biosynthesis of other secondary metabolites,19,249,7.63052208835341,3,12
+Animal food > Herbivores,Carbohydrate metabolism,307,3353,9.15597971965404,4,1
+Animal food > Herbivores,Membrane transport,289,3353,8.6191470325082,4,2
+Animal food > Herbivores,Amino acid metabolism,237,3353,7.06829704742022,4,3
+Animal food > Herbivores,Signal transduction,237,3353,7.06829704742022,4,4
+Animal food > Herbivores,Metabolism of cofactors and vitamins,164,3353,4.89114226066209,4,5
+Animal food > Herbivores,Energy metabolism,158,3353,4.71219803161348,4,6
+Animal food > Herbivores,Glycan biosynthesis and metabolism,134,3353,3.99642111541903,4,7
+Animal food > Herbivores,Xenobiotics biodegradation and metabolism,120,3353,3.57888458097226,4,8
+Animal food > Herbivores,Lipid metabolism,77,3353,2.2964509394572,4,9
+Animal food > Herbivores,Metabolism of other amino acids,72,3353,2.14733074858336,4,10
+Animal food > Herbivores,Drug resistance: antimicrobial,65,3353,1.93856248135998,4,11
+Animal food > Herbivores,Biosynthesis of other secondary metabolites,52,3353,1.55084998508798,4,12
+Herbivores > Animal food,Carbohydrate metabolism,78,805,9.68944099378882,5,1
+Herbivores > Animal food,Membrane transport,16,805,1.98757763975155,5,2
+Herbivores > Animal food,Amino acid metabolism,42,805,5.21739130434783,5,3
+Herbivores > Animal food,Signal transduction,17,805,2.11180124223602,5,4
+Herbivores > Animal food,Metabolism of cofactors and vitamins,37,805,4.59627329192547,5,5
+Herbivores > Animal food,Energy metabolism,66,805,8.19875776397516,5,6
+Herbivores > Animal food,Glycan biosynthesis and metabolism,49,805,6.08695652173913,5,7
+Herbivores > Animal food,Xenobiotics biodegradation and metabolism,13,805,1.61490683229814,5,8
+Herbivores > Animal food,Lipid metabolism,14,805,1.73913043478261,5,9
+Herbivores > Animal food,Metabolism of other amino acids,22,805,2.73291925465839,5,10
+Herbivores > Animal food,Drug resistance: antimicrobial,6,805,0.745341614906832,5,11
+Herbivores > Animal food,Biosynthesis of other secondary metabolites,11,805,1.36645962732919,5,12

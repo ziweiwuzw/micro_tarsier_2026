@@ -1,8 +1,8 @@
 # Source this file in R to redraw Figure 1a with an aligned host tree.
 # The Faith PD values are the existing 250k count-positive sample means.
 local({
-  out_dir <- Sys.getenv("FIGURE1_PLOT_DIR", "./Figure2")
-  data_dir <- Sys.getenv("FIGURE1_DATA_DIR", "./data/figure2")
+  out_dir <- Sys.getenv("FIGURE1_PLOT_DIR", "Figure2")
+  data_dir <- Sys.getenv("FIGURE1_DATA_DIR", "data/figure2")
   assets <- file.path(data_dir, "assets")
   pd_file <- file.path(data_dir, "figure1a_bacterial_pd_sample_means.tsv")
   meta_dir <- file.path(dirname(data_dir), "meta")
@@ -58,9 +58,7 @@ local({
   tip_meta <- utils::read.csv(order_file, stringsAsFactors = FALSE)
   host_tree <- ape::read.tree(tree_file)
   pd$Species_tree <- pd$host_species
-  pd$Species_tree[pd$host_species == "Rhinopithecus_roxellanae"] <-
-    "Rhinopithecus_roxellana"
-  if (nrow(pd) != 546L || length(unique(pd$host_species)) != 32L ||
+  if (nrow(pd) != 483L || length(unique(pd$host_species)) != 32L ||
       nrow(tip_meta) != 32L || ape::Ntip(host_tree) != 32L ||
       !setequal(unique(pd$Species_tree), tip_meta$Species_tree) ||
       !setequal(host_tree$tip.label, tip_meta$Species_tree))
@@ -104,8 +102,6 @@ local({
   tips$Subfamily[monkey_genus %in% cercopithecine_genera] <- "Cercopithecinae"
   tips$Colour_group <- ifelse(is.na(tips$Subfamily), tips$Family, tips$Subfamily)
   tips$display_species <- tips$Species_tree
-  tips$display_species[tips$Species_tree == "Rhinopithecus_roxellana"] <-
-    "Rhinopithecus_roxellanae"
   pd$y <- tips$y[match(pd$Species_tree, tips$Species_tree)]
   if (anyNA(pd$y)) stop("Cannot align Faith PD to tree tips")
   pd$host_genus <- sub("_.*$", "", pd$host_species)

@@ -1,0 +1,485 @@
+sample_id	host_species	diet
+S0001	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0002	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0003	Propithecus_verreauxi	Other herbivores (Frug/Fol or Frug/Gum)
+S0004	Chlorocebus_pygerythrus	Frugivore
+S0005	Colobus_guereza	Other herbivores (Frug/Fol or Frug/Gum)
+S0006	Chlorocebus_pygerythrus	Frugivore
+S0007	Pan_troglodytes	Frugivore
+S0008	Colobus_guereza	Other herbivores (Frug/Fol or Frug/Gum)
+S0009	Propithecus_verreauxi	Other herbivores (Frug/Fol or Frug/Gum)
+S0010	Propithecus_verreauxi	Other herbivores (Frug/Fol or Frug/Gum)
+S0011	Prolemur_simus	Folivore
+S0012	Hapalemur_aureus	Folivore
+S0013	Eulemur_rubriventer	Other herbivores (Frug/Fol or Frug/Gum)
+S0014	Propithecus_edwardsi	Other herbivores (Frug/Fol or Frug/Gum)
+S0015	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0016	Hapalemur_aureus	Folivore
+S0017	Propithecus_edwardsi	Other herbivores (Frug/Fol or Frug/Gum)
+S0018	Microcebus_murinus	Omnivore
+S0019	Eulemur_rubriventer	Other herbivores (Frug/Fol or Frug/Gum)
+S0020	Hapalemur_aureus	Folivore
+S0021	Eulemur_rubriventer	Other herbivores (Frug/Fol or Frug/Gum)
+S0022	Chlorocebus_pygerythrus	Frugivore
+S0023	Pan_troglodytes	Frugivore
+S0024	Microcebus_murinus	Omnivore
+S0025	Papio_anubis	Frugivore
+S0026	Papio_anubis	Frugivore
+S0027	Colobus_guereza	Other herbivores (Frug/Fol or Frug/Gum)
+S0028	Pan_troglodytes	Frugivore
+S0029	Colobus_guereza	Other herbivores (Frug/Fol or Frug/Gum)
+S0030	Prolemur_simus	Folivore
+S0031	Papio_anubis	Frugivore
+S0032	Pan_troglodytes	Frugivore
+S0033	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0034	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0035	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0036	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0037	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0038	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0039	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0040	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0041	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0042	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0043	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0044	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0045	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0046	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0047	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0048	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0049	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0050	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0051	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0052	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0053	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0054	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0055	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0056	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0057	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0058	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0059	Macaca_fuscata	Other herbivores (Frug/Fol or Frug/Gum)
+S0060	Indri_indri	Folivore
+S0061	Indri_indri	Folivore
+S0062	Indri_indri	Folivore
+S0063	Indri_indri	Folivore
+S0064	Indri_indri	Folivore
+S0065	Indri_indri	Folivore
+S0066	Indri_indri	Folivore
+S0067	Indri_indri	Folivore
+S0068	Indri_indri	Folivore
+S0069	Indri_indri	Folivore
+S0070	Indri_indri	Folivore
+S0071	Indri_indri	Folivore
+S0072	Indri_indri	Folivore
+S0073	Indri_indri	Folivore
+S0074	Indri_indri	Folivore
+S0075	Indri_indri	Folivore
+S0076	Indri_indri	Folivore
+S0077	Nomascus_siki	Frugivore
+S0078	Trachypithecus_delacouri	Folivore
+S0079	Pygathrix_nemaeus	Folivore
+S0080	Xanthonycticebus_pygmaeus	Omnivore
+S0081	Xanthonycticebus_pygmaeus	Omnivore
+S0082	Nomascus_gabriellae	Other herbivores (Frug/Fol or Frug/Gum)
+S0083	Chlorocebus_pygerythrus	Frugivore
+S0085	Papio_ursinus	Other herbivores (Frug/Fol or Frug/Gum)
+S0086	Trachypithecus_hatinhensis	Folivore
+S0087	Xanthonycticebus_pygmaeus	Omnivore
+FBGK1J	Cephalopachus_bancanus	Insectivore
+FBGK2B	Cephalopachus_bancanus	Insectivore
+FBGK7J	Cephalopachus_bancanus	Insectivore
+FBGK8J	Cephalopachus_bancanus	Insectivore
+S0088	Indri_indri	Folivore
+S0089	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)
+S0090	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)
+S0091	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)
+S0092	Indri_indri	Folivore
+S0093	Indri_indri	Folivore
+S0094	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)
+S0095	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)
+S0096	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)
+S0097	Indri_indri	Folivore
+S0098	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)
+S0099	Propithecus_diadema	Other herbivores (Frug/Fol or Frug/Gum)
+S0100	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0101	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0102	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0103	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0104	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0105	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0106	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0107	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0108	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0109	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0110	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0111	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0112	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0113	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0114	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0115	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0116	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0117	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0118	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0119	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0120	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0121	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0122	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0123	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)
+S0124	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)
+S0125	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)
+S0126	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)
+S0127	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)
+S0128	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)
+S0129	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)
+S0130	Propithecus_coquereli	Other herbivores (Frug/Fol or Frug/Gum)
+S0131	Pan_troglodytes	Frugivore
+S0132	Pan_troglodytes	Frugivore
+S0133	Pan_troglodytes	Frugivore
+S0134	Pan_troglodytes	Frugivore
+S0135	Pan_troglodytes	Frugivore
+S0136	Pan_troglodytes	Frugivore
+S0137	Pan_troglodytes	Frugivore
+S0138	Pan_troglodytes	Frugivore
+S0139	Pan_troglodytes	Frugivore
+S0140	Pan_troglodytes	Frugivore
+S0141	Pan_troglodytes	Frugivore
+S0142	Pan_troglodytes	Frugivore
+S0143	Pan_troglodytes	Frugivore
+S0144	Pan_troglodytes	Frugivore
+S0145	Pan_troglodytes	Frugivore
+S0146	Pan_troglodytes	Frugivore
+S0147	Pan_troglodytes	Frugivore
+S0148	Pan_troglodytes	Frugivore
+S0201	Pan_troglodytes	Frugivore
+S0202	Pan_troglodytes	Frugivore
+S0203	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0204	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0205	Pan_paniscus	Frugivore
+S0206	Pan_paniscus	Frugivore
+S0207	Pan_paniscus	Frugivore
+S0208	Pan_troglodytes	Frugivore
+S0209	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0210	Pan_troglodytes	Frugivore
+S0211	Pan_troglodytes	Frugivore
+S0212	Pan_troglodytes	Frugivore
+S0213	Pan_troglodytes	Frugivore
+S0214	Pan_paniscus	Frugivore
+S0215	Pan_troglodytes	Frugivore
+S0216	Pan_paniscus	Frugivore
+S0217	Pan_troglodytes	Frugivore
+S0218	Pan_troglodytes	Frugivore
+S0219	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0220	Pan_troglodytes	Frugivore
+S0221	Pan_paniscus	Frugivore
+S0222	Pan_paniscus	Frugivore
+S0223	Pan_troglodytes	Frugivore
+S0224	Pan_troglodytes	Frugivore
+S0225	Pan_troglodytes	Frugivore
+S0226	Pan_paniscus	Frugivore
+S0227	Pan_paniscus	Frugivore
+S0228	Pan_paniscus	Frugivore
+S0229	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0230	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0231	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0232	Pan_troglodytes	Frugivore
+S0233	Pan_troglodytes	Frugivore
+S0234	Pan_troglodytes	Frugivore
+S0235	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0236	Pan_troglodytes	Frugivore
+S0237	Pan_troglodytes	Frugivore
+S0238	Pan_troglodytes	Frugivore
+S0239	Pan_troglodytes	Frugivore
+S0240	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0241	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0242	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0243	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0244	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0245	Pan_troglodytes	Frugivore
+S0246	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0247	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0248	Pan_troglodytes	Frugivore
+S0249	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0250	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0251	Pan_troglodytes	Frugivore
+S0252	Pan_paniscus	Frugivore
+S0253	Pan_troglodytes	Frugivore
+S0254	Pan_paniscus	Frugivore
+S0255	Pan_troglodytes	Frugivore
+S0256	Gorilla_gorilla	Other herbivores (Frug/Fol or Frug/Gum)
+S0257	Gorilla_beringei	Other herbivores (Frug/Fol or Frug/Gum)
+S0258	Pan_troglodytes	Frugivore
+S0259	Pan_troglodytes	Frugivore
+S0260	Pan_troglodytes	Frugivore
+S0261	Pan_troglodytes	Frugivore
+S0262	Pan_troglodytes	Frugivore
+S0263	Pan_troglodytes	Frugivore
+S0264	Pan_troglodytes	Frugivore
+S0265	Pan_troglodytes	Frugivore
+S0266	Pan_troglodytes	Frugivore
+S0267	Pan_troglodytes	Frugivore
+S0268	Pan_troglodytes	Frugivore
+S0269	Pan_troglodytes	Frugivore
+S0270	Pan_troglodytes	Frugivore
+S0271	Pan_troglodytes	Frugivore
+S0272	Pan_troglodytes	Frugivore
+S0273	Pan_troglodytes	Frugivore
+S0274	Pan_troglodytes	Frugivore
+S0275	Pan_troglodytes	Frugivore
+S0276	Pan_troglodytes	Frugivore
+S0277	Pan_troglodytes	Frugivore
+S0278	Pan_troglodytes	Frugivore
+S0279	Pan_troglodytes	Frugivore
+S0280	Pan_troglodytes	Frugivore
+S0281	Pan_troglodytes	Frugivore
+S0282	Pan_troglodytes	Frugivore
+S0283	Pan_troglodytes	Frugivore
+S0284	Pan_troglodytes	Frugivore
+S0285	Pan_troglodytes	Frugivore
+S0286	Pan_troglodytes	Frugivore
+S0287	Pan_troglodytes	Frugivore
+S0288	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0289	Rhinopithecus_bieti	Folivore
+S0290	Rhinopithecus_bieti	Folivore
+S0291	Rhinopithecus_bieti	Folivore
+S0292	Rhinopithecus_bieti	Folivore
+S0293	Rhinopithecus_bieti	Folivore
+S0294	Rhinopithecus_bieti	Folivore
+S0295	Rhinopithecus_bieti	Folivore
+S0296	Rhinopithecus_bieti	Folivore
+S0297	Papio_cynocephalus	Frugivore
+S0298	Papio_cynocephalus	Frugivore
+S0299	Papio_cynocephalus	Frugivore
+S0300	Papio_cynocephalus	Frugivore
+S0301	Papio_cynocephalus	Frugivore
+S0302	Papio_cynocephalus	Frugivore
+S0303	Papio_cynocephalus	Frugivore
+S0304	Papio_cynocephalus	Frugivore
+S0305	Papio_cynocephalus	Frugivore
+S0306	Papio_cynocephalus	Frugivore
+S0307	Papio_cynocephalus	Frugivore
+S0308	Papio_cynocephalus	Frugivore
+S0309	Papio_cynocephalus	Frugivore
+S0310	Papio_cynocephalus	Frugivore
+S0311	Papio_cynocephalus	Frugivore
+S0312	Papio_cynocephalus	Frugivore
+S0313	Papio_cynocephalus	Frugivore
+S0314	Papio_cynocephalus	Frugivore
+S0315	Papio_cynocephalus	Frugivore
+S0316	Papio_cynocephalus	Frugivore
+S0317	Papio_cynocephalus	Frugivore
+S0318	Papio_cynocephalus	Frugivore
+S0319	Papio_cynocephalus	Frugivore
+S0320	Papio_cynocephalus	Frugivore
+S0321	Papio_cynocephalus	Frugivore
+S0322	Papio_cynocephalus	Frugivore
+S0323	Papio_cynocephalus	Frugivore
+S0324	Papio_cynocephalus	Frugivore
+S0325	Papio_cynocephalus	Frugivore
+S0326	Papio_cynocephalus	Frugivore
+S0327	Papio_cynocephalus	Frugivore
+S0328	Papio_cynocephalus	Frugivore
+S0329	Papio_cynocephalus	Frugivore
+S0330	Papio_cynocephalus	Frugivore
+S0331	Papio_cynocephalus	Frugivore
+S0332	Papio_cynocephalus	Frugivore
+S0333	Papio_cynocephalus	Frugivore
+S0334	Papio_cynocephalus	Frugivore
+S0335	Papio_cynocephalus	Frugivore
+S0336	Papio_cynocephalus	Frugivore
+S0337	Papio_cynocephalus	Frugivore
+S0338	Papio_cynocephalus	Frugivore
+S0339	Papio_cynocephalus	Frugivore
+S0340	Papio_cynocephalus	Frugivore
+S0341	Papio_cynocephalus	Frugivore
+S0342	Papio_cynocephalus	Frugivore
+S0343	Papio_cynocephalus	Frugivore
+S0344	Papio_cynocephalus	Frugivore
+S0355	Rhinopithecus_roxellana	Folivore
+S0356	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0357	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0358	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0359	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0360	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0361	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0362	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0363	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0364	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0365	Rhinopithecus_roxellana	Folivore
+S0366	Macaca_mulatta	Other herbivores (Frug/Fol or Frug/Gum)
+S0367	Rhinopithecus_roxellana	Folivore
+S0368	Rhinopithecus_roxellana	Folivore
+S0369	Rhinopithecus_roxellana	Folivore
+S0370	Rhinopithecus_roxellana	Folivore
+S0371	Rhinopithecus_roxellana	Folivore
+S0372	Rhinopithecus_roxellana	Folivore
+S0373	Rhinopithecus_roxellana	Folivore
+S0374	Rhinopithecus_roxellana	Folivore
+S0375	Pan_troglodytes	Frugivore
+S0376	Pan_paniscus	Frugivore
+S0377	Pan_troglodytes	Frugivore
+S0378	Pan_troglodytes	Frugivore
+S0379	Pan_paniscus	Frugivore
+S0380	Pan_paniscus	Frugivore
+S0381	Pan_troglodytes	Frugivore
+S0382	Pan_paniscus	Frugivore
+S0383	Pan_troglodytes	Frugivore
+S0384	Pan_troglodytes	Frugivore
+S0385	Pan_troglodytes	Frugivore
+S0386	Pan_troglodytes	Frugivore
+S0387	Pan_troglodytes	Frugivore
+S0388	Pan_troglodytes	Frugivore
+S0389	Pan_troglodytes	Frugivore
+S0390	Pan_paniscus	Frugivore
+S0391	Pan_troglodytes	Frugivore
+S0392	Pan_troglodytes	Frugivore
+S0393	Pan_troglodytes	Frugivore
+S0394	Pan_troglodytes	Frugivore
+S0395	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0396	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0397	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0398	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0399	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0400	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0401	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0402	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0403	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0404	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0405	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0406	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0407	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0408	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0409	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0410	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0411	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0412	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0413	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0414	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0415	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0416	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0417	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0418	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0419	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0420	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0421	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0422	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0423	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0424	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0425	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0426	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0427	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0428	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0429	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0430	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0431	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0432	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0433	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0434	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0435	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0436	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0437	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0438	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0439	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0440	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0441	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0442	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0443	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0444	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0445	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0446	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0447	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0448	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0449	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0450	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0451	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0452	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0453	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0454	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0455	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0456	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0457	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0458	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0459	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0460	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0461	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0462	Nomascus_concolor	Other herbivores (Frug/Fol or Frug/Gum)
+S0463	Macaca_thibetana	Frugivore
+S0464	Macaca_thibetana	Frugivore
+S0465	Macaca_thibetana	Frugivore
+S0466	Macaca_thibetana	Frugivore
+S0467	Macaca_thibetana	Frugivore
+S0468	Macaca_thibetana	Frugivore
+S0469	Macaca_thibetana	Frugivore
+S0470	Macaca_thibetana	Frugivore
+S0471	Macaca_thibetana	Frugivore
+S0472	Macaca_thibetana	Frugivore
+S0473	Macaca_thibetana	Frugivore
+S0474	Macaca_thibetana	Frugivore
+S0475	Macaca_thibetana	Frugivore
+S0476	Macaca_thibetana	Frugivore
+S0477	Macaca_thibetana	Frugivore
+S0478	Macaca_thibetana	Frugivore
+S0479	Macaca_thibetana	Frugivore
+S0480	Macaca_thibetana	Frugivore
+S0481	Macaca_thibetana	Frugivore
+S0482	Macaca_thibetana	Frugivore
+S0483	Macaca_thibetana	Frugivore
+S0484	Macaca_thibetana	Frugivore
+S0485	Macaca_thibetana	Frugivore
+S0486	Macaca_thibetana	Frugivore
+S0487	Macaca_thibetana	Frugivore
+S0488	Macaca_thibetana	Frugivore
+S0489	Macaca_thibetana	Frugivore
+S0490	Macaca_thibetana	Frugivore
+S0491	Macaca_thibetana	Frugivore
+S0492	Macaca_thibetana	Frugivore
+S0493	Macaca_thibetana	Frugivore
+S0494	Macaca_thibetana	Frugivore
+S0495	Macaca_thibetana	Frugivore
+S0496	Macaca_thibetana	Frugivore
+S0497	Macaca_thibetana	Frugivore
+S0498	Macaca_thibetana	Frugivore
+S0499	Macaca_thibetana	Frugivore
+S0500	Macaca_thibetana	Frugivore
+S0501	Macaca_thibetana	Frugivore
+S0502	Macaca_thibetana	Frugivore
+S0503	Macaca_thibetana	Frugivore
+S0504	Macaca_thibetana	Frugivore
+S0505	Macaca_thibetana	Frugivore
+S0506	Macaca_thibetana	Frugivore
+S0507	Macaca_thibetana	Frugivore
+S0508	Macaca_thibetana	Frugivore
+S0509	Macaca_thibetana	Frugivore
+S0510	Macaca_thibetana	Frugivore
+S0511	Rhinopithecus_roxellana	Folivore
+S0512	Rhinopithecus_roxellana	Folivore
+S0513	Rhinopithecus_roxellana	Folivore
+S0514	Rhinopithecus_roxellana	Folivore
+S0515	Rhinopithecus_roxellana	Folivore
+S0516	Rhinopithecus_roxellana	Folivore
+S0517	Rhinopithecus_roxellana	Folivore
+S0518	Rhinopithecus_roxellana	Folivore
+S0519	Rhinopithecus_roxellana	Folivore
+S0520	Rhinopithecus_roxellana	Folivore
+S0521	Rhinopithecus_roxellana	Folivore
+S0522	Rhinopithecus_roxellana	Folivore
+S0523	Rhinopithecus_roxellana	Folivore
+S0524	Rhinopithecus_roxellana	Folivore
+S0525	Cebus_capucinus	Omnivore
+S0526	Cebus_capucinus	Omnivore
+S0527	Cebus_capucinus	Omnivore
+S0528	Cebus_capucinus	Omnivore
+S0529	Cebus_capucinus	Omnivore
+S0530	Cebus_capucinus	Omnivore
+S0531	Cebus_capucinus	Omnivore
+S0532	Cebus_capucinus	Omnivore
+S0533	Cebus_capucinus	Omnivore
+S0534	Cebus_capucinus	Omnivore
+S0535	Cebus_capucinus	Omnivore
+S0536	Cebus_capucinus	Omnivore
+S0537	Cebus_capucinus	Omnivore
+S0538	Cebus_capucinus	Omnivore
+S0539	Cebus_capucinus	Omnivore
+S0540	Cebus_capucinus	Omnivore
+S0541	Cebus_capucinus	Omnivore
+S0542	Cebus_capucinus	Omnivore
+S0543	Cebus_capucinus	Omnivore

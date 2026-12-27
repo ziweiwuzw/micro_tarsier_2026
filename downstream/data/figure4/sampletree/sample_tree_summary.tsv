@@ -1,0 +1,3 @@
+tree	samples	tips	same_species_nearest_n	same_species_nearest_fraction	monophyletic_species_n	focal_monophyletic	max_merge_height
+sample_SGB_Bray_Curtis	484	484	464	0.958677685950413	19	TRUE	0.986691239834562
+sample_KO_Aitchison	484	484	442	0.913223140495868	8	TRUE	321.571600083819

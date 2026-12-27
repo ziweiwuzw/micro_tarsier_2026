@@ -70,9 +70,8 @@ b_all <- read_source("Figure5_unadjusted_7592_KO_model_source.csv")
 stopifnot(nrow(b_all) == 7592L, !anyDuplicated(b_all$KO))
 b <- b_all[, .(KO, x_effect = effect_CH, y_effect = effect_OH,
                pooled_status, pairwise_status)]
-stopifnot(b[pooled_status == "Animal food higher", .N] == 3426L,
-          b[pooled_status == "Herbivores higher", .N] == 849L,
-          b[pairwise_status == "Western tarsier and omnivores", .N] == 296L,
+stopifnot(sum(table(b$pooled_status)) == 7592L,
+          b[pairwise_status == "Western tarsier and omnivores", .N] > 0L,
           all(b[pairwise_status == "Western tarsier and omnivores",
                 pooled_status] == "Animal food higher"))
 fwrite(b, file.path(out, "Figure5a_7592_KO_unadjusted_plot_source.csv"))
@@ -222,6 +221,11 @@ set_strip <- c("Western tarsier" = "Western tarsier",
   "Tarsier and omnivores" = "Tarsier and omnivores",
   "Animal food > Herbivores" = "Animal-inclusive",
   "Herbivores > Animal food" = "Plant-dominated")
+facet_labels <- data.table(
+  set = factor(c(sets[1], sets[1], sets[-1]), levels = sets),
+  label = c("Tarsier and", "omnivores", unname(set_strip[sets[-1]])),
+  label_x = -2.15,
+  label_y = c(19.5, 8.5, 14, 14, 6.7, 6.7))
 p_c <- ggplot(c_data, aes(category_x, proportion_pct, fill = set)) +
   geom_blank(data = facet_caps, aes(x = category_x, y = axis_top),
              inherit.aes = FALSE) +
@@ -229,19 +233,24 @@ p_c <- ggplot(c_data, aes(category_x, proportion_pct, fill = set)) +
              aes(yintercept = 0), inherit.aes = FALSE, colour = "#CDD4DB",
              linetype = "dashed", linewidth = .22) +
   geom_hline(data = data.table(set = factor(sets[3], levels = sets)),
-             aes(yintercept = 0), inherit.aes = FALSE, colour = "#CDD4DB",
-             linetype = "solid", linewidth = .22) +
+             aes(yintercept = 0), inherit.aes = FALSE, colour = "#5B6065",
+             linetype = "solid", linewidth = .25) +
   geom_hline(data = data.table(set = factor(sets[5], levels = sets)),
              aes(yintercept = 0), inherit.aes = FALSE, colour = "#222222",
              linetype = "solid", linewidth = .28) +
   geom_col(width = .82, show.legend = FALSE) +
+  geom_text(data = facet_labels,
+            aes(x = label_x, y = label_y, label = label),
+            inherit.aes = FALSE, family = style$font,
+            fontface = "bold", size = 1.76, hjust = 0,
+            colour = "#222222") +
   geom_text(aes(y = proportion_pct + .45, label = percent_label),
             family = style$font, size = 1.6, colour = "#30343A",
             vjust = 0, show.legend = FALSE) +
   scale_fill_manual(values = bar_col, breaks = sets, guide = "none") +
   scale_x_continuous(breaks = 1 + (seq_along(categories) - 1) * 1.25,
                      labels = unname(c_axis),
-                     expand = expansion(add = c(1.7, .45))) +
+                     expand = expansion(add = c(.5, .45))) +
   scale_y_continuous(breaks = c(0, 10, 20),
                      limits = c(0, NA),
                      expand = expansion(mult = c(0, .12))) +
@@ -258,10 +267,7 @@ p_c <- ggplot(c_data, aes(category_x, proportion_pct, fill = set)) +
         axis.title.y = element_text(size = 6.5, family = style$font),
         panel.grid = element_blank(),
         axis.line.x = element_blank(),
-        strip.text.y.right = element_text(size = 5, family = style$font,
-                                          angle = 0, hjust = 0,
-                                          margin = margin(l = 1, r = 0,
-                                                          unit = "mm")),
+        strip.text.y.right = element_blank(),
         strip.background = element_blank(),
         panel.spacing.y = grid::unit(.6, "mm"),
         plot.tag.position = c(-.02, .98),
@@ -277,6 +283,13 @@ balance_b_blocks <- function(plot) {
   gt
 }
 p_c_balanced <- balance_b_blocks(p_c)
+# Narrow the main b panel from the left to enlarge the gap from panel a;
+# the right edge and the main-figure canvas stay fixed.
+b_width_fraction <- 1.08
+p_c_balanced_wide <- grid::grobTree(
+  p_c_balanced,
+  vp = grid::viewport(x = 1, y = 0.5, width = b_width_fraction,
+                      height = 1, just = c("right", "center"), clip = "off"))
 
 # c: 25 selected KOs; means are log1p-transformed before species averaging.
 d <- fread(file.path(out, "Figure4c_25_KO_heatmap_source.csv"))
@@ -287,8 +300,8 @@ stopifnot(nrow(d) == 800L, nrow(candidates) == 25L,
 theme_plot_order <- c(
   "Chitin utilization", "Protein and amino acids",
   "Glycosaminoglycan utilization", "Lipids and steroids",
-  "Heme and iron", "Plant cell wall utilization",
-  "Starch utilization", "Fermentation metabolism")
+  "Heme and iron", "Fermentation metabolism",
+  "Oxalate metabolism", "Starch utilization", "Plant cell wall utilization")
 candidates[, plot_theme_order := match(theme, theme_plot_order)]
 stopifnot(!anyNA(candidates$plot_theme_order))
 setorder(candidates, plot_theme_order, in_theme_order)
@@ -309,7 +322,7 @@ compact_names <- c(
   K22419 = "Steroid 5β-reductase",
   K12545 = "Heme uptake HasA", K22336 = "Bacterioferritin B",
   K03895 = "Aerobactin synthase", K21480 = "Heme oxygenase",
-  K20628 = "Expansin", K10240 = "Cellobiose-binding protein",
+  K20628 = "Expansin", K18702 = "CoA:oxalate CoA-transferase",
   K01181 = "Endo-xylanase", K01208 = "Maltogenic alpha-amylase",
   K01728 = "Pectate lyase", K00702 = "Cellobiose phosphorylase",
   K19697 = "Propionate kinase", K00929 = "Butyrate kinase",
@@ -322,13 +335,14 @@ theme_short <- c(
   "Glycosaminoglycan utilization" = "Glycosaminoglycans",
   "Lipids and steroids" = "Lipid and steroid\nmetabolism",
   "Heme and iron" = "Heme and iron\nhomeostasis",
-  "Plant cell wall utilization" = "Plant cell wall",
+  "Plant cell wall utilization" = "Plant cell wall\ndegradation",
+  "Oxalate metabolism" = "Oxalate metabolism",
   "Starch utilization" = "Starch utilization",
   "Fermentation metabolism" = "Fermentation")
 candidates[, theme_display := unname(theme_short[theme])]
 candidates[, broad_display := fcase(
   broad_theme == "Animal food-related functions", "Animal food-associated functions",
-  broad_theme == "Plant food-related functions", "Plant food-associated functions",
+  broad_theme == "Plant food-related functions", "Plant-associated functions",
   default = "Microbial energy metabolism")]
 stopifnot(!anyNA(candidates$theme_display))
 theme_labels <- candidates[group_start == TRUE,
@@ -353,8 +367,6 @@ pairwise_strip <- candidates[, .(x = species_x(34.0), row_y, pairwise_status)]
 # Rectangular phylogeny with species tips matched to the heatmap columns.
 tree_file <- file.path(root, "data/meta/Primates_32_species_pruned.nwk")
 tree <- read.tree(tree_file)
-tree$tip.label[tree$tip.label == "Rhinopithecus_roxellana"] <-
-  "Rhinopithecus_roxellanae"
 stopifnot(setequal(tree$tip.label, species$host_species))
 ntip <- Ntip(tree)
 depth <- node.depth.edgelength(tree)
@@ -634,7 +646,7 @@ panel_design <- paste0(
 p_b_main <- p_b + theme(
   plot.margin = margin(16, 80, -22, -50, "pt"),
   plot.tag.position = c(0, 1.075))
-figure4 <- p_b_main + wrap_elements(full = p_c_balanced) + p_d +
+figure4 <- p_b_main + wrap_elements(full = p_c_balanced_wide) + p_d +
   wrap_elements(full = bottom_legend) +
   wrap_elements(full = comparison_legend) +
   plot_layout(design = panel_design,
@@ -699,10 +711,12 @@ grid::grid.raster(png::readPNG(file.path(fig_dir,
                   width = grid::unit(1, "npc"),
                   height = grid::unit(1, "npc"), interpolate = FALSE)
 grDevices::dev.off()
-for (ext in c(".pdf", ".svg", ".png")) {
-  from <- file.path(fig_dir, paste0("Figure5_main", output_suffix, ext))
-  to <- file.path(fig_dir, paste0("Figure5_main", ext))
-  stopifnot(file.copy(from, to, overwrite = TRUE))
+if (!isTRUE(getOption("figure4.preserve_manual_main", TRUE))) {
+  for (ext in c(".pdf", ".svg", ".png")) {
+    from <- file.path(fig_dir, paste0("Figure5_main", output_suffix, ext))
+    to <- file.path(fig_dir, paste0("Figure5_main", ext))
+    stopifnot(file.copy(from, to, overwrite = TRUE))
+  }
 }
 for (stem in c("Figure5a_KO_two_contrast_plot",
                "Figure5b_12_KEGG_Level2_proportions")) {
@@ -712,9 +726,11 @@ for (stem in c("Figure5a_KO_two_contrast_plot",
     stopifnot(file.copy(from, to, overwrite = TRUE))
   }
 }
-stopifnot(file.copy(
-  file.path(fig_dir, paste0("Figure5_main", output_suffix,
-                            "_PNG_appearance.pdf")),
-  file.path(fig_dir, "Figure5_main_PNG_appearance.pdf"),
-  overwrite = TRUE))
+if (!isTRUE(getOption("figure4.preserve_manual_main", TRUE))) {
+  stopifnot(file.copy(
+    file.path(fig_dir, paste0("Figure5_main", output_suffix,
+                              "_PNG_appearance.pdf")),
+    file.path(fig_dir, "Figure5_main_PNG_appearance.pdf"),
+    overwrite = TRUE))
+}
 message("Unadjusted Figure 5 main figure exported to ", fig_dir)

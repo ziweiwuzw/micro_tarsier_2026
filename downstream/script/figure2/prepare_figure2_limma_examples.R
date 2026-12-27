@@ -1,5 +1,5 @@
 # Select the leading fully named SGBs and genera from the Q1 limma test only.
-# Plot values are taken from the unchanged 547-sample raw TPM matrices.
+# Plot values are taken from the 484 selected samples in the original TPM matrix.
 prepare_figure2_limma_examples <- function(project, output_dir = NULL) {
   stopifnot(requireNamespace("data.table", quietly = TRUE))
   stat <- file.path(project, "data", "statiscal")
@@ -12,7 +12,7 @@ prepare_figure2_limma_examples <- function(project, output_dir = NULL) {
 
   sgb <- sgb_tests[q1_focal_higher == TRUE & q_bonferroni < .05 & ln_mean_difference > 0]
   genus <- genus_tests[q1_focal_higher == TRUE & q_bonferroni < .05 & ln_mean_difference > 0]
-  stopifnot(nrow(sgb) == 173L, nrow(genus) == 92L)
+  stopifnot(nrow(sgb) == 176L, nrow(genus) == 93L)
   data.table::setorder(sgb, q_bonferroni, p_value, feature_id)
   data.table::setorder(genus, q_bonferroni, p_value, feature_id)
   sgb[, overall_limma_rank := seq_len(.N)]
@@ -41,8 +41,8 @@ prepare_figure2_limma_examples <- function(project, output_dir = NULL) {
 
   raw <- readRDS(file.path(stat, "aligned_raw_matrices.rds"))
   meta <- data.table::as.data.table(raw$meta)
-  stopifnot(nrow(meta) == 547L, !anyDuplicated(meta$sample_id),
-            nrow(raw$sgb) == 547L, nrow(raw$genus) == 547L,
+  stopifnot(nrow(meta) == 484L, !anyDuplicated(meta$sample_id),
+            nrow(raw$sgb) == 484L, nrow(raw$genus) == 484L,
             all(c_info$feature_id %in% colnames(raw$sgb)),
             all(d_info$feature_id %in% colnames(raw$genus)),
             sum(meta$host_species == "Cephalopachus_bancanus") == 4L)
@@ -61,9 +61,9 @@ prepare_figure2_limma_examples <- function(project, output_dir = NULL) {
   values <- data.table::rbindlist(list(make_long(raw$sgb, c_info, "sgb"),
                                       make_long(raw$genus, d_info, "genus")),
                                  use.names = TRUE)
-  stopifnot(nrow(values) == 12L * 547L, all(values$TPM >= 0),
+  stopifnot(nrow(values) == 12L * 484L, all(values$TPM >= 0),
             all(is.finite(values$ln_tpm_plus_1)),
-            all(values[, .N, by = .(feature_type, feature_id)]$N == 547L))
+            all(values[, .N, by = .(feature_type, feature_id)]$N == 484L))
 
   keep <- c("feature_type", "Feature ID", "plot_label", "q_bonferroni",
             "ln_mean_difference", "overall_limma_rank", "selection_reason")

@@ -1,0 +1,33 @@
+host_species,n_samples,diet5,diet3
+Pan_troglodytes,93,Frugivore,Herbivores
+Pan_paniscus,17,Frugivore,Herbivores
+Gorilla_gorilla,31,Other herbivores,Herbivores
+Gorilla_beringei,14,Other herbivores,Herbivores
+Nomascus_gabriellae,1,Other herbivores,Herbivores
+Nomascus_siki,1,Frugivore,Herbivores
+Nomascus_concolor,68,Other herbivores,Herbivores
+Papio_ursinus,1,Other herbivores,Herbivores
+Papio_cynocephalus,48,Frugivore,Herbivores
+Papio_anubis,3,Frugivore,Herbivores
+Macaca_thibetana,48,Frugivore,Herbivores
+Macaca_mulatta,11,Other herbivores,Herbivores
+Macaca_fuscata,27,Other herbivores,Herbivores
+Chlorocebus_pygerythrus,4,Frugivore,Herbivores
+Colobus_guereza,4,Other herbivores,Herbivores
+Trachypithecus_delacouri,1,Folivore,Herbivores
+Trachypithecus_hatinhensis,1,Folivore,Herbivores
+Pygathrix_nemaeus,1,Folivore,Herbivores
+Rhinopithecus_roxellana,24,Folivore,Herbivores
+Rhinopithecus_bieti,8,Folivore,Herbivores
+Cebus_capucinus,19,Omnivores,Omnivores
+Cephalopachus_bancanus,4,Western tarsier,Western tarsier
+Prolemur_simus,2,Folivore,Herbivores
+Hapalemur_aureus,3,Folivore,Herbivores
+Eulemur_rubriventer,3,Other herbivores,Herbivores
+Microcebus_murinus,2,Omnivores,Omnivores
+Propithecus_verreauxi,3,Other herbivores,Herbivores
+Propithecus_coquereli,8,Other herbivores,Herbivores
+Propithecus_edwardsi,2,Other herbivores,Herbivores
+Propithecus_diadema,8,Other herbivores,Herbivores
+Indri_indri,21,Folivore,Herbivores
+Xanthonycticebus_pygmaeus,3,Omnivores,Omnivores

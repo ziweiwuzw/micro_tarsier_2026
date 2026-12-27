@@ -1,14 +1,23 @@
-# Four-distance SGB/KO supplement. Source in R/RStudio from downstream/.
+# Split the existing Figure 4 four-distance supplement into SGB and KO pairs.
+# Scientific inputs and plotting functions match the transferred project.
 
 figure3b_supp_settings <- list(
   project_root = Sys.getenv('FIGURE3_PROJECT_ROOT',
-    '.'),
+    normalizePath(Sys.getenv("TARSIER_ROOT", "."))),
+  four_width_in = 24.77,
+  four_height_in = 32,
+  six_width_in = 32.71,
+  six_height_in = 52,
+  pair_width_in = 24.77,
+  pair_height_in = 16,
   sgb_ko_four_width_in = 24.77,
   sgb_ko_four_height_in = 32,
   diet_stats_text_pt = 15,
   row_title_text_pt = 20,
   distance_title_text_pt = 15,
   four_column_widths = c(1.65, 2.25, 0.95),
+  six_column_widths = c(2.4, 3.0, 1.50),
+  pair_column_widths = c(1.65, 2.25, 0.95),
   tree_x_limits = c(-0.02, 1.02),
   tree_gap_shift = 0.05,
   min_support_percent = 75,
@@ -19,8 +28,17 @@ figure3b_supp_settings <- list(
   pca_label_force = 30,
   tree_label_mm = 4.8,
   support_label_mm = 5.6,
-  png_dpi = 240
+  png_dpi = 300
 )
+
+script_arg <- grep('^--file=', commandArgs(trailingOnly = FALSE), value = TRUE)
+script_home <- if (length(script_arg))
+  dirname(normalizePath(sub('^--file=', '', script_arg[[1]]))) else getwd()
+options(figure3b.derived_dir = Sys.getenv('FIGURE4_484_DERIVED',
+          file.path(figure3b_supp_settings$project_root,
+                    'data/figure4/four_distances')),
+        figure3b.output_dir = file.path(figure3b_supp_settings$project_root,"Figure4/figure4bsupplement"))
+source(file.path(script_home, 'panel_alignment_nested.R'))
 
 local({
   suppressPackageStartupMessages({
@@ -37,22 +55,25 @@ local({
 
   project <- normalizePath(path.expand(figure3b_supp_settings$project_root),
                            mustWork = TRUE)
-  script_dir <- file.path(project, 'script/figure4')
-  out <- getOption('figure3b.output_dir',
-                   file.path(project, 'Figure4/figure4bsupplement'))
-  derived <- file.path(project, 'data/figure4/derived')
+  script_dir <- script_home
+  out <- getOption('figure3b.output_dir', script_home)
+  derived <- getOption('figure3b.derived_dir',
+                        file.path(project, 'data/figure4/derived'))
   dir.create(out, recursive = TRUE, showWarnings = FALSE)
 
   cache <- readRDS(file.path(derived, "figure_plot_cache.rds"))
   diet_tests <- fread(file.path(derived, 'Figure3b_diet_tests_5_4.csv'))
   stopifnot(nrow(diet_tests) == 8L)
 
-  metrics <- c('SGB_Aitchison', 'SGB_Jaccard',
-               'KO_abundance_Aitchison', 'KO_presence_Jaccard')
-  stopifnot(all(metrics %in% names(cache$ord)),
-            all(metrics %in% names(cache$micro_trees)),
-            all(metrics %in% cache$rf$metric),
-            all(metrics %in% cache$rf_repeats$metric))
+  four <- c("weighted_UniFrac", "unweighted_UniFrac",
+            "SGB_Aitchison", "SGB_Jaccard")
+  six <- c(four, "KO_abundance_Aitchison", "KO_presence_Jaccard")
+  required <- c('SGB_Aitchison', 'SGB_Jaccard',
+                'KO_abundance_Aitchison', 'KO_presence_Jaccard')
+  stopifnot(all(required %in% names(cache$ord)),
+            all(required %in% names(cache$micro_trees)),
+            all(required %in% cache$rf$metric),
+            all(required %in% cache$rf_repeats$metric))
   env <- new.env(parent = globalenv())
   env$meta <- cache$meta
   env$host_tree <- cache$host_tree
@@ -64,8 +85,10 @@ local({
   env$rf <- cache$rf
   env$rf_repeats <- cache$rf_repeats
   env$rf_plot <- function(metric) {
-    z <- env$rf_repeats[env$rf_repeats$metric == metric, ]
-    st <- env$rf[env$rf$metric == metric, ]
+    selected_metric <- metric
+    z <- env$rf_repeats[metric == selected_metric, ]
+    st <- env$rf[metric == selected_metric, ]
+    stopifnot(nrow(z) == 1000L, nrow(st) == 1L)
     ggplot(z, aes(RF)) +
       geom_histogram(binwidth = 0.025, boundary = 0, fill = "#8491B4",
                      colour = "white") +
@@ -94,12 +117,16 @@ local({
     figure.plot.bieti_lower_left = c(0.12, 0.12))
   on.exit(options(old_options), add = TRUE)
 
-  labels <- c(SGB_Aitchison = "SGB Aitchison", SGB_Jaccard = "SGB Jaccard",
+  labels <- c(weighted_UniFrac = "Weighted UniFrac",
+              unweighted_UniFrac = "Unweighted UniFrac",
+              SGB_Aitchison = "SGB Aitchison", SGB_Jaccard = "SGB Jaccard",
               KO_abundance_Aitchison = "KO Aitchison",
               KO_presence_Jaccard = "KO Jaccard")
   diet_test_subtitle <- function(metric) {
-    key <- switch(metric, KO_abundance_Aitchison = 'KO_Aitchison',
-                  KO_presence_Jaccard = 'KO_Jaccard', metric)
+    key <- switch(metric, weighted_UniFrac = 'SGB_Weighted_UniFrac',
+                  unweighted_UniFrac = 'SGB_Unweighted_UniFrac',
+                  KO_abundance_Aitchison = 'KO_abundance_Aitchison',
+                  KO_presence_Jaccard = 'KO_presence_Jaccard', metric)
     z <- diet_tests[diet_tests$metric == key][match(c('five', 'four_without_tarsier'), scheme)]
     stopifnot(nrow(z) == 2L, !anyNA(z$PERMANOVA_R2),
               !anyNA(z$PCo1_PGLS_R2))
@@ -170,7 +197,7 @@ local({
           colour = unname(env$diet_cols[['Insectivore']]),
           label.padding = grid::unit(0.16, 'lines'), linewidth = 0.25) +
         scale_shape_manual(
-          values = c(Folivore = 17, Other_herbivores = 8,
+          values = c(Folivore = 17, Other_herbivores = as.integer(8),
                      Frugivore = 18, Insectivore = 15, Omnivore = 16),
           guide = 'none')
       p_ord <- p_ord + labs(subtitle = diet_test_subtitle(metric)) + theme(
@@ -198,26 +225,85 @@ local({
   }
   save_figure <- function(p, stem, width, height) {
     base <- file.path(out, stem)
+    require_patchwork_panel_alignment(
+      p,
+      manifest_path = paste0(base, '.alignment-layout.json'),
+      report_path = paste0(base, '.alignment.json'),
+      width_in = width,
+      height_in = height,
+      audit_script = file.path(Sys.getenv("TARSIER_ROOT", "."), "script/audit_panel_alignment.py"),
+      python = '/usr/bin/python3',
+      strict = TRUE
+    )
     pdf_device <- function(filename, width, height, ...) {
-      if (isTRUE(capabilities("aqua")))
-        grDevices::quartz(file = filename, type = "pdf", width = width,
-                          height = height, family = "Helvetica", ...)
-      else grDevices::cairo_pdf(filename, width = width, height = height,
-                               family = "Helvetica", ...)
+      grDevices::cairo_pdf(filename, width = width, height = height,
+                          family = "Helvetica", ...)
     }
     ggsave(paste0(base, ".pdf"), p, width = width, height = height,
            device = pdf_device, limitsize = FALSE)
+    svg_device <- function(filename, width, height, ...)
+      svglite::svglite(file = filename, width = width, height = height, ...)
     ggsave(paste0(base, ".svg"), p, width = width, height = height,
-           device = svglite::svglite, limitsize = FALSE)
+           device = svg_device, limitsize = FALSE)
     ggsave(paste0(base, ".png"), p, width = width, height = height,
            device = ragg::agg_png, dpi = figure3b_supp_settings$png_dpi,
            limitsize = FALSE)
     message("Wrote ", base)
   }
 
-  save_figure(make_figure(metrics,
+  four_sgb_ko <- c('SGB_Aitchison', 'SGB_Jaccard',
+                   'KO_abundance_Aitchison', 'KO_presence_Jaccard')
+  if (identical(Sys.getenv('FIGURE4_SPLIT_SGB_KO', '1'), '1')) {
+    save_figure(make_figure(c('SGB_Aitchison', 'SGB_Jaccard'),
+                            figure3b_supp_settings$pair_column_widths),
+                'Figure4_SGB_Aitchison_Jaccard',
+                figure3b_supp_settings$pair_width_in,
+                figure3b_supp_settings$pair_height_in)
+    save_figure(make_figure(c('KO_abundance_Aitchison', 'KO_presence_Jaccard'),
+                            figure3b_supp_settings$pair_column_widths),
+                'Figure4_KO_Aitchison_Jaccard',
+                figure3b_supp_settings$pair_width_in,
+                figure3b_supp_settings$pair_height_in)
+  } else if (identical(Sys.getenv('FIGURE3B_SUPP_ONLY_FOUR_SGB_KO'), '1')) {
+    save_figure(make_figure(four_sgb_ko,
+                            figure3b_supp_settings$four_column_widths),
+                'Figure4b_four_SGB_KO_distances_diet',
+                figure3b_supp_settings$sgb_ko_four_width_in,
+                figure3b_supp_settings$sgb_ko_four_height_in)
+  } else if (identical(Sys.getenv("FIGURE3B_SUPP_ONLY_PAIR"), "1")) {
+    save_figure(make_figure(c("SGB_Aitchison", "SGB_Jaccard"),
+                            figure3b_supp_settings$pair_column_widths),
+                "Figure4b_SGB_Aitchison_Jaccard_pair_diet",
+                figure3b_supp_settings$pair_width_in,
+                figure3b_supp_settings$pair_height_in)
+  } else {
+  save_figure(make_figure(four, figure3b_supp_settings$four_column_widths),
+              "Figure4b_four_community_distances_diet",
+              figure3b_supp_settings$four_width_in,
+              figure3b_supp_settings$four_height_in)
+  save_figure(make_figure(six, figure3b_supp_settings$six_column_widths),
+              "Figure4b_six_distances_diet",
+              figure3b_supp_settings$six_width_in,
+              figure3b_supp_settings$six_height_in)
+  save_figure(make_figure(c("weighted_UniFrac", "SGB_Aitchison"),
+                          figure3b_supp_settings$pair_column_widths),
+              "Figure4b_abundance_pair_diet",
+              figure3b_supp_settings$pair_width_in,
+              figure3b_supp_settings$pair_height_in)
+  save_figure(make_figure(c("unweighted_UniFrac", "SGB_Jaccard"),
+                          figure3b_supp_settings$pair_column_widths),
+              "Figure4b_presence_pair_diet",
+              figure3b_supp_settings$pair_width_in,
+              figure3b_supp_settings$pair_height_in)
+  save_figure(make_figure(c("SGB_Aitchison", "SGB_Jaccard"),
+                          figure3b_supp_settings$pair_column_widths),
+              "Figure4b_SGB_Aitchison_Jaccard_pair_diet",
+              figure3b_supp_settings$pair_width_in,
+              figure3b_supp_settings$pair_height_in)
+  save_figure(make_figure(four_sgb_ko,
                           figure3b_supp_settings$four_column_widths),
               'Figure4b_four_SGB_KO_distances_diet',
               figure3b_supp_settings$sgb_ko_four_width_in,
               figure3b_supp_settings$sgb_ko_four_height_in)
+  }
 })

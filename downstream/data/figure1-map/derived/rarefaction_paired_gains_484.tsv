@@ -1,0 +1,5 @@
+from_depth	to_depth	metric	paired_samples	median_percentage_point_gain
+1e+05	250000	faith_pd_pct	483	9.24153842324374
+1e+05	250000	bacterial_sgbs_pct	483	11.4121510673235
+250000	5e+05	faith_pd_pct	478	4.71150307059477
+250000	5e+05	bacterial_sgbs_pct	478	5.93216255006792

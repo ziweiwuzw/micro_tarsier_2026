@@ -11,7 +11,7 @@ if (length(script_arg)) {
 stopifnot(file.exists(file.path(root,
   "data/figure5/derived/KO_three_pair_limma_all_7592_annotated.csv")))
 options(figure4.project_root = root,
-        figure4.output_suffix = "_no_right_strips_wide")
+        figure4.output_suffix = "_484", figure4.preserve_manual_main = FALSE)
 script_dir <- file.path(root, "script/figure5")
 source(file.path(script_dir, "prepare_unadjusted_ab.R"), local = TRUE)
 source(file.path(script_dir, "plot_main_unadjusted.R"), local = TRUE)

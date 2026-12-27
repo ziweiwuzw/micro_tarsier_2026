@@ -1,8 +1,8 @@
 # Run directly in R:
-# source("./script/figure2/plot_tarsier_stacked_bars_in_R.R")
+# source("script/figure2/plot_tarsier_stacked_bars_in_R.R")
 local({
-  output_dir <- Sys.getenv("FIGURE1_PLOT_DIR", "./Figure2")
-  data_dir <- Sys.getenv("FIGURE1_DATA_DIR", "./data/figure2")
+  output_dir <- Sys.getenv("FIGURE1_PLOT_DIR", "Figure2")
+  data_dir <- Sys.getenv("FIGURE1_DATA_DIR", "data/figure2")
   meta_dir <- file.path(dirname(data_dir), "meta")
   tpm_file <- file.path(meta_dir, "sample_x_sgb_tpm.tsv")
   taxonomy_file <- file.path(meta_dir, "sgb_taxonomy_gtdbtk.tsv")
@@ -66,9 +66,9 @@ local({
 
   tpm <- data.table::fread(tpm_file)
   sgb_ids <- setdiff(names(tpm), "sample_id")
-  if (nrow(tpm) != 547L || length(sgb_ids) != 2978L ||
+  if (nrow(tpm) != 484L || length(sgb_ids) != 2978L ||
       !all(samples %in% tpm$sample_id) || anyDuplicated(tpm$sample_id)) {
-    stop("Expected 547 samples, 2,978 SGBs, and all four focal samples")
+    stop("Expected 484 samples, 2,978 SGBs, and all four focal samples")
   }
   taxonomy <- data.table::fread(taxonomy_file,
                                 select = c("sgb_id", "phylum", "family", "genus"))

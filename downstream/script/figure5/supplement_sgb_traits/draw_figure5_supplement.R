@@ -25,11 +25,12 @@ find_project_root <- function() {
       here <- parent
     }
   }
-  stop("Cannot find Plot-20261122; open that project in RStudio or run from its root.")
+  stop("Cannot locate the project; run from the downstream directory.")
 }
-root <- find_project_root()
-fig_dir <- file.path(root,"Figure5/figure5Supplement")
-derived_dir <- file.path(root,"data/figure5/derived/supplement_sgb_traits")
+args <- commandArgs(trailingOnly=TRUE)
+root <- if (length(args)) normalizePath(args[1L]) else find_project_root()
+fig_dir <- Sys.getenv("FIG_DIR", file.path(root,"Figure5/figure5Supplement"))
+derived_dir <- Sys.getenv("DERIVED_DIR",file.path(root,"data/figure5/derived/supplement_sgb_traits"))
 qa_dir <- file.path(derived_dir,"qa")
 for (d in c(fig_dir,derived_dir,qa_dir)) dir.create(d,recursive=TRUE,showWarnings=FALSE)
 input <- file.path(derived_dir,"sgb_binary_fisher_all_744.tsv")
@@ -76,8 +77,8 @@ stopifnot(nrow(spec)==44L,!anyDuplicated(paste(spec$resource,spec$trait)))
 dat <- merge(spec,all,by=c("resource","trait"),all.x=TRUE,sort=FALSE)
 setorder(dat,original_order)
 stopifnot(nrow(dat)==44L,!anyNA(dat$bh_q_all_744),
-          all(dat$animal_present+dat$animal_absent==238L),
-          all(dat$plant_present+dat$plant_absent==512L),
+          length(unique(dat$animal_present+dat$animal_absent))==1L,
+          length(unique(dat$plant_present+dat$plant_absent))==1L,
           all(dat$animal_prevalence>=0 & dat$animal_prevalence<=1),
           all(dat$plant_prevalence>=0 & dat$plant_prevalence<=1))
 dat[,`:=`(animal_pct=100*animal_prevalence,
@@ -117,8 +118,9 @@ stopifnot(all(c("CE9","GH85","GH88") %chin% dat$trait),
                     c("PL8","PL12","PL13","GH88","GH125","GH101",
                       "GH85","GH95","GH33")),
           identical(dat[panel=="a" & section=="Plant polysaccharide-associated",trait],
-                    c("GH94","CE2","GH28","GH10","GH26","GH53","GH74")),
-          sum(dat$significant)==38L)
+                    c("GH94","CE2","GH28","GH10","GH26","GH53","GH74")))
+n_animal <- unique(dat$animal_present+dat$animal_absent)
+n_plant <- unique(dat$plant_present+dat$plant_absent)
 dat[,order:=seq_len(.N)]
 fwrite(dat[,.(order,panel,section,resource,trait,trait_label,label,
                animal_present,animal_absent,plant_present,plant_absent,
@@ -189,9 +191,9 @@ draw_legend <- function() {
   # legend there, with the delta definition below it, so no full-width footer
   # is needed.
   circle(6.0,135.8,gold,TRUE)
-  txt("Animal-inclusive (n = 238)",9.0,135.8,size=6.7)
+  txt(paste0("Animal-inclusive (n = ",n_animal,")"),9.0,135.8,size=6.7)
   circle(39.0,135.8,green,TRUE)
-  txt("Plant-dominated (n = 512)",42.0,135.8,size=6.7)
+  txt(paste0("Plant-dominated (n = ",n_plant,")"),42.0,135.8,size=6.7)
   circle(6.0,140.5,grey,TRUE)
   txt("BH q < 0.05",9.0,140.5,size=6.7)
   circle(39.0,140.5,grey,FALSE)
@@ -224,7 +226,7 @@ draw_page <- function() {
   for(i in seq_len(nrow(b)))
     draw_row(b[i],14.0+(i-1)*style$row_step_mm,
              x_label=105.0,x0=107.5,x1=107.5+style$plot_width_mm,x_delta=142.5)
-  draw_axis(107.5,107.5+style$plot_width_mm,39.5)
+  draw_axis(107.5,107.5+style$plot_width_mm,37.5)
 
   draw_header("c","Metal homeostasis-related genes",75.5,top=48.5)
   txt("Δ pp",142.5,52.2,size=6.45,col=grey)

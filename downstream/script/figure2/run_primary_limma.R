@@ -26,7 +26,7 @@ stopifnot(identical(meta$sample_id, tpm$sample_id))
 sgb_ids <- setdiff(names(tpm), "sample_id")
 sgb <- as.matrix(tpm[, ..sgb_ids])
 storage.mode(sgb) <- "double"
-stopifnot(nrow(sgb) == 547L, ncol(sgb) == 2978L, !anyNA(sgb),
+stopifnot(nrow(sgb) == 484L, ncol(sgb) == 2978L, !anyNA(sgb),
           all(is.finite(sgb)), all(sgb >= 0),
           all(abs(rowSums(sgb) - 1e6) < 1))
 

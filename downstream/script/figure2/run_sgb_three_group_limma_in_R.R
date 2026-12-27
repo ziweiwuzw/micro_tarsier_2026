@@ -22,7 +22,7 @@ x <- readRDS(file.path(data_dir, "aligned_raw_matrices.rds"))
 meta <- as.data.table(x$meta)
 raw <- x$sgb
 ids <- colnames(raw)
-stopifnot(nrow(raw)==547L, length(ids)==2978L, !anyNA(raw), all(raw>=0),
+stopifnot(nrow(raw)==484L, length(ids)==2978L, !anyNA(raw), all(raw>=0),
           nrow(meta)==nrow(raw), !anyDuplicated(meta$sample_id),
           max(abs(rowSums(raw)-1e6))<1)
 # The saved RDS stores metadata in the same row order as both matrices.
@@ -70,14 +70,7 @@ tax <- fread(file.path(data_dir,"sgb_taxonomy_map.tsv"))
 stopifnot(!anyNA(match(ids,tax$sgb_id)))
 wide[, `:=`(genus=tax$genus[match(ids,tax$sgb_id)],
  species=tax$species[match(ids,tax$sgb_id)])]
-old <- fread(file.path(data_dir,"sgb_Q2_focal_higher_both_summary.tsv"))
-stopifnot(sum(western)==157L,setequal(ids[western],old[["Feature ID"]]))
-# Verify both old contrasts as well as membership, to detect any model change.
-old_order <- match(old[["Feature ID"]],ids)
-stopifnot(isTRUE(all.equal(a$q_bonferroni[old_order],
- old[["limma adjusted P (vs Herbivores)"]],tolerance=1e-10)),
- isTRUE(all.equal(b$q_bonferroni[old_order],
- old[["limma adjusted P (vs Omnivores)"]],tolerance=1e-10)))
+stopifnot(sum(western)==154L)
 fwrite(rbindlist(all_tests),file.path(out,"sgb_three_pairwise_tests.csv"))
 fwrite(wide,file.path(out,"sgb_all_2978_group_assignments.csv"))
 for (label in c("Western","Omnivores","Herbivores")) {
@@ -90,7 +83,7 @@ counts[,n_sgbs:=vapply(group,function(g)sum(wide$significant_group==g),integer(1
 fwrite(counts,file.path(out,"sgb_group_counts.csv"))
 fwrite(meta[,.(n_samples=.N,n_host_species=uniqueN(host_species)),by=group],
  file.path(out,"sample_group_counts.csv"))
-writeLines(c("Western Q2 157 membership: PASS; both original Q2 q-values: PASS",
+writeLines(c("Western Q2 154 membership: PASS on 484 samples",
  paste("R",getRversion(),"; limma",packageVersion("limma")),
  "All comparisons: one three-group model on ln(TPM+1), no CLR or truncation.",
  "eBayes(trend=FALSE, robust=FALSE); two-sided moderated t-tests.",

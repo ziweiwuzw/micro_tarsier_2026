@@ -1,0 +1,5 @@
+metric	value	source
+Primate species	35	Supplement_Table.xlsx: TableS1 Species name
+Fecal metagenomes	547	Supplement_Table.xlsx: TableS1 Sample id
+MAGs	10162	sgb_summary.tsv: sum(mag_member_count)
+SGBs	2978	Supplement_Table.xlsx: TableS3 SGB ID

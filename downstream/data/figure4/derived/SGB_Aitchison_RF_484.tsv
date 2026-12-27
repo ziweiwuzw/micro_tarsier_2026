@@ -1,0 +1,2 @@
+metric	RF	RF_low	RF_high	resamples	balanced_n	RF_consensus	null_replicates	p_consensus_random
+SGB_Aitchison	0.45	0.35	0.6	1000	3	0.4	100000	9.99990000099999e-06

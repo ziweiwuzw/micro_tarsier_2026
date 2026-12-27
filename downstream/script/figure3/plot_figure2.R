@@ -1,4 +1,4 @@
-## Figure 3: six-panel Fisher KO carriage for the 173-SGB selection.
+## Figure 3: six-panel Fisher KO carriage for the 176-SGB selection.
 ## All tests and BH adjustments are read from the published source tables.
 suppressPackageStartupMessages({
   library(ggplot2)
@@ -15,6 +15,7 @@ figure2_style <- list(
   left_crop_in = 0.88, right_pad_in = 0.08,
   b_panel_height_in = 4.58, b_panel_top_in = 13.73,
   lower_shift_in = 0.30,
+  top_crop_in = 0.10, bottom_crop_in = 0.18,
   a_ko_label_mm = 3.55, a_header_mm = 5.0,
   a_axis_y_pt = 13.3, a_axis_x_pt = 13.3, a_axis_title_pt = 12.5,
   b_category_mm = 4.56, b_count_mm = 3.35,
@@ -22,8 +23,7 @@ figure2_style <- list(
   b_tick_mm = 3.25, b_heading_mm = 3.00, b_count_heading_mm = 2.8,
   detail_ko_pt = 11.4, detail_axis_x_pt = 11.5,
   detail_heading_mm = 3.80, detail_point_mm = 2.8,
-  legend_text_mm = 4.83, a_legend_text_mm = 3.45, panel_letter_pt = 18,
-  panel_letter_abcd_pt = 14.4,
+  legend_text_mm = 3.80, panel_letter_pt = 14.4,
   detail_pair_offset = 0.24, detail_c_pair_offset = 0.16,
   a_label_padding_lines = 0.17,
   a_point_mm = 0.8, a_nonsignificant_point_mm = 0.62,
@@ -31,8 +31,7 @@ figure2_style <- list(
   a_base_pt = 13.5, b_base_pt = 13.2, detail_base_pt = 14.0,
   b_axis_title_mm = 4.3, b_axis_title_x = 1.2, b_axis_title_y = -0.55,
   detail_axis_title_pt = 13.5,
-  legend_selection_marker_mm = 5.25, legend_group_marker_mm = 4.05,
-  legend_significance_marker_mm = 3.25,
+  legend_marker_mm = 3.80,
   top_left_width = 0.48, lower_left_width = 0.49,
   a_plot_x = 0.14, a_plot_y_in = 1.07,
   a_plot_width = 0.72, a_plot_height_in = 4.20
@@ -74,7 +73,7 @@ out <- file.path(root, "Figure3")
 derived_dir <- file.path(root, "data/figure3/derived")
 stopifnot(dir.exists(file.path(root, "data/figure3/inputs")), dir.exists(derived_dir))
 dir.create(out, recursive=TRUE, showWarnings=FALSE)
-input_files <- c(`Tarsier-enriched SGBs` = file.path(derived_dir, "Q1_173_all_KO_Fisher_BH.tsv"))
+input_files <- c(`Tarsier-enriched SGBs` = file.path(derived_dir, "Q1_176_all_KO_Fisher_BH.tsv"))
 stopifnot(all(file.exists(input_files)))
 
 red <- figure2_style$red
@@ -98,7 +97,10 @@ tested$sig_other <- tested$BH_FDR < 0.05 & tested$selected < tested$other
 tested$status <- factor(ifelse(tested$sig_focal,"Tarsier-higher",
                         ifelse(tested$sig_other,"Remaining-higher","Not significant")),
                         levels=c("Tarsier-higher","Remaining-higher","Not significant"))
-stopifnot(sum(tested$sig_focal) == 1271L)
+stopifnot(sum(tested$sig_focal) == 1226L,
+          sum(tested$sig_other) == 137L,
+          all(tested$focal_total == 176L),
+          all(tested$remaining_total == 2802L))
 
 ## One comparison is displayed. Keep the full 7,592-KO statistical table.
 ko_labels <- c(
@@ -151,16 +153,17 @@ p_a <- ggplot(tested,aes(other,selected)) +
   theme(axis.text.y=element_text(size=figure2_style$a_axis_y_pt,colour=ink),
         axis.text.x=element_text(size=figure2_style$a_axis_x_pt,colour=ink),
         axis.title=element_text(size=figure2_style$a_axis_title_pt),
-        legend.position="none",plot.tag=element_text(size=figure2_style$panel_letter_abcd_pt,face="bold"),
+        legend.position="none",plot.tag=element_text(size=figure2_style$panel_letter_pt,face="bold"),
         plot.margin=margin(10,8,10,12))
 
 ## Panel b: among all tested, category-annotated KOs, show the number and
-## percentage that are significantly more prevalent in the 173 SGBs.
+## percentage that are significantly more prevalent in the 176 SGBs.
 ## Category labels are descriptive; no category-level enrichment test is implied.
 suppressPackageStartupMessages(library(data.table))
 input_dir <- file.path(root,"data/figure3/inputs")
 pathway_map <- readRDS(file.path(input_dir,"kegg_pathway_mapping_20261019.rds"))
-term_counts <- fread(file=file.path(input_dir,"kegg_pathway_level2.tsv"))
+term_counts <- unique(fread(file=file.path(input_dir,
+  "kegg_pathway_level2_current.tsv"))[,.(annotation_id,Level2)])
 ## A single KEGG pathway hierarchy prevents module-only labels (for example
 ## "Glycan metabolism") from duplicating pathway Level 2 categories.
 links <- unique(as.data.table(pathway_map$links)[
@@ -256,7 +259,7 @@ p_b <- ggplot(class_summary,aes(y=y)) +
   scale_y_continuous(limits=c(0.25,12.75),expand=expansion(mult=0)) +
   labs(tag="b",x=NULL,y=NULL) +
   theme_void(base_size=figure2_style$b_base_pt,base_family=font) +
-  theme(plot.tag=element_text(size=figure2_style$panel_letter_abcd_pt,face="bold"),
+  theme(plot.tag=element_text(size=figure2_style$panel_letter_pt,face="bold"),
         plot.margin=margin(5,12,5,5))
 
 ## Direct KO annotations and measured results from the displayed comparison.
@@ -289,7 +292,7 @@ KO_groups <- list(
            "Endoglucanase"),
     group=c(rep("Glycoconjugate degradation",3),
             rep("Glycosaminoglycan degradation",2),
-            rep("Plant polysaccharide utilisation",3)))
+            rep("Plant polysaccharide utilization",3)))
 )
 all_ko <- unlist(lapply(KO_groups, `[[`, "KO"),use.names=FALSE)
 stopifnot(length(all_ko)==33L, !anyDuplicated(all_ko), all(all_ko %in% tested$KO))
@@ -305,8 +308,7 @@ detail$adjusted_significant <- detail$BH_FDR < 0.05
 detail$label <- paste0(detail$name," (",detail$KO,")")
 write.csv(detail,file.path(derived_dir,"Figure3c-f_complete_Fisher_values.csv"),row.names=FALSE)
 
-## The original two-comparison summary remains in the source data bundle;
-## this plot displays only the 173-SGB comparison.
+## This plot displays only the 176-SGB comparison.
 
 make_detail <- function(letter) {
   cata <- KO_groups[[letter]]
@@ -332,6 +334,8 @@ make_detail <- function(letter) {
   empty_rows_each_side <- (target_rows-n_rows)/2
   z$base_y <- y_positions[match(z$KO,row_KO)]
   z$y <- z$base_y
+  z$delta_pp <- z$selected-z$other
+  z$delta_label <- gsub("-","−",sprintf("%+.1f",z$delta_pp),fixed=TRUE)
   stopifnot(all(z$adjusted_significant))
   z$line_type <- "Adjusted P < 0.05"
   sig <- z
@@ -347,6 +351,12 @@ make_detail <- function(letter) {
                size=figure2_style$detail_point_mm,stroke=0.7) +
     geom_point(data=sig,aes(x=selected,shape=comparison),colour=red,fill=red,
                size=figure2_style$detail_point_mm,stroke=0.7) +
+    geom_text(aes(x=120,label=delta_label),hjust=1,
+              size=figure2_style$detail_ko_pt/ggplot2::.pt,
+              family=font,colour=ink) +
+    annotate("text",x=120,y=max(y_positions)+0.34,label="Δ pp",hjust=1,
+             size=figure2_style$detail_heading_mm,fontface="bold",
+             family=font,colour=ink) +
     scale_shape_manual(values=setNames(21,comp_levels),guide="none") +
     scale_linetype_manual(values=c("Adjusted P < 0.05"="solid"),guide="none") +
     scale_x_continuous(breaks=c(0,25,50,75,100),
@@ -359,14 +369,12 @@ make_detail <- function(letter) {
     labs(tag=letter,x=NULL,y=NULL) +
     theme_classic(base_size=figure2_style$detail_base_pt,base_family=font) +
     theme(
-          plot.tag=element_text(size=if (letter %in% c("c","d"))
-                                  figure2_style$panel_letter_abcd_pt
-                                else figure2_style$panel_letter_pt,face="bold"),
+          plot.tag=element_text(size=figure2_style$panel_letter_pt,face="bold"),
           axis.text.y=element_text(size=figure2_style$detail_ko_pt,colour=ink,hjust=1,
                                    margin=margin(r=7),lineheight=1.0),
           axis.text.x=element_text(size=figure2_style$detail_axis_x_pt,colour=ink),
           axis.line.y=element_blank(),axis.ticks.y=element_blank(),
-          plot.margin=margin(6,9,5,9))
+          plot.margin=margin(6,40,5,9))
 }
 
 p_c <- make_detail("c")
@@ -389,22 +397,22 @@ detail_aligned <- lapply(detail_aligned,function(g) {g$widths <- shared_widths; 
 
 p_a_legend <- ggplot() +
   annotate("point",x=7,y=0.5,shape=16,
-           size=3.55,colour=red) +
+           size=figure2_style$legend_marker_mm,colour=red) +
   annotate("text",x=12,y=0.5,label="Tarsier-higher",hjust=0,
-           size=figure2_style$a_legend_text_mm,colour=ink) +
+           size=figure2_style$legend_text_mm,colour=ink) +
   annotate("point",x=54,y=0.5,shape=16,
-           size=3.55,colour=slate) +
+           size=figure2_style$legend_marker_mm,colour=slate) +
   annotate("text",x=59,y=0.5,label="Other-higher",hjust=0,
-           size=figure2_style$a_legend_text_mm,colour=ink) +
+           size=figure2_style$legend_text_mm,colour=ink) +
   coord_cartesian(xlim=c(0,100),ylim=c(0,1),clip="off") +
   theme_void(base_family=font) + theme(plot.margin=margin(0,0,0,0))
 p_group_legend <- ggplot() +
   annotate("point",x=7,y=0.5,shape=16,
-           size=figure2_style$legend_selection_marker_mm,colour=red) +
+           size=figure2_style$legend_marker_mm,colour=red) +
   annotate("text",x=12,y=0.5,label="Tarsier-enriched SGBs",hjust=0,
            size=figure2_style$legend_text_mm,colour=ink) +
   annotate("point",x=54,y=0.5,shape=16,
-           size=figure2_style$legend_selection_marker_mm,colour=slate) +
+           size=figure2_style$legend_marker_mm,colour=slate) +
   annotate("text",x=59,y=0.5,label="Other SGBs",hjust=0,
            size=figure2_style$legend_text_mm,colour=ink) +
   coord_cartesian(xlim=c(0,100),ylim=c(0,1),clip="off") +
@@ -437,7 +445,7 @@ p_a_with_legend <- p_a_plot_only +
   cowplot::draw_plot(p_a_legend,x=0,y=0.05/6.0,width=1,height=0.42/6.0)
 p_a_export <- p_a_with_legend +
   cowplot::draw_label("a",x=0.170,y=0.955,hjust=0,vjust=1,
-                      size=figure2_style$panel_letter_abcd_pt,fontface="bold",
+                      size=figure2_style$panel_letter_pt,fontface="bold",
                       fontfamily=font,colour=ink)
 p_b_export <- p_b + theme(plot.tag.position=c(0.025,0.95))
 figure_full <- cowplot::ggdraw() +
@@ -458,19 +466,21 @@ figure_full <- cowplot::ggdraw() +
                      width=0.50,height=slot(3.53)) +
   cowplot::draw_plot(p_a_legend,x=0.10,y=slot(8.49),
                      width=0.35,height=slot(0.30)) +
-  cowplot::draw_plot(p_group_legend,x=0.25,y=slot(0.38),
-                     width=0.58,height=slot(0.36)) +
+  cowplot::draw_plot(p_group_legend,x=0.52,y=slot(8.49),
+                     width=0.46,height=slot(0.30)) +
   cowplot::draw_label("a",x=0.083,y=0.972,hjust=0,vjust=1,
-                      size=figure2_style$panel_letter_abcd_pt,fontface="bold",fontfamily=font,colour=ink) +
+                      size=figure2_style$panel_letter_pt,fontface="bold",fontfamily=font,colour=ink) +
   cowplot::draw_label("b",x=figure2_style$top_left_width+0.010,y=0.972,hjust=0,vjust=1,
-                      size=figure2_style$panel_letter_abcd_pt,fontface="bold",fontfamily=font,colour=ink)
+                      size=figure2_style$panel_letter_pt,fontface="bold",fontfamily=font,colour=ink)
 ## Crop the unused left and bottom whitespace without rescaling panel marks.
 final_width <- fig_width - figure2_style$left_crop_in + figure2_style$right_pad_in
-final_height <- fig_height - figure2_style$lower_shift_in
+final_height <- fig_height - figure2_style$lower_shift_in -
+  figure2_style$top_crop_in - figure2_style$bottom_crop_in
 figure <- cowplot::ggdraw() +
   cowplot::draw_plot(figure_full,
                      x=-figure2_style$left_crop_in/final_width,
-                     y=-figure2_style$lower_shift_in/final_height,
+                     y=-(figure2_style$lower_shift_in +
+                         figure2_style$bottom_crop_in)/final_height,
                      width=fig_width/final_width,height=fig_height/final_height)
 save_plot(figure,"Figure3_Fisher_six_panel",final_width,final_height)
 for(letter in c("a","b","c","d","e","f")) {
